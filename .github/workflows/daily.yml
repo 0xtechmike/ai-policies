@@ -1,0 +1,120 @@
+# AI Guidance and Policy Tracker daily update.
+# Job 1 (research): a plain script gathers official records, then the AI reads the project and
+#   the web and edits only the data file. It has a read-only token, no stored git credentials and no shell.
+# Job 2 (publish): plain code, no AI. It checks the new data, builds the feeds and saves one dated change.
+name: Daily update
+
+on:
+  schedule:
+    - cron: "30 10 * * *"   # 10:30 UTC = 5:30 a.m. Eastern (6:30 a.m. during daylight saving time)
+  workflow_dispatch: {}     # "Run workflow" button for manual runs
+
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: read
+    outputs:
+      run_date: ${{ steps.date.outputs.today }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Set today's date (Eastern time)
+        id: date
+        run: echo "today=$(TZ=America/New_York date +%F)" >> "$GITHUB_OUTPUT"
+
+      - name: Gather official records (no AI)
+        env:
+          OPENSTATES_API_KEY: ${{ secrets.OPENSTATES_API_KEY }}
+          CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }}
+        run: python3 scripts/fetch_official.py "${{ steps.date.outputs.today }}"
+
+      - name: Research and update the tracker data
+        id: claude
+        uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          github_token: ${{ github.token }}
+          prompt: |
+            Today's date is ${{ steps.date.outputs.today }} (Eastern time).
+            Follow the instructions in scripts/daily_prompt.md exactly.
+          claude_args: >-
+            --max-turns 120
+            --allowedTools "Read,WebSearch,WebFetch,Edit(public/data/tracker.json)"
+            --disallowedTools "Bash,Write,NotebookEdit,Read(//proc/**),Read(//sys/**),Read(//etc/**),Read(//root/**),Read(//tmp/**),Read(//home/runner/.*/**),Read(//home/runner/work/_temp/**),Read(//home/runner/work/_actions/**),Read(.git/**)"
+
+      - name: Post research notes and check that the research step was not blocked
+        env:
+          EXEC_FILE: ${{ steps.claude.outputs.execution_file }}
+        run: |
+          denials="$(jq -c '[.[] | select(.type == "result") | .permission_denials[]? | {tool: .tool_name, input: .tool_input}]' "$EXEC_FILE" 2>/dev/null || echo '[]')"
+          echo "Blocked actions: $denials"
+          {
+            echo "## Research notes"
+            jq -r '[.[] | select(.type == "result")][0].result // "No research notes were written."' "$EXEC_FILE" 2>/dev/null || echo "No research notes were found."
+            echo
+            echo "Blocked actions: \`$denials\`"
+          } >> "$GITHUB_STEP_SUMMARY"
+          if [ "$denials" != "[]" ] && git diff --quiet -- public/data/tracker.json; then
+            echo "::error::The research step was blocked and made no changes. See 'Blocked actions' above."
+            exit 1
+          fi
+
+      - name: Fail if anything other than the data file changed
+        run: |
+          changed="$(git status --porcelain --untracked-files=all | grep -v ' public/data/tracker.json$' || true)"
+          if [ -n "$changed" ]; then
+            echo "The research step changed files it is not allowed to change:"
+            echo "$changed"
+            exit 1
+          fi
+
+      - name: Hand the data file to the publish job
+        uses: actions/upload-artifact@v7
+        with:
+          name: tracker
+          path: public/data/tracker.json
+          retention-days: 7
+
+  publish:
+    needs: research
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Get the researched data
+        uses: actions/download-artifact@v8
+        with:
+          name: tracker
+          path: ${{ runner.temp }}/new
+
+      - name: Check the update and build the feeds
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: >-
+          python3 scripts/prepare_publish.py
+          --new "${{ runner.temp }}/new/tracker.json"
+          --date "${{ needs.research.outputs.run_date }}"
+          ${SITE_URL:+--site "$SITE_URL"}
+
+      - name: Save the day's change
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/tracker.json public/feed.xml public/calendar.ics
+          git diff --cached --quiet && { echo "No changes."; exit 0; }
+          git commit -m "Daily update ${{ needs.research.outputs.run_date }}"
+          git push

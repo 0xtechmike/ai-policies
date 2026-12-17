@@ -1,0 +1,37 @@
+name: Report a correction
+description: Something in an entry is wrong, out of date or missing a source.
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This form is public.** Do not include personal information about students, staff, families or anyone else, and do not include passwords or other credentials.
+  - type: input
+    id: link
+    attributes:
+      label: Link to the entry
+      description: Copy the address of the entry page.
+      placeholder: "https://.../#/i/ny-s1234-2027"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source for the correction
+      description: A link to the legislature, a government agency or an established news outlet.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: This report contains no personal information about students, staff or families.
+          required: true

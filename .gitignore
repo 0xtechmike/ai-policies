@@ -1,0 +1,6 @@
+# Official records gathered during the daily run (rebuilt every run)
+work/
+
+# Python cache
+__pycache__/
+*.pyc

@@ -1,0 +1,34 @@
+schema: spec-driven
+skillsScope: project
+
+context: |
+  AI Guidance and Policy Tracker is a free public website, published with the New York State
+  Artificial Intelligence Consortium (NYSAIC), for educators, school leaders, families and advocates.
+  It tracks state and federal laws, guidance, rules, hearings, meetings and press events about AI
+  and screen time in schools, with New York first, and a separate feed of top AI-in-education news.
+  The maintainer is not a programmer, and these planning documents are public: write proposals,
+  specs and tasks in plain, professional English, with no personal references or private files.
+  Hosting: static files in a public GitHub repository (served by Netlify, and later under nysaic.org);
+  no server, database, accounts or forms. The visual style follows nysaic.org.
+  Content is written daily by an automated AI step, so treat it as untrusted: display it as plain
+  text, allow only http/https links, and keep credentials out of the AI's reach.
+  Neutrality: entries state facts and neutral advocacy steps. The AI never writes positions for or
+  against a bill; any NYSAIC position is set by a person.
+  Privacy baseline (modeled on New York Education Law 2-d):
+  - Never record student personal information: names, ID numbers, grades or assessment
+    results, IEP/504, health, discipline, photos or family details.
+  - Name adults only in their public roles (elected officials, agency leaders, bill sponsors).
+  - Never commit passwords, API keys or credentials. Secrets live only in GitHub Actions secrets.
+  - The site never asks visitors for an address or any personal information.
+  Sourcing: official sources first (legislature, agency, Federal Register, Congress.gov), then
+  established news. Every entry cites at least one source. News items are short summaries in our
+  own words with a link, never copied articles.
+
+rules:
+  proposal:
+    - State what is out of scope.
+    - Call out any privacy, neutrality or public-exposure risk the change introduces.
+  specs:
+    - Include a scenario showing that untrusted or AI-written content is rendered safely when the change displays content.
+  tasks:
+    - Include a check that no personal information or credentials are added to the repo.

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script src="theme.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0047ab">
+  <meta name="description" content="How the AI Guidance and Policy Tracker is made, its sources, status definitions and policies.">
+  <title>About | AI Guidance and Policy Tracker</title>
+  <link rel="icon" href="assets/nysaic-mark.webp" type="image/webp">
+  <link rel="preload" href="fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="alternate" type="application/rss+xml" title="AI Guidance and Policy Tracker" href="feed.xml">
+  <script src="app.js" defer></script>
+</head><body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/nysaic-mark.webp" width="64" height="64" alt="">
+        <span class="brand-text"><span class="brand-name">AI Guidance and Policy Tracker</span><span class="brand-org">New York State Artificial Intelligence Consortium</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Site">
+        <a href="index.html">Tracker</a>
+        <a href="news.html">News</a>
+        <a href="officials.html">Find your officials</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a class="nav-home" href="https://nysaic.org/">NYSAIC.org</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="page-shell">
+      <div class="page-title">
+        <div>
+          <span class="eyebrow">About</span>
+          <h1>About the tracker</h1>
+          <p>A free, brief and sourced record of AI and screen-time policy for schools, published with the New York State Artificial Intelligence Consortium.</p>
+        </div>
+      </div>
+      <div class="prose">
+        <h2>Why it exists</h2>
+        <p>New bills, guidance, hearings and announcements on AI in education arrive faster than anyone can follow. This tracker keeps New York and federal policy in one place, with what is coming up and who to contact, so educators, families and advocates can act at the right time.</p>
+
+        <h2>How it is made</h2>
+        <ul>
+          <li><strong>Every morning</strong>, a script gathers official records: New York bills from Open States, federal bill actions from Congress.gov and federal rules and notices from the Federal Register.</li>
+          <li><strong>An AI assistant</strong> (Anthropic's Claude) reads those records, searches public sources for guidance, hearings, meetings, press events and news, and updates the entries.</li>
+          <li><strong>Automated checks</strong> with no AI verify every update: known statuses, real dates, at least one source per entry, safe links, and no personal contact details. If a check fails, nothing is published.</li>
+          <li><strong>A person reviews</strong> each day's changes after they are published. Every change is saved and can be undone.</li>
+        </ul>
+
+        <h2>Neutrality</h2>
+        <p>Entries describe what a policy does, where it stands and how to take part. They do not argue for or against anything. Any NYSAIC position would be written and labeled by a person, never by the AI. Nothing here is legal advice.</p>
+
+        <h2>Statuses</h2>
+        <table class="status-table">
+          <thead><tr><th scope="col">Status</th><th scope="col">Meaning</th></tr></thead>
+          <tbody>
+            <tr><td>Introduced</td><td>A bill has been filed but not yet acted on.</td></tr>
+            <tr><td>In committee</td><td>A committee is considering the bill. This is usually the best time to comment.</td></tr>
+            <tr><td>Passed one chamber</td><td>The Senate or the Assembly (or House) has passed it; the other has not.</td></tr>
+            <tr><td>Passed both chambers</td><td>Both houses passed it; it awaits the governor's or president's decision.</td></tr>
+            <tr><td>Signed into law</td><td>It is law. Check its effective date.</td></tr>
+            <tr><td>Vetoed or Died</td><td>It did not become law. Bills that do not pass by the end of a two-year session die and must be reintroduced.</td></tr>
+            <tr><td>Proposed</td><td>Guidance, a rule or an executive action has been announced in draft or is being developed.</td></tr>
+            <tr><td>Open for comment</td><td>The agency is accepting public comments until a deadline.</td></tr>
+            <tr><td>Final or In effect</td><td>The policy has been adopted, or now applies.</td></tr>
+            <tr><td>Rescinded</td><td>The policy was withdrawn.</td></tr>
+            <tr><td>Scheduled, Held, Postponed</td><td>For hearings, meetings and press conferences.</td></tr>
+          </tbody>
+        </table>
+
+        <h2>Sources and corrections</h2>
+        <p>Official sources come first: the Legislature, state agencies, Congress.gov, the Federal Register and agency websites. Established news comes next. Every entry links to its sources; news items are short summaries in our own words with a link to the original. To report an error or suggest an entry, <a href="https://github.com/0xtechmike/ai-policies/issues/new/choose">open a correction request</a>. Corrections are made in the next update.</p>
+
+        <h2>Privacy</h2>
+        <p>The site has no accounts, forms, cookies, analytics or ads, and loads nothing from other websites. Your appearance choice (Auto, Light or Dark) is stored only in your browser. Entries name adults only in their public roles and never include information about students.</p>
+
+        <h2>Feeds</h2>
+        <p>Follow new and changed entries with the <a href="feed.xml">RSS feed</a>, which newsletter tools can turn into a digest email, or add upcoming hearings, meetings and deadlines to your calendar with the <a href="calendar.ics">calendar file</a>.</p>
+
+        <h2>Credits</h2>
+        <p>Published with the <a href="https://nysaic.org/">New York State Artificial Intelligence Consortium</a>. Typefaces: Sora and Manrope, under the SIL Open Font License. The code is open source on <a href="https://github.com/0xtechmike/ai-policies">GitHub</a>.</p>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <p>Written by an AI assistant from public sources and published before a person reviews it. Entries describe policies without taking positions and are not legal advice. Check the linked sources before acting.</p>
+        <ul class="footer-links">
+          <li><a href="about.html">About and policies</a></li>
+          <li><a href="https://github.com/0xtechmike/ai-policies/issues/new/choose">Report a correction</a></li>
+          <li><a href="feed.xml">RSS feed</a></li>
+          <li><a href="calendar.ics">Calendar</a></li>
+        </ul>
+      </div>
+      <fieldset class="theme-control" hidden><legend class="visually-hidden">Appearance</legend><label class="theme-option"><input type="radio" name="appearance" value="auto" data-theme-choice title="Light from 7 AM; dark from 6 PM, in your local time."><span>Auto</span></label><label class="theme-option"><input type="radio" name="appearance" value="light" data-theme-choice><span>Light</span></label><label class="theme-option"><input type="radio" name="appearance" value="dark" data-theme-choice><span>Dark</span></label></fieldset>
+    </div>
+  </footer>
+</body>
+</html>

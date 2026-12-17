@@ -1,0 +1,2241 @@
+{
+  "generated": "2026-12-17",
+  "items": [
+    {
+      "id": "ny-phone-free-schools-law",
+      "kind": "rule",
+      "jurisdiction": "NY",
+      "title": "Statewide bell-to-bell restriction on smartphones in K-12 schools",
+      "official_name": "New York State Phone-Free Schools Law (Education Law §2803), enacted in the FY2026 state budget",
+      "status": "in_effect",
+      "status_note": "In effect since the 2025-26 school year; the first required district enforcement reports were due to be posted on district websites beginning September 1, 2026.",
+      "topics": [
+        "phones_screen_time",
+        "funding"
+      ],
+      "summary": "The law bans student use of smartphones and other internet-enabled personal devices on K-12 school grounds for the whole school day, with exceptions such as medical needs, an IEP, translation, and contacting parents. Districts choose their own storage methods, and the state set aside $13.5 million to help schools buy storage solutions. Schools may not suspend a student solely for violating the device policy.",
+      "why_it_matters": "Every public school district, charter school and BOCES must have and enforce a bell-to-bell device policy and publish an annual enforcement report that includes non-identifiable demographic data on discipline.",
+      "what_to_watch": "Whether districts post the annual enforcement reports and whether the Legislature or Governor propose changes in the 2027 session.",
+      "how_to_engage": [
+        "Review your district's posted phone-free policy and its annual enforcement report on the district website",
+        "Share feedback with your local board of education at a public meeting",
+        "See the state's implementation resources at ny.gov"
+      ],
+      "timeline": [
+        {
+          "date": "2026-06-01",
+          "text": "Governor's office releases results of an educator survey on the first year of the policy"
+        },
+        {
+          "date": "2026-09-01",
+          "text": "First annual district enforcement reports due to be posted on district websites"
+        }
+      ],
+      "sources": [
+        {
+          "title": "New York State Phone-Free Schools Law",
+          "publisher": "Office of the Governor",
+          "url": "https://www.governor.ny.gov/eliminating-distractions-new-york-schools/new-york-state-phone-free-schools-law"
+        },
+        {
+          "title": "Phone-Free Schools: Implementation Resources",
+          "publisher": "State of New York",
+          "url": "https://www.ny.gov/programs/phone-free-schools-implementation-resources"
+        },
+        {
+          "title": "Governor Hochul Announces Successful Results of New York's Nation-Leading Phone-Free Schools Policy",
+          "publisher": "Office of the Governor",
+          "url": "https://www.governor.ny.gov/news/governor-hochul-announces-successful-results-new-yorks-nation-leading-phone-free-schools",
+          "date": "2026-06-01"
+        },
+        {
+          "title": "NY Phone-Ban Enforcement Reports: What the First Ones Show",
+          "publisher": "TheStandardNY.com",
+          "url": "https://thestandardny.com/article/new-york-phone-ban-enforcement-reports-first-year"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "ny-s10685-focus-act-2026",
+      "kind": "bill",
+      "jurisdiction": "NY",
+      "title": "FOCUS Act: limits on screens, generative AI and ed tech in schools",
+      "official_name": "S10685, Fostering Optimal Classroom Use of Screens (FOCUS) Act",
+      "bill_number": "S10685",
+      "session": "2025-2026",
+      "status": "in_committee",
+      "status_note": "Introduced August 21, 2026 and committed to the Senate Rules Committee; no further action reported, and 2025-2026 bills must be reintroduced in the 2027 session.",
+      "topics": [
+        "phones_screen_time",
+        "ai_guidance",
+        "chatbots",
+        "procurement",
+        "data_privacy"
+      ],
+      "summary": "The bill would require school-issued devices to be free of social media, gaming and messaging platforms, chatbots, generative and conversational AI, and cameras. It would generally require screen-free learning in pre-K through grade 5, let parents and students opt out of screens where a reasonable non-digital alternative exists, and require ed tech companies to register with the Attorney General before offering products to districts.",
+      "why_it_matters": "If enacted, it would change which devices and software districts can issue to students and add a vendor registration step to ed tech procurement.",
+      "what_to_watch": "Whether the bill is reintroduced and assigned to committee after the Legislature convenes on January 6, 2027.",
+      "how_to_engage": [
+        "Contact Sen. Andrew Gounardes's office or your own state senator and Assemblymember",
+        "Track the bill on nysenate.gov"
+      ],
+      "sponsors": [
+        {
+          "name": "Sen. Andrew Gounardes",
+          "role": "Sponsor"
+        },
+        {
+          "name": "Sen. Jamaal Bailey",
+          "role": "Co-sponsor"
+        },
+        {
+          "name": "Sen. Jessica Scarcella-Spanton",
+          "role": "Co-sponsor"
+        }
+      ],
+      "committee": "Senate Rules",
+      "dates": {
+        "introduced": "2026-08-21",
+        "last_action": "2026-08-21"
+      },
+      "timeline": [
+        {
+          "date": "2026-08-21",
+          "text": "Introduced and committed to the Senate Rules Committee"
+        },
+        {
+          "date": "2026-12-01",
+          "text": "Assembly version discussed at the Assembly hearing on AI in K-12 education"
+        }
+      ],
+      "sources": [
+        {
+          "title": "NY State Senate Bill 2025-S10685",
+          "publisher": "New York State Senate",
+          "url": "https://www.nysenate.gov/legislation/bills/2025/S10685"
+        },
+        {
+          "title": "Sen. Gounardes Proposes Landmark Legislation to Regulate Screens, AI and Ed Tech in Schools",
+          "publisher": "New York State Senate",
+          "url": "https://www.nysenate.gov/newsroom/press-releases/2026/andrew-gounardes/sen-gounardes-proposes-landmark-legislation-regulate"
+        },
+        {
+          "title": "Gounardes introduces landmark bill to regulate screens, AI and ed tech in schools",
+          "publisher": "Brooklyn Paper",
+          "url": "https://www.brooklynpaper.com/gounardes-bill-regulate-screens-ai-ed-tech-schools/"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "ny-a9190-s10133-ai-before-high-school",
+      "kind": "bill",
+      "jurisdiction": "NY",
+      "title": "Prohibit most AI in pre-K to grade 8 classrooms",
+      "official_name": "A9190 / S10133, prohibits the use of most artificial intelligence in classrooms prior to high school",
+      "bill_number": "A9190 / S10133",
+      "session": "2025-2026",
+      "status": "in_committee",
+      "status_note": "Both versions remain in their chambers' Education Committees as of December 2026; the Assembly sponsor has said he plans to reintroduce the bill in the 2027 session.",
+      "topics": [
+        "ai_guidance",
+        "ai_literacy"
+      ],
+      "summary": "The bill would prohibit most AI use in pre-K through grade 8 classrooms, with exceptions for diagnostic purposes and explicit instruction interventions for students with disabilities. School staff could still use AI for administrative and planning work. The Commissioner of Education would give districts guidance on permitted uses and best practices.",
+      "why_it_matters": "If enacted, elementary and middle schools would need to review AI tools used with students and align classroom practice with the restriction.",
+      "what_to_watch": "Reintroduction in the 2027-2028 session, expected after the Legislature convenes January 6, 2027.",
+      "how_to_engage": [
+        "Contact Assemblymember Robert Carroll or Sen. Robert Jackson, or your own legislators",
+        "Contact members of the Senate and Assembly Education Committees"
+      ],
+      "sponsors": [
+        {
+          "name": "Assemblymember Robert Carroll",
+          "role": "Assembly sponsor (A9190)"
+        },
+        {
+          "name": "Sen. Robert Jackson",
+          "role": "Senate sponsor (S10133)"
+        }
+      ],
+      "committee": "Assembly Education; Senate Education",
+      "dates": {
+        "introduced": "2025-11-03",
+        "last_action": "2026-04-30"
+      },
+      "timeline": [
+        {
+          "date": "2025-11-03",
+          "text": "A9190 introduced and referred to the Assembly Education Committee"
+        },
+        {
+          "date": "2026-04-30",
+          "text": "Senate companion S10133 introduced and referred to the Senate Education Committee"
+        },
+        {
+          "date": "2026-12-01",
+          "text": "Topic discussed at the joint Assembly hearing on AI in K-12 education"
+        }
+      ],
+      "sources": [
+        {
+          "title": "NY State Assembly Bill 2025-A9190",
+          "publisher": "New York State Senate",
+          "url": "https://www.nysenate.gov/legislation/bills/2025/A9190"
+        },
+        {
+          "title": "NY State Senate Bill 2025-S10133",
+          "publisher": "New York State Senate",
+          "url": "https://www.nysenate.gov/legislation/bills/2025/S10133"
+        },
+        {
+          "title": "State lawmakers weigh testimony on use of artificial intelligence in schools",
+          "publisher": "WXXI News",
+          "url": "https://www.wxxinews.org/local-news/2026-12-02/state-lawmakers-weigh-testimony-on-use-of-artificial-intelligence-in-schools",
+          "date": "2026-12-02"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "ny-s10671-humanoid-robots-schools",
+      "kind": "bill",
+      "jurisdiction": "NY",
+      "title": "Bar AI-enabled humanoid robots from instructional roles in schools",
+      "official_name": "S10671, requires school policies prohibiting AI-enabled humanoid robots in an instructional capacity",
+      "bill_number": "S10671",
+      "session": "2025-2026",
+      "status": "introduced",
+      "status_note": "Introduced by the Senate Education Committee chair in late July 2026; no committee action reported, and the bill would need to be reintroduced in 2027.",
+      "topics": [
+        "ai_guidance",
+        "data_privacy"
+      ],
+      "summary": "The bill would require every school district, charter school and BOCES to adopt a written policy prohibiting AI-enabled humanoid robots from instructional roles. Robots could still be used in robotics, engineering, computer science and AI courses, demonstrations, research and non-instructional tasks. A related Assembly proposal (A11662, at the request of Assemblymember Yudelka Tapia) would bar AI systems or humanoid robots from serving as a primary instructor and restrict collection of biometric and personally identifiable student data by AI systems.",
+      "why_it_matters": "It followed a district's proposed humanoid robot tutoring pilot, which was put on hold while the district worked through student data privacy agreements with NYSED.",
+      "what_to_watch": "Whether the Senate Education Committee takes up a reintroduced version in the 2027 session.",
+      "how_to_engage": [
+        "Contact Sen. Shelley Mayer's office or the Senate Education Committee",
+        "Track the bill on nysenate.gov"
+      ],
+      "sponsors": [
+        {
+          "name": "Sen. Shelley B. Mayer",
+          "role": "Sponsor"
+        }
+      ],
+      "dates": {
+        "introduced": "2026-07-29"
+      },
+      "timeline": [
+        {
+          "date": "2026-07-29",
+          "text": "S10671 introduced"
+        },
+        {
+          "date": "2026-08-03",
+          "text": "News coverage reports companion Assembly proposal by Assemblymember Tapia"
+        }
+      ],
+      "sources": [
+        {
+          "title": "NY State Senate Bill 2025-S10671",
+          "publisher": "New York State Senate",
+          "url": "https://www.nysenate.gov/legislation/bills/2025/S10671"
+        },
+        {
+          "title": "NY State Assembly Bill 2025-A11662",
+          "publisher": "New York State Senate",
+          "url": "https://www.nysenate.gov/legislation/bills/2025/A11662"
+        },
+        {
+          "title": "Senate Ed chair's bill would ban AI-enabled humanoid robots from teaching roles in schools",
+          "publisher": "New York State Senate (In the News)",
+          "url": "https://www.nysenate.gov/newsroom/in-the-news/2026/shelley-b-mayer/senate-ed-chairs-bill-would-ban-ai-enabled-humanoid"
+        },
+        {
+          "title": "New York Bill Would Ban Humanoid Robots in Schools",
+          "publisher": "New York Focus",
+          "url": "https://nysfocus.com/2026/08/03/new-york-humanoid-robot-school-ban",
+          "date": "2026-08-03"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "ny-s9051b-ai-companions-minors",
+      "kind": "bill",
+      "jurisdiction": "NY",
+      "title": "Ban on unsafe AI companion chatbot features for minors",
+      "official_name": "S9051-B / A10379-C, prohibits operators from providing unsafe AI companion features to minors (Chapter 368 of 2026)",
+      "bill_number": "S9051B / A10379C",
+      "session": "2025-2026",
+      "status": "signed",
+      "status_note": "Signed by Governor Hochul on October 28, 2026 as Chapter 368 of the Laws of 2026; reported effective January 1, 2027.",
+      "topics": [
+        "chatbots",
+        "online_safety"
+      ],
+      "summary": "The law adds Article 48 to the General Business Law, barring operators from offering minors AI companion features such as pretending to be a real person, claiming a romantic or authority relationship, encouraging secrecy or isolation, promoting self-harm, eating disorders or substance use, or sexually explicit content. Operators must use reasonable age assurance before offering these features to adults. The Attorney General enforces it.",
+      "why_it_matters": "Students use general-purpose and companion chatbots outside and sometimes inside school; the law sets new limits on what those products can do with minors in New York.",
+      "what_to_watch": "The January 1, 2027 effective date and any Attorney General enforcement or legal challenge.",
+      "how_to_engage": [
+        "Report concerns about chatbot products to the New York Attorney General",
+        "Share the law's protections with families through school communications"
+      ],
+      "sponsors": [
+        {
+          "name": "Sen. Kristen Gonzalez",
+          "role": "Senate sponsor"
+        }
+      ],
+      "dates": {
+        "last_action": "2026-10-28",
+        "effective": "2027-01-01"
+      },
+      "timeline": [
+        {
+          "date": "2026-06-13",
+          "text": "Reported passed unanimously by the Senate (60-0) and Assembly (137-0)"
+        },
+        {
+          "date": "2026-10-28",
+          "text": "Signed by Governor Hochul as Chapter 368"
+        },
+        {
+          "date": "2027-01-01",
+          "text": "Reported effective date"
+        }
+      ],
+      "sources": [
+        {
+          "title": "NY State Senate Bill 2025-S9051B",
+          "publisher": "New York State Senate",
+          "url": "https://www.nysenate.gov/legislation/bills/2025/S9051"
+        },
+        {
+          "title": "Governor Hochul Signs Nation-Leading Legislation to Protect Kids From AI Chatbots and to Ensure Baby Monitor Safety",
+          "publisher": "Office of the Governor",
+          "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-protect-kids-ai-chatbots-and-ensure-baby",
+          "date": "2026-10-28"
+        },
+        {
+          "title": "New York Enacts AI Chatbot Safeguards for Minors",
+          "publisher": "Holland & Knight",
+          "url": "https://www.hklaw.com/en/insights/publications/2026/11/new-york-enacts-ai-chatbot-safeguards-for-minors"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17",
+      "next": {
+        "date": "2027-01-01",
+        "what": "Law takes effect",
+        "where": "Statewide"
+      }
+    },
+    {
+      "id": "ny-safe-for-kids-act-rules",
+      "kind": "rule",
+      "jurisdiction": "NY",
+      "title": "Final SAFE for Kids Act rules on addictive feeds, age checks and parental consent",
+      "official_name": "SAFE for Kids Act final rules, New York Attorney General",
+      "status": "final",
+      "status_note": "Final rules released July 28, 2026 and published in the State Register July 29, 2026; the Act takes effect January 25, 2027.",
+      "topics": [
+        "online_safety",
+        "phones_screen_time",
+        "data_privacy"
+      ],
+      "summary": "The rules define which platforms with addictive feeds must comply, based on time spent in feeds and user-count thresholds, and set standards for determining users' age and obtaining parental consent. At least one age assurance method must work without a government-issued ID. Violations can carry penalties of up to $5,000 each.",
+      "why_it_matters": "The rules change how social media feeds and overnight notifications work for New York users under 18, which affects students' online experience outside school.",
+      "what_to_watch": "The January 25, 2027 effective date and any legal challenges to the rules.",
+      "how_to_engage": [
+        "Read the Attorney General's SAFE for Kids Act resource page",
+        "Report suspected violations to the Attorney General's office"
+      ],
+      "dates": {
+        "last_action": "2026-07-29",
+        "effective": "2027-01-25"
+      },
+      "next": {
+        "date": "2027-01-25",
+        "what": "SAFE for Kids Act takes effect",
+        "where": "Statewide"
+      },
+      "timeline": [
+        {
+          "date": "2026-07-28",
+          "text": "Attorney General and Governor release final rules"
+        },
+        {
+          "date": "2026-07-29",
+          "text": "Final rules published in the State Register"
+        },
+        {
+          "date": "2027-01-25",
+          "text": "Act takes effect, 180 days after publication"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Attorney General James and Governor Hochul Release Final SAFE for Kids Act Rules to Protect Children Online",
+          "publisher": "New York Attorney General",
+          "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-and-governor-hochul-release-final-safe-kids-act-rules",
+          "date": "2026-07-28"
+        },
+        {
+          "title": "SAFE for Kids Act",
+          "publisher": "New York Attorney General",
+          "url": "https://ag.ny.gov/safe-for-kids-act-final-rule"
+        },
+        {
+          "title": "New York Publishes Final SAFE For Kids Act Rules",
+          "publisher": "Inside Privacy (Covington)",
+          "url": "https://www.insideprivacy.com/childrens-privacy/new-york-publishes-final-safe-for-kids-act-rules/"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "ny-s7892-ai-literacy-curriculum",
+      "kind": "bill",
+      "jurisdiction": "NY",
+      "title": "Commissioner recommendations on AI literacy in the K-12 curriculum",
+      "official_name": "S7892-A / A7029, directs the Commissioner of Education to make recommendations to the Board of Regents on AI system literacy instruction",
+      "bill_number": "S7892A / A7029",
+      "session": "2025-2026",
+      "status": "in_committee",
+      "status_note": "Last recorded action was a referral to the Senate Education Committee on January 7, 2026; the Assembly version is in the Assembly Education Committee.",
+      "topics": [
+        "ai_literacy"
+      ],
+      "summary": "The bill would direct the Commissioner of Education to recommend to the Board of Regents whether to add AI literacy instruction at the elementary, junior high and senior high levels, within 180 days. The Regents would vote on the recommendation within 60 days and adopt guidelines if the curriculum is adopted.",
+      "why_it_matters": "It would create a formal state process for deciding whether AI literacy becomes part of the curriculum.",
+      "what_to_watch": "Whether the bill is reintroduced in the 2027-2028 session.",
+      "how_to_engage": [
+        "Contact Sen. Kristen Gonzalez or members of the Senate and Assembly Education Committees"
+      ],
+      "sponsors": [
+        {
+          "name": "Sen. Kristen Gonzalez",
+          "role": "Sponsor"
+        }
+      ],
+      "committee": "Senate Education",
+      "dates": {
+        "introduced": "2025-05-13",
+        "last_action": "2026-01-07"
+      },
+      "timeline": [
+        {
+          "date": "2025-05-13",
+          "text": "Introduced and referred to the Senate Education Committee"
+        },
+        {
+          "date": "2026-01-07",
+          "text": "Re-referred to the Senate Education Committee at the start of the 2026 session"
+        }
+      ],
+      "sources": [
+        {
+          "title": "NY State Senate Bill 2025-S7892A",
+          "publisher": "New York State Senate",
+          "url": "https://www.nysenate.gov/legislation/bills/2025/S7892"
+        },
+        {
+          "title": "NY State Assembly Bill 2025-A7029",
+          "publisher": "New York State Senate",
+          "url": "https://www.nysenate.gov/legislation/bills/2025/A7029"
+        },
+        {
+          "title": "NY S07892 | 2025-2026",
+          "publisher": "LegiScan",
+          "url": "https://legiscan.com/NY/bill/S07892/2025"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "ny-s10049-dasa-ai-likeness",
+      "kind": "bill",
+      "jurisdiction": "NY",
+      "title": "Add AI deepfakes of a person's likeness or voice to school cyberbullying law",
+      "official_name": "S10049, updates the definition of cyberbullying in the Dignity for All Students Act to include AI mimicry of a person's likeness or voice without consent",
+      "bill_number": "S10049",
+      "session": "2025-2026",
+      "status": "in_committee",
+      "status_note": "Introduced April 24, 2026; LegiScan shows a last action on May 28, 2026 (referral to Education) and does not show enactment.",
+      "topics": [
+        "deepfakes",
+        "online_safety"
+      ],
+      "summary": "The bill would add intentionally using AI to mimic or alter a person's likeness or voice without consent to the definition of cyberbullying under the Dignity for All Students Act (DASA).",
+      "why_it_matters": "It would make clear that AI-generated impersonation of students or staff falls under schools' existing DASA anti-bullying duties.",
+      "what_to_watch": "Whether a version is reintroduced in the 2027-2028 session.",
+      "how_to_engage": [
+        "Contact Sen. Robert Jackson or members of the Senate and Assembly Education Committees"
+      ],
+      "sponsors": [
+        {
+          "name": "Sen. Robert Jackson",
+          "role": "Sponsor"
+        }
+      ],
+      "committee": "Education",
+      "dates": {
+        "introduced": "2026-04-24",
+        "last_action": "2026-05-28"
+      },
+      "timeline": [
+        {
+          "date": "2026-04-24",
+          "text": "Introduced and referred to the Senate Education Committee"
+        },
+        {
+          "date": "2026-05-28",
+          "text": "Referred to Education (last recorded action)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "NY State Senate Bill 2025-S10049",
+          "publisher": "New York State Senate",
+          "url": "https://www.nysenate.gov/legislation/bills/2025/S10049"
+        },
+        {
+          "title": "NY S10049 | 2025-2026",
+          "publisher": "LegiScan",
+          "url": "https://legiscan.com/NY/bill/S10049/2025?guid=7gkbETheug82oQXPqPWzTv"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "ny-nysed-ai-guidance-development",
+      "kind": "guidance",
+      "jurisdiction": "NY",
+      "title": "NYSED statewide AI guidance for schools (in development)",
+      "official_name": "New York State Education Department statewide guidance on AI and emerging technologies in schools (not yet issued)",
+      "status": "proposed",
+      "status_note": "As of December 2026 NYSED has not issued statewide K-12 AI guidance; at the December 1, 2026 Assembly hearing department officials said comprehensive guidance was still being developed.",
+      "topics": [
+        "ai_guidance",
+        "data_privacy",
+        "teacher_training"
+      ],
+      "summary": "New York has no statewide policy on AI use in K-12 schools, and each district sets its own approach within state data privacy and security law. A NYSED spokesperson said in July 2026 that the department had been developing statewide guidance for months; any such guidance would need Board of Regents approval. An AI framework was presented to the Board of Regents in March 2024.",
+      "why_it_matters": "Without statewide guidance, districts write their own AI policies, and practice can differ between and within districts.",
+      "what_to_watch": "Whether draft guidance appears on a Board of Regents agenda, such as the January 11-12, 2027 meeting.",
+      "how_to_engage": [
+        "Watch Board of Regents meeting agendas and webcasts at regents.nysed.gov",
+        "Submit comments to NYSED and your Regent when draft guidance is released"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-01",
+          "text": "NYSED officials tell Assembly hearing guidance is still being developed and that local districts are best positioned to choose tools"
+        }
+      ],
+      "sources": [
+        {
+          "title": "New York pushed on AI in schools after classroom robot's plug is pulled",
+          "publisher": "Times Union",
+          "url": "https://www.timesunion.com/state/article/new-york-pushed-ai-schools-classroom-robot-22361954.php"
+        },
+        {
+          "title": "New York lawmakers clash with NYSED over lack of statewide school AI policy",
+          "publisher": "Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/york-lawmakers-clash-nysed-over-120012835.html"
+        },
+        {
+          "title": "NY doesn't have a statewide policy for AI in schools. Should it?",
+          "publisher": "Times Union",
+          "url": "https://www.timesunion.com/capitol/article/ny-lawmakers-weigh-statewide-ai-rules-new-york-22558577.php"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "ny-assembly-hearing-ai-k12-2026-12-01",
+      "kind": "event",
+      "jurisdiction": "NY",
+      "title": "Assembly public hearing on Artificial Intelligence in K-12 Education",
+      "official_name": "Joint public hearing: Artificial Intelligence in K-12 Education (Assembly Committees on Education; Science and Technology; Libraries and Education Technology)",
+      "status": "held",
+      "status_note": "Held December 1, 2026 in Albany; a recording is listed in the Assembly hearing archive.",
+      "topics": [
+        "ai_guidance",
+        "ai_literacy",
+        "data_privacy",
+        "phones_screen_time"
+      ],
+      "summary": "Three Assembly committees chaired by Assemblymembers Michael Benedetto, Steven Otis and Robert Carroll took invited testimony on AI in K-12 classrooms. Witnesses included NYSED officials, the Attorney General's office and NYSUT, which presented its recommended grade-level limits on student-facing AI. NYSED officials said they did not believe the department has authority for broad technology restrictions and would defer to the Legislature.",
+      "why_it_matters": "Testimony from the hearing is expected to inform AI-in-schools bills in the 2027 session.",
+      "what_to_watch": "Bills reintroduced or filed after the Legislature convenes on January 6, 2027.",
+      "how_to_engage": [
+        "Watch the hearing recording in the Assembly hearing archive",
+        "Send written comments to the committee chairs"
+      ],
+      "event": {
+        "date": "2026-12-01",
+        "time": "10:00 AM ET",
+        "where": "Hamilton Hearing Room B, Legislative Office Building, 2nd Floor, Albany",
+        "host": "Assembly Committees on Education; Science and Technology; Libraries and Education Technology"
+      },
+      "timeline": [
+        {
+          "date": "2026-06-01",
+          "text": "NYSUT board adopts resolution calling for limits on screen time and student-facing AI"
+        },
+        {
+          "date": "2026-11-24",
+          "text": "Hearing announced in news coverage"
+        },
+        {
+          "date": "2026-12-01",
+          "text": "Hearing held in Albany"
+        }
+      ],
+      "sources": [
+        {
+          "title": "N.Y. Assembly investigating AI usage in the classroom",
+          "publisher": "Spectrum News",
+          "url": "https://spectrumlocalnews.com/nys/central-ny/politics/2026/12/01/ai-in-schools",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "State lawmakers weigh testimony on use of artificial intelligence in schools",
+          "publisher": "WXXI News",
+          "url": "https://www.wxxinews.org/local-news/2026-12-02/state-lawmakers-weigh-testimony-on-use-of-artificial-intelligence-in-schools",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "NYSUT calls for limits on screen time, student-facing AI in schools",
+          "publisher": "NYSUT",
+          "url": "https://www.nysut.org/news/2026/may/media-release-ed-tech"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "ny-hochul-2026-kids-online-proposals",
+      "kind": "executive",
+      "jurisdiction": "NY",
+      "title": "Governor's 2026 State of the State proposals on kids online safety and AI chatbots",
+      "official_name": "Protecting Our Kids: 2026 State of the State proposals to protect kids online and restrict AI chatbots",
+      "status": "final",
+      "status_note": "Proposed January 5, 2026; parts were later enacted, including AI chatbot safeguards for minors signed October 28, 2026.",
+      "topics": [
+        "online_safety",
+        "chatbots"
+      ],
+      "summary": "The Governor proposed expanding platform age verification requirements, including for online gaming platforms, restricting integrated AI chatbot features on social media for children, and limiting direct messages to minors from non-connections. The adopted budget required AI chatbots to disclose they are not human.",
+      "why_it_matters": "These proposals shaped 2026 state laws on how chatbots and platforms interact with minors.",
+      "what_to_watch": "Follow-up proposals in the January 20, 2027 State of the State.",
+      "how_to_engage": [
+        "Read the 2026 State of the State book",
+        "Contact the Governor's office or your legislators"
+      ],
+      "timeline": [
+        {
+          "date": "2026-01-05",
+          "text": "Governor announces kids online safety and AI chatbot proposals"
+        },
+        {
+          "date": "2026-10-28",
+          "text": "Governor signs AI companion chatbot safeguards for minors (S9051-B)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Protecting Our Kids: Governor Hochul Announces Nation-Leading Proposals to Protect Kids Online, Restrict AI Chatbots and Combat the Youth Mental Health Crisis",
+          "publisher": "Office of the Governor",
+          "url": "https://www.governor.ny.gov/news/protecting-our-kids-governor-hochul-announces-nation-leading-proposals-protect-kids-online"
+        },
+        {
+          "title": "Governor Hochul's State of The State 2026 Book",
+          "publisher": "State of New York",
+          "url": "https://digital.ny.gov/state-of-the-state-book-2026/"
+        },
+        {
+          "title": "Hochul seeks additional social media safeguards for kids",
+          "publisher": "WXXI News",
+          "url": "https://www.wxxinews.org/new-york-public-news-network/2026-01-05/hochul-seeks-additional-social-media-safeguards-for-kids",
+          "date": "2026-01-05"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "ny-legislature-2027-session-convenes",
+      "kind": "event",
+      "jurisdiction": "NY",
+      "title": "New York Legislature convenes the 2027 session",
+      "official_name": "2027 Legislative Session convenes",
+      "status": "scheduled",
+      "status_note": "The Assembly's 2027 session calendar lists January 6, 2027 as the opening day; the last scheduled session day is June 9, 2027.",
+      "topics": [
+        "ai_guidance",
+        "phones_screen_time",
+        "online_safety"
+      ],
+      "summary": "The 2027-2028 legislative session begins January 6, 2027. Bills from the 2025-2026 session that were not enacted, including several AI-in-schools bills, must be reintroduced with new numbers.",
+      "why_it_matters": "This starts the window for new bills on AI in schools, AI literacy, chatbots and screen time.",
+      "what_to_watch": "Which AI-in-education bills are reintroduced and assigned to committees in January 2027.",
+      "how_to_engage": [
+        "Track new bills on nysenate.gov and nyassembly.gov",
+        "Contact your state senator and Assemblymember early in the session"
+      ],
+      "event": {
+        "date": "2027-01-06",
+        "where": "State Capitol, Albany",
+        "host": "New York State Legislature"
+      },
+      "next": {
+        "date": "2027-01-06",
+        "what": "2027 session convenes",
+        "where": "State Capitol, Albany"
+      },
+      "sources": [
+        {
+          "title": "2027 Legislative Session Calendar",
+          "publisher": "New York State Assembly",
+          "url": "https://nyassembly.gov/write/upload/leg/session_cal/session_calendar_2027.pdf"
+        },
+        {
+          "title": "Legislative Session Calendar",
+          "publisher": "New York State Assembly",
+          "url": "https://nyassembly.gov/leg/calendar/"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "ny-regents-meeting-2027-01",
+      "kind": "event",
+      "jurisdiction": "NY",
+      "title": "Board of Regents meeting, January 2027",
+      "official_name": "New York State Board of Regents monthly meeting",
+      "status": "scheduled",
+      "status_note": "The Board of Regents lists January 11-12, 2027 as its next meeting dates, followed by February 8-9 and March 15-16, 2027.",
+      "topics": [
+        "ai_guidance"
+      ],
+      "summary": "The Board of Regents sets state education policy and would need to approve any statewide AI guidance for schools. Meetings are open to the public and webcast.",
+      "why_it_matters": "Any NYSED AI guidance or related policy item would come before the Regents at a meeting like this one.",
+      "what_to_watch": "Whether the posted agenda includes an AI-related item.",
+      "how_to_engage": [
+        "Check the agenda and webcast at regents.nysed.gov",
+        "Contact your Regent before the meeting"
+      ],
+      "event": {
+        "date": "2027-01-11",
+        "where": "Albany, with webcast",
+        "livestream": "https://www.regents.nysed.gov/meetings",
+        "host": "New York State Board of Regents"
+      },
+      "next": {
+        "date": "2027-01-11",
+        "what": "Board of Regents meeting (January 11-12)",
+        "where": "Albany",
+        "livestream": "https://www.regents.nysed.gov/meetings"
+      },
+      "sources": [
+        {
+          "title": "Upcoming Meetings",
+          "publisher": "New York State Board of Regents",
+          "url": "https://www.regents.nysed.gov/meetings/dates"
+        },
+        {
+          "title": "Meetings",
+          "publisher": "New York State Board of Regents",
+          "url": "https://www.regents.nysed.gov/meetings"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "ny-state-of-the-state-2027",
+      "kind": "event",
+      "jurisdiction": "NY",
+      "title": "Governor Hochul's 2027 State of the State address",
+      "official_name": "2027 State of the State Address",
+      "status": "scheduled",
+      "status_note": "Scheduled for January 20, 2027 according to news reports; the Governor said in November 2026 that AI regulation will be a key topic.",
+      "topics": [
+        "ai_guidance",
+        "online_safety"
+      ],
+      "summary": "The Governor will lay out her second-term agenda. She said in November 2026 that the address would address AI issues; reporting points to frontier AI model regulation, and no specific school AI proposals have been announced.",
+      "why_it_matters": "State of the State proposals often become budget or legislative items affecting schools, as with the 2025 phone restriction and 2026 chatbot proposals.",
+      "what_to_watch": "Whether the address includes proposals on AI or screens in schools.",
+      "how_to_engage": [
+        "Watch the address and read the State of the State book on governor.ny.gov"
+      ],
+      "event": {
+        "date": "2027-01-20",
+        "where": "Albany",
+        "host": "Office of the Governor"
+      },
+      "next": {
+        "date": "2027-01-20",
+        "what": "State of the State address",
+        "where": "Albany"
+      },
+      "sources": [
+        {
+          "title": "Save the date: Hochul's State of the State and what may be in it",
+          "publisher": "Times Union",
+          "url": "https://www.timesunion.com/capitol/article/save-date-hochul-s-state-state-22583648.php"
+        },
+        {
+          "title": "AI regulation will be a key topic in State of the State address, Hochul says",
+          "publisher": "City & State New York",
+          "url": "https://www.cityandstateny.com/policy/2026/11/ai-regulation-will-be-key-topic-state-state-address-hochul-says/417439/"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "us-eo-14277-ai-education-2025",
+      "kind": "executive",
+      "jurisdiction": "US",
+      "title": "Executive order on AI education for American youth",
+      "official_name": "Executive Order 14277, Advancing Artificial Intelligence Education for American Youth",
+      "status": "in_effect",
+      "status_note": "In effect since signing on 2025-04-23; the 2026-27 round of the Presidential Challenge it created (renamed the Presidential SI Challenge) closes registration on 2026-12-18.",
+      "topics": [
+        "ai_literacy",
+        "teacher_training",
+        "funding",
+        "workforce"
+      ],
+      "summary": "The order created the White House Task Force on AI Education, chaired by the Director of the Office of Science and Technology Policy, and directed it to plan a Presidential AI Challenge for students and educators. It calls for public-private partnerships to develop K-12 AI literacy resources and directs the Secretary of Education to prioritize AI in discretionary grant programs for teacher training. It does not create new dedicated federal funding or a national curriculum.",
+      "why_it_matters": "It is the main federal policy statement on AI education for K-12 and drives the Education Department's AI grant priority and the national student AI competition.",
+      "what_to_watch": "Registration for the 2026-27 Presidential SI Challenge closes 2026-12-18 at 5:00 PM ET, with project submissions due 2026-12-23.",
+      "how_to_engage": [
+        "Review the challenge rules and timeline on the official ORISE challenge site before registering a team",
+        "A team leader age 21 or older (for example a teacher) must register each team"
+      ],
+      "dates": {
+        "introduced": "2025-04-23",
+        "last_action": "2026-06-09",
+        "effective": "2025-04-23"
+      },
+      "next": {
+        "date": "2026-12-18",
+        "time": "5:00 PM ET",
+        "what": "Presidential SI Challenge registration deadline",
+        "where": "Online"
+      },
+      "timeline": [
+        {
+          "date": "2025-04-23",
+          "text": "President signs Executive Order 14277."
+        },
+        {
+          "date": "2025-04-28",
+          "text": "Order published in the Federal Register."
+        },
+        {
+          "date": "2026-06-09",
+          "text": "First Presidential AI Challenge national champions honored at a White House ceremony; the challenge drew more than 20,000 students."
+        },
+        {
+          "date": "2026-12-18",
+          "text": "Registration deadline for the 2026-27 round, now called the Presidential SI (Super Intelligence) Challenge."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Advancing Artificial Intelligence Education for American Youth",
+          "publisher": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2025/04/28/2025-07368/advancing-artificial-intelligence-education-for-american-youth",
+          "date": "2025-04-28"
+        },
+        {
+          "title": "Advancing Artificial Intelligence Education for American Youth",
+          "publisher": "The White House",
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/04/advancing-artificial-intelligence-education-for-american-youth/",
+          "date": "2025-04-23"
+        },
+        {
+          "title": "Important Dates | Presidential SI Challenge",
+          "publisher": "ORISE",
+          "url": "https://orise.orau.gov/si-challenge/seal/timeline.html"
+        },
+        {
+          "title": "First Lady Melania Trump Honors America's Next Generation of Top AI Talent at Historic Presidential AI Challenge Awards Ceremony",
+          "publisher": "The White House",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/06/first-lady-melania-trump-honors-americas-next-generation-of-top-ai-talent-at-historic-presidential-ai-challenge-awards-ceremony/",
+          "date": "2026-06-09"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "us-eo-14365-state-ai-laws-2025",
+      "kind": "executive",
+      "jurisdiction": "US",
+      "title": "Executive order targeting state AI laws, with a child-safety carve-out",
+      "official_name": "Executive Order 14365, Ensuring a National Policy Framework for Artificial Intelligence",
+      "status": "in_effect",
+      "status_note": "In effect since 2025-12-11; a non-binding White House National Policy Framework for AI followed on 2026-03-20.",
+      "topics": [
+        "ai_guidance",
+        "online_safety"
+      ],
+      "summary": "The order sets up a Justice Department AI Litigation Task Force to challenge state AI laws, directs the Commerce Department to evaluate state AI laws it considers onerous, and ties some federal broadband (BEAD) non-deployment funds to that evaluation. It also calls for a legislative recommendation on a national AI framework, which by its terms may not propose preempting otherwise lawful state AI laws on child safety, AI compute and data center infrastructure, or state government procurement. The order itself does not preempt any state law.",
+      "why_it_matters": "State laws on AI in schools and on chatbots and minors may fall under the child-safety carve-out, but other state AI rules that touch education could be reviewed or challenged.",
+      "what_to_watch": "Whether the Commerce evaluation of state AI laws is published and whether the AI Litigation Task Force files any lawsuits.",
+      "how_to_engage": [
+        "Follow state attorney general and legislative responses in your state",
+        "Watch for congressional bills that would set a national AI framework"
+      ],
+      "dates": {
+        "introduced": "2025-12-11",
+        "last_action": "2026-03-20",
+        "effective": "2025-12-11"
+      },
+      "timeline": [
+        {
+          "date": "2025-12-11",
+          "text": "President signs Executive Order 14365."
+        },
+        {
+          "date": "2025-12-16",
+          "text": "Order published in the Federal Register."
+        },
+        {
+          "date": "2026-01-09",
+          "text": "Justice Department AI Litigation Task Force established."
+        },
+        {
+          "date": "2026-03-11",
+          "text": "Deadline for the Commerce Department's evaluation of state AI laws; reports conflict on whether it was publicly released."
+        },
+        {
+          "date": "2026-03-20",
+          "text": "White House releases a non-binding National Policy Framework for AI."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Ensuring a National Policy Framework for Artificial Intelligence",
+          "publisher": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2025/12/16/2025-23092/ensuring-a-national-policy-framework-for-artificial-intelligence",
+          "date": "2025-12-16"
+        },
+        {
+          "title": "Ensuring a National Policy Framework for Artificial Intelligence",
+          "publisher": "The White House",
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/12/eliminating-state-law-obstruction-of-national-artificial-intelligence-policy/",
+          "date": "2025-12-11"
+        },
+        {
+          "title": "White House Releases a National Policy Framework for Artificial Intelligence",
+          "publisher": "Holland & Knight",
+          "url": "https://www.hklaw.com/en/insights/publications/2026/03/white-house-releases-a-national-policy-framework-for-artificial"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "us-ed-ai-dear-colleague-2025",
+      "kind": "guidance",
+      "jurisdiction": "US",
+      "title": "Education Dept. letter: federal grant funds can be used for AI",
+      "official_name": "U.S. Department of Education Dear Colleague Letter on using federal grant funds to improve education outcomes using artificial intelligence (July 22, 2025)",
+      "status": "in_effect",
+      "status_note": "Issued 2025-07-22 and remains the Department's main AI guidance to grantees; it is guidance, not a regulation.",
+      "topics": [
+        "ai_guidance",
+        "funding",
+        "teacher_training",
+        "data_privacy"
+      ],
+      "summary": "The letter from the Secretary of Education says AI uses such as instructional tools, tutoring, advising and educator training can be allowable costs under existing federal formula and discretionary grant programs, if they meet each program's requirements. It sets out principles including that AI should be educator-led, ethical, accessible and transparent, and that systems must protect student data under federal privacy laws such as FERPA.",
+      "why_it_matters": "Districts can use existing federal funds (for example Title I, II or IV) for AI tools and training, but must still meet privacy and program rules.",
+      "what_to_watch": "Any updated federal guidance on AI and FERPA; the Department's student privacy office says its FERPA guidance is under review.",
+      "how_to_engage": [
+        "Ask your district's federal programs office how AI purchases fit within grant plans",
+        "Review the letter's principles when updating district AI policies"
+      ],
+      "dates": {
+        "introduced": "2025-07-22",
+        "last_action": "2025-07-22"
+      },
+      "timeline": [
+        {
+          "date": "2025-07-22",
+          "text": "Department issues the Dear Colleague Letter and announces a proposed supplemental grant priority on AI."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Dear Colleague Letter on AI (July 22, 2025)",
+          "publisher": "U.S. Department of Education",
+          "url": "https://www.ed.gov/media/document/opepd-ai-dear-colleague-letter-7222025-110427.pdf",
+          "date": "2025-07-22"
+        },
+        {
+          "title": "U.S. Department of Education Issues Guidance on Artificial Intelligence Use in Schools, Proposes Additional Supplemental Priority",
+          "publisher": "U.S. Department of Education",
+          "url": "https://www.ed.gov/about/news/press-release/us-department-of-education-issues-guidance-artificial-intelligence-use-schools-proposes-additional-supplemental-priority",
+          "date": "2025-07-22"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "us-ed-ai-grant-priority-2026",
+      "kind": "rule",
+      "jurisdiction": "US",
+      "title": "Final federal grant priority on advancing AI in education",
+      "official_name": "Final Priority and Definitions - Secretary's Supplemental Priority and Definitions on Advancing Artificial Intelligence in Education (Docket ED-2025-OS-0118)",
+      "status": "in_effect",
+      "status_note": "Final notice published 2026-04-13; a separate proposal published 2026-11-05 would rename it to refer to 'Super Intelligence'.",
+      "topics": [
+        "ai_literacy",
+        "teacher_training",
+        "funding"
+      ],
+      "summary": "The Education Department finalized a supplemental priority and definitions it can use in discretionary grant competitions to favor projects on AI literacy, AI in teaching and learning, and educator training on AI. The Secretary can use the whole priority or parts of it in any competition. In response to more than 300 public comments, the final version added language supporting universal design for learning.",
+      "why_it_matters": "Grant applicants, including districts and their partners, may earn extra points or need to address AI to compete for some federal discretionary grants.",
+      "what_to_watch": "Which grant competitions use the priority and whether the proposed renaming to 'Super Intelligence' is finalized.",
+      "how_to_engage": [
+        "Check notices inviting applications for federal grant competitions for this priority",
+        "Read public comments on the docket at Regulations.gov"
+      ],
+      "dates": {
+        "introduced": "2025-07-21",
+        "last_action": "2026-04-13"
+      },
+      "timeline": [
+        {
+          "date": "2025-07-21",
+          "text": "Proposed priority published in the Federal Register for public comment."
+        },
+        {
+          "date": "2026-04-13",
+          "text": "Final priority and definitions published in the Federal Register."
+        },
+        {
+          "date": "2026-11-05",
+          "text": "Department proposes amending the priority to use 'Super Intelligence (SI)' in place of 'Artificial Intelligence (AI)'."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Final Priority and Definitions on Advancing Artificial Intelligence in Education",
+          "publisher": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/04/13/2026-07087/final-priority-and-definitions-secretarys-supplemental-priority-and-definitions-on-advancing",
+          "date": "2026-04-13"
+        },
+        {
+          "title": "Proposed Priority and Definitions on Advancing Artificial Intelligence in Education",
+          "publisher": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2025/07/21/2025-13650/proposed-priority-and-definitions-secretarys-supplemental-priority-and-definitions-on-advancing",
+          "date": "2025-07-21"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "us-ed-si-priorities-proposed-2026",
+      "kind": "rule",
+      "jurisdiction": "US",
+      "title": "Proposal to rename federal AI grant priority to 'Super Intelligence'",
+      "official_name": "Proposed Priorities and Definitions - Secretary's Supplemental Priorities and Definitions (Docket ED-2026-OS-3169)",
+      "status": "proposed",
+      "status_note": "Published 2026-11-05; a secondary summary reports the comment period closed 2026-12-07, and no final notice has been found.",
+      "topics": [
+        "ai_guidance",
+        "funding"
+      ],
+      "summary": "The proposal would amend four existing supplemental grant priority notices, including the April 2026 AI-in-education priority, to replace 'Artificial Intelligence' and 'AI' with 'Super Intelligence' and 'SI', and rename it 'Advancing Super Intelligence in Education'. It follows Executive Order 14434 (2026-09-29), which directs agencies to use the new terms in non-statutory documents and defines them by reference to the existing federal statutory definition of artificial intelligence.",
+      "why_it_matters": "Federal grant notices and guidance for schools may start using 'Super Intelligence' or 'SI' to mean what was previously called AI; the underlying definition is unchanged.",
+      "what_to_watch": "Publication of a final notice in the Federal Register.",
+      "how_to_engage": [
+        "Read the proposal and submitted comments on Regulations.gov (docket ED-2026-OS-3169)"
+      ],
+      "dates": {
+        "introduced": "2026-11-05",
+        "last_action": "2026-11-05"
+      },
+      "timeline": [
+        {
+          "date": "2026-09-29",
+          "text": "Executive Order 14434, Inaugurating the Era of Super Intelligence, is signed."
+        },
+        {
+          "date": "2026-10-02",
+          "text": "Executive Order 14434 published in the Federal Register."
+        },
+        {
+          "date": "2026-11-05",
+          "text": "Education Department publishes proposed amendments to its supplemental priorities."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Proposed Priorities and Definitions - Secretary's Supplemental Priorities and Definitions",
+          "publisher": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/11/05/2026-22615/proposed-priorities-and-definitions-secretarys-supplemental-priorities-and-definitions",
+          "date": "2026-11-05"
+        },
+        {
+          "title": "Docket ED-2026-OS-3169",
+          "publisher": "Regulations.gov",
+          "url": "https://www.regulations.gov/document/ED-2026-OS-3169-0001"
+        },
+        {
+          "title": "Inaugurating the Era of Super Intelligence",
+          "publisher": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/10/02/2026-20321/inaugurating-the-era-of-super-intelligence",
+          "date": "2026-10-02"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "us-ed-edtech-screentime-dcl-2026",
+      "kind": "guidance",
+      "jurisdiction": "US",
+      "title": "Education Dept. guidance on ed tech and screen time in schools",
+      "official_name": "U.S. Department of Education, Office of Elementary and Secondary Education, Dear Colleague Letter: Guidance on Education Technology and Screen Time in Schools (August 20, 2026)",
+      "status": "in_effect",
+      "status_note": "Issued 2026-08-20 as non-binding guidance.",
+      "topics": [
+        "phones_screen_time",
+        "procurement",
+        "ai_guidance"
+      ],
+      "summary": "The letter asks states and districts to judge education technology by evidence of learning outcomes and instructional value rather than by screen time alone, and to look for evidence of effectiveness when buying or renewing products. It asks vendors to publish independent evaluations of their products' impact where feasible. It extends the principles of the July 2025 AI letter to education technology generally and sets no screen-time limits.",
+      "why_it_matters": "It gives districts a federal framework for ed tech purchasing and renewal decisions at a time when several states and districts are restricting classroom screen time.",
+      "what_to_watch": "How states with new screen-time limits respond, and whether the Department issues further evidence or procurement resources.",
+      "how_to_engage": [
+        "Use the letter's questions when reviewing ed tech contracts and renewals",
+        "Ask vendors for independent evidence of learning impact"
+      ],
+      "dates": {
+        "introduced": "2026-08-20",
+        "last_action": "2026-08-20"
+      },
+      "timeline": [
+        {
+          "date": "2025-07-22",
+          "text": "Department issues AI Dear Colleague Letter with principles for AI use."
+        },
+        {
+          "date": "2026-08-20",
+          "text": "Department issues guidance on education technology and screen time."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Guidance on Education Technology and Screen Time in Schools",
+          "publisher": "U.S. Department of Education",
+          "url": "https://www.ed.gov/media/document/guidance-education-technology-and-screentime-schools-114386.pdf",
+          "date": "2026-08-20"
+        },
+        {
+          "title": "U.S. Department of Education Releases Guidance on Responsible Use of Education Technology in the Classroom",
+          "publisher": "U.S. Department of Education",
+          "url": "https://www.ed.gov/about/news/press-release/us-department-of-education-releases-guidance-responsible-use-of-education-technology-classroom",
+          "date": "2026-08-20"
+        },
+        {
+          "title": "Education Department goes to ed tech's defense in new guidance",
+          "publisher": "K-12 Dive",
+          "url": "https://www.k12dive.com/news/education-department-goes-to-ed-techs-defense-in-new-guidance/828425/"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "us-ftc-coppa-rule-2025",
+      "kind": "rule",
+      "jurisdiction": "US",
+      "title": "Updated children's online privacy (COPPA) rule now fully in force",
+      "official_name": "FTC Children's Online Privacy Protection Rule amendments, 16 CFR Part 312 (final rule, 90 FR, April 22, 2025)",
+      "status": "in_effect",
+      "status_note": "Effective 2025-06-23; the general compliance deadline of 2026-04-22 has passed.",
+      "topics": [
+        "data_privacy",
+        "online_safety"
+      ],
+      "summary": "The FTC amended the COPPA Rule, which governs collection of personal information from children under 13 by websites and online services, including ed tech. The amendments include new requirements such as separate parental consent for disclosing children's data to third parties and a written information security program, with most provisions requiring compliance by 2026-04-22. In February 2026 the FTC issued a policy statement limiting enforcement when general-audience services collect data solely to verify a user's age, under conditions.",
+      "why_it_matters": "Ed tech vendors serving children under 13 must meet the updated rule, which affects district vendor reviews and data agreements.",
+      "what_to_watch": "FTC enforcement actions under the amended rule.",
+      "how_to_engage": [
+        "Ask ed tech vendors to confirm compliance with the amended COPPA Rule",
+        "Report suspected violations to the FTC"
+      ],
+      "dates": {
+        "introduced": "2025-04-22",
+        "last_action": "2026-04-22",
+        "effective": "2025-06-23"
+      },
+      "timeline": [
+        {
+          "date": "2025-04-22",
+          "text": "Final rule published in the Federal Register."
+        },
+        {
+          "date": "2025-06-23",
+          "text": "Rule takes effect."
+        },
+        {
+          "date": "2026-02-25",
+          "text": "FTC issues a policy statement on age-verification data collection."
+        },
+        {
+          "date": "2026-04-22",
+          "text": "General compliance deadline."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Children's Online Privacy Protection Rule",
+          "publisher": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2025/04/22/2025-05904/childrens-online-privacy-protection-rule",
+          "date": "2025-04-22"
+        },
+        {
+          "title": "FTC prioritizes COPPA enforcement as new compliance obligations take effect",
+          "publisher": "Davis Polk",
+          "url": "https://www.davispolk.com/insights/client-update/ftc-prioritizes-coppa-enforcement-new-compliance-obligations-take-effect"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "us-ftc-6b-ai-companions-2025",
+      "kind": "executive",
+      "jurisdiction": "US",
+      "title": "FTC study of AI companion chatbots and their effects on kids",
+      "official_name": "FTC 6(b) Orders to File Special Report Regarding Advertising, Safety, and Data Handling Practices by Companies Offering Generative AI Companion Products or Services",
+      "status": "in_effect",
+      "status_note": "Orders issued 2025-09-11; no FTC staff report had been published as of the latest sources found.",
+      "topics": [
+        "chatbots",
+        "online_safety",
+        "data_privacy"
+      ],
+      "summary": "The FTC voted 3-0 to order seven companies (Alphabet, Character Technologies, Instagram, Meta Platforms, OpenAI, Snap and xAI) to provide information on how their AI companion chatbots are tested, monitored and monetized. The study focuses on effects on children and teens, what companies do to limit harms, and COPPA compliance. A 6(b) study is a fact-finding inquiry, not an enforcement action.",
+      "why_it_matters": "Findings could shape federal rules or enforcement on AI chatbots that students use outside and inside school.",
+      "what_to_watch": "Release of an FTC staff report on the study.",
+      "how_to_engage": [
+        "Follow FTC press releases for study findings"
+      ],
+      "dates": {
+        "introduced": "2025-09-11",
+        "last_action": "2025-09-11"
+      },
+      "timeline": [
+        {
+          "date": "2025-09-11",
+          "text": "FTC issues 6(b) orders to seven companies offering AI companion chatbots."
+        }
+      ],
+      "sources": [
+        {
+          "title": "FTC Launches Inquiry into AI Chatbots Acting as Companions",
+          "publisher": "Federal Trade Commission",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-launches-inquiry-ai-chatbots-acting-companions",
+          "date": "2025-09-11"
+        },
+        {
+          "title": "6(b) Orders to File Special Report ... AI Companion Products or Services",
+          "publisher": "Federal Trade Commission",
+          "url": "https://www.ftc.gov/reports/6b-orders-file-special-report-regarding-advertising-safety-data-handling-practices-companies"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "us-s146-take-it-down-act-2025",
+      "kind": "bill",
+      "jurisdiction": "US",
+      "title": "TAKE IT DOWN Act: removal of nonconsensual intimate images and deepfakes",
+      "official_name": "S. 146, TAKE IT DOWN Act",
+      "bill_number": "S. 146",
+      "session": "2025-2026",
+      "status": "signed",
+      "status_note": "Signed into law 2025-05-19; platform notice-and-removal requirements became enforceable by the FTC on 2026-05-19.",
+      "topics": [
+        "deepfakes",
+        "online_safety"
+      ],
+      "summary": "The law makes it a federal crime to knowingly publish nonconsensual intimate images, including AI-generated deepfakes, and requires covered online platforms to provide a process for removal requests. Platforms must remove reported content and known identical copies within 48 hours of a valid request. The FTC enforces the platform requirements and launched a complaint site, TakeItDown.ftc.gov.",
+      "why_it_matters": "Schools dealing with AI-generated sexual images of students or staff now have a federal removal process to point families and victims to.",
+      "what_to_watch": "The first FTC enforcement actions against platforms that fail to remove content.",
+      "how_to_engage": [
+        "Report platforms that do not remove content to the FTC at TakeItDown.ftc.gov",
+        "Include the removal process in school deepfake response plans"
+      ],
+      "sponsors": [
+        {
+          "name": "Sen. Ted Cruz",
+          "role": "Sponsor"
+        },
+        {
+          "name": "Sen. Amy Klobuchar",
+          "role": "Cosponsor"
+        }
+      ],
+      "dates": {
+        "last_action": "2026-05-19",
+        "effective": "2025-05-19"
+      },
+      "timeline": [
+        {
+          "date": "2025-05-19",
+          "text": "Signed into law."
+        },
+        {
+          "date": "2026-05-19",
+          "text": "Platform compliance deadline; FTC begins enforcement and sends warning letters."
+        }
+      ],
+      "sources": [
+        {
+          "title": "FTC Begins Enforcing the TAKE IT DOWN Act",
+          "publisher": "Federal Trade Commission",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-begins-enforcing-take-it-down-act",
+          "date": "2026-05-19"
+        },
+        {
+          "title": "Complying With the Take It Down Act",
+          "publisher": "Federal Trade Commission",
+          "url": "https://www.ftc.gov/business-guidance/resources/complying-take-it-down-act"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "us-s3062-guard-act-2025",
+      "kind": "bill",
+      "jurisdiction": "US",
+      "title": "GUARD Act: ban AI companion chatbots for minors, require age checks",
+      "official_name": "S. 3062, GUARD Act (Guidelines for User Age-verification and Responsible Dialogue Act)",
+      "bill_number": "S. 3062",
+      "session": "2025-2026",
+      "status": "in_committee",
+      "status_note": "Approved 22-0 by the Senate Judiciary Committee on 2026-04-30; no full Senate vote found as of 2026-12-17.",
+      "topics": [
+        "chatbots",
+        "online_safety"
+      ],
+      "summary": "The bill would ban AI companion chatbots for minors, require age verification for companion chatbots, and require chatbots to disclose that they are not human or licensed professionals. It would create penalties for companies whose chatbots engage in sexually explicit conduct with minors or encourage self-harm or violence. A committee amendment limited age verification to companion chatbots.",
+      "why_it_matters": "It could change which AI chatbots students can use; the lead sponsor said at a June 2026 Senate hearing that it would not affect schools' educational use of AI chatbots.",
+      "what_to_watch": "The 119th Congress ends when the 120th Congress convenes on 2027-01-03; bills not enacted by then expire and would need to be reintroduced.",
+      "how_to_engage": [
+        "Contact your U.S. senators",
+        "Follow the bill on Congress.gov"
+      ],
+      "sponsors": [
+        {
+          "name": "Sen. Josh Hawley",
+          "role": "Sponsor",
+          "url": "https://www.hawley.senate.gov/hawley-introduces-bipartisan-bill-protecting-children-from-ai-chatbots-with-parents-colleagues/"
+        },
+        {
+          "name": "Sen. Richard Blumenthal",
+          "role": "Cosponsor"
+        },
+        {
+          "name": "Sen. Chris Murphy",
+          "role": "Cosponsor"
+        },
+        {
+          "name": "Sen. Katie Britt",
+          "role": "Cosponsor"
+        }
+      ],
+      "committee": "Senate Judiciary",
+      "dates": {
+        "last_action": "2026-04-30"
+      },
+      "timeline": [
+        {
+          "date": "2026-04-30",
+          "text": "Senate Judiciary Committee approves the bill 22-0 with amendments."
+        }
+      ],
+      "sources": [
+        {
+          "title": "S.3062 - GUARD Act (text)",
+          "publisher": "Congress.gov",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3062/text"
+        },
+        {
+          "title": "Ban on kids' companion chatbots advanced by Senate committee",
+          "publisher": "Roll Call",
+          "url": "https://rollcall.com/2026/04/30/ban-on-kids-companion-chatbots-advanced-by-senate-committee/",
+          "date": "2026-04-30"
+        },
+        {
+          "title": "Proposal to ban AI companions for minors advances in Senate",
+          "publisher": "K-12 Dive",
+          "url": "https://www.k12dive.com/news/proposal-to-ban-ai-companions-for-minors-advances-in-senate/819239/"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "us-s4407-chatbot-act-2026",
+      "kind": "bill",
+      "jurisdiction": "US",
+      "title": "CHATBOT Act: required 'family accounts' for kids using AI chatbots",
+      "official_name": "S. 4407, CHATBOT Act",
+      "bill_number": "S. 4407",
+      "session": "2025-2026",
+      "status": "in_committee",
+      "status_note": "Reported by the Senate Commerce Committee on 2026-12-03 (S. Rept. 119-179) and placed on the Senate calendar; no floor vote scheduled.",
+      "topics": [
+        "chatbots",
+        "online_safety",
+        "data_privacy"
+      ],
+      "summary": "The bill would require AI chatbot providers to offer family accounts that let parents oversee and control chatbot use; these would be required for users under 13 and optional for teens, with verifiable parental consent for teens. The FTC and state attorneys general would enforce it, with no private right of action. A companion bill, the Youth AI Privacy Act (S. 4199, Sen. Markey), was reported the same day and would require periodic AI disclosures, limit personalization using minors' data, and ban addictive features.",
+      "why_it_matters": "It would set the first federal rules for how children and teens use AI chatbots, which affects tools students use at home and possibly at school.",
+      "what_to_watch": "The 119th Congress ends when the 120th Congress convenes on 2027-01-03; bills not enacted by then expire and would need to be reintroduced.",
+      "how_to_engage": [
+        "Contact your U.S. senators",
+        "Read the committee report on Congress.gov"
+      ],
+      "sponsors": [
+        {
+          "name": "Sen. Ted Cruz",
+          "role": "Sponsor",
+          "url": "https://www.commerce.senate.gov/press/rep/release/cruz-schatz-curtis-schiff-introduce-new-bill-giving-parents-control-over-kids-ai-chatbot-use/"
+        },
+        {
+          "name": "Sen. Brian Schatz",
+          "role": "Cosponsor"
+        },
+        {
+          "name": "Sen. John Curtis",
+          "role": "Cosponsor"
+        },
+        {
+          "name": "Sen. Adam Schiff",
+          "role": "Cosponsor"
+        }
+      ],
+      "committee": "Senate Commerce, Science, and Transportation",
+      "dates": {
+        "introduced": "2026-04-28",
+        "last_action": "2026-12-03"
+      },
+      "timeline": [
+        {
+          "date": "2026-03-25",
+          "text": "Youth AI Privacy Act (S. 4199) introduced by Sen. Markey."
+        },
+        {
+          "date": "2026-04-28",
+          "text": "CHATBOT Act introduced."
+        },
+        {
+          "date": "2026-08-05",
+          "text": "Senate Commerce Committee approves both bills at markup."
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Both bills formally reported to the Senate and placed on the calendar."
+        }
+      ],
+      "sources": [
+        {
+          "title": "S.4407 - CHATBOT Act (text)",
+          "publisher": "Congress.gov",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4407/text"
+        },
+        {
+          "title": "S.4199 - Youth AI Privacy Act",
+          "publisher": "Congress.gov",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4199"
+        },
+        {
+          "title": "Cruz, Schatz, Curtis, Schiff Introduce New Bill Giving Parents Control Over Kids' AI Chatbot Use",
+          "publisher": "Senate Commerce Committee",
+          "url": "https://www.commerce.senate.gov/press/rep/release/cruz-schatz-curtis-schiff-introduce-new-bill-giving-parents-control-over-kids-ai-chatbot-use/"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "us-hr7757-kids-act-2026",
+      "kind": "bill",
+      "jurisdiction": "US",
+      "title": "KIDS Act: House kids' online safety package (includes House KOSA)",
+      "official_name": "H.R. 7757, KIDS Act",
+      "bill_number": "H.R. 7757",
+      "session": "2025-2026",
+      "status": "passed_one_chamber",
+      "status_note": "Passed the House 267-117 on 2026-06-29; referred to the Senate Commerce Committee on 2026-07-13 with no Senate vote found.",
+      "topics": [
+        "online_safety",
+        "data_privacy",
+        "chatbots",
+        "phones_screen_time"
+      ],
+      "summary": "The KIDS Act combines several children's online safety proposals, including a House version of the Kids Online Safety Act, into one package. The version that passed the House does not impose KOSA's 'duty of care' on platforms and dropped preemption of stricter state laws. The Senate's separate Kids Online Safety Act (S. 1748, Sen. Blackburn) has remained in the Senate Commerce Committee since 2025-05-14.",
+      "why_it_matters": "It is the furthest-advanced federal kids' online safety bill; differences with Senate bills on duty of care, age verification and chatbots must be resolved before anything becomes law.",
+      "what_to_watch": "The 119th Congress ends when the 120th Congress convenes on 2027-01-03; bills not enacted by then expire and would need to be reintroduced.",
+      "how_to_engage": [
+        "Contact your U.S. senators about the House-passed bill",
+        "Follow H.R. 7757 and S. 1748 on Congress.gov"
+      ],
+      "committee": "House Energy and Commerce; Senate Commerce, Science, and Transportation",
+      "dates": {
+        "last_action": "2026-07-13"
+      },
+      "timeline": [
+        {
+          "date": "2025-05-14",
+          "text": "Senate KOSA (S. 1748) introduced and referred to Senate Commerce."
+        },
+        {
+          "date": "2026-03-05",
+          "text": "House Energy and Commerce Committee reports H.R. 7757, 28-24."
+        },
+        {
+          "date": "2026-06-22",
+          "text": "Committee chair and ranking member announce a bipartisan revised version."
+        },
+        {
+          "date": "2026-06-29",
+          "text": "House passes the bill 267-117 under suspension of the rules."
+        },
+        {
+          "date": "2026-07-13",
+          "text": "Received in the Senate and referred to the Commerce Committee."
+        }
+      ],
+      "sources": [
+        {
+          "title": "H.R.7757 - KIDS Act (text)",
+          "publisher": "Congress.gov",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/7757/text"
+        },
+        {
+          "title": "Roll Call 228, H.R. 7757",
+          "publisher": "Office of the Clerk, U.S. House",
+          "url": "https://clerk.house.gov/Votes/2026228?Page=6",
+          "date": "2026-06-29"
+        },
+        {
+          "title": "S.1748 - Kids Online Safety Act",
+          "publisher": "Congress.gov",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1748"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "us-s836-coppa-2-2025",
+      "kind": "bill",
+      "jurisdiction": "US",
+      "title": "COPPA 2.0: extend children's online privacy protections to teens",
+      "official_name": "S. 836, Children and Teens' Online Privacy Protection Act",
+      "bill_number": "S. 836",
+      "session": "2025-2026",
+      "status": "passed_one_chamber",
+      "status_note": "Passed the Senate by unanimous consent on 2026-03-05; held at the desk in the House since 2026-03-16.",
+      "topics": [
+        "data_privacy",
+        "online_safety"
+      ],
+      "summary": "The bill would extend COPPA's privacy protections, which now cover children under 13, to teens, and would restrict targeted advertising to minors. Sources differ on whether it covers teens through 16 or under 17.",
+      "why_it_matters": "It would expand privacy obligations for apps and ed tech services used by middle and high school students.",
+      "what_to_watch": "The 119th Congress ends when the 120th Congress convenes on 2027-01-03; bills not enacted by then expire and would need to be reintroduced.",
+      "how_to_engage": [
+        "Contact your U.S. representative",
+        "Follow S. 836 on Congress.gov"
+      ],
+      "dates": {
+        "last_action": "2026-03-16"
+      },
+      "timeline": [
+        {
+          "date": "2026-03-05",
+          "text": "Senate passes the bill by unanimous consent."
+        },
+        {
+          "date": "2026-03-16",
+          "text": "Received in the House and held at the desk."
+        }
+      ],
+      "sources": [
+        {
+          "title": "S.836 - Children and Teens' Online Privacy Protection Act",
+          "publisher": "Congress.gov",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/836"
+        },
+        {
+          "title": "S. 836, Children and Teens' Online Privacy Protection Act",
+          "publisher": "Congressional Budget Office",
+          "url": "https://www.cbo.gov/publication/62037"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "us-hr5584-lift-ai-act-2025",
+      "kind": "bill",
+      "jurisdiction": "US",
+      "title": "LIFT AI Act: NSF support for K-12 AI literacy",
+      "official_name": "H.R. 5584, Literacy in Future Technologies Artificial Intelligence Act (LIFT AI Act)",
+      "bill_number": "H.R. 5584",
+      "session": "2025-2026",
+      "status": "passed_one_chamber",
+      "status_note": "Reported by the House Science Committee (H. Rept. 119-929) and listed on Congress.gov as received in the Senate and referred to the Commerce Committee on 2026-12-15.",
+      "topics": [
+        "ai_literacy",
+        "teacher_training",
+        "funding"
+      ],
+      "summary": "The bill would have the National Science Foundation support awards to colleges and nonprofits to develop K-12 AI literacy curricula, instructional materials, teacher professional development and evaluation methods. The House Science Committee approved it 34-1. A Senate version (S. 4414, Sens. Adam Schiff and Mike Rounds) was introduced 2026-04-28 and referred to Senate Commerce.",
+      "why_it_matters": "It would fund research-based AI literacy materials and teacher training that schools could adopt.",
+      "what_to_watch": "The 119th Congress ends when the 120th Congress convenes on 2027-01-03; bills not enacted by then expire and would need to be reintroduced.",
+      "how_to_engage": [
+        "Contact your U.S. senators",
+        "Follow H.R. 5584 on Congress.gov"
+      ],
+      "sponsors": [
+        {
+          "name": "Rep. Thomas Kean Jr.",
+          "role": "Sponsor"
+        },
+        {
+          "name": "Rep. Gabe Amo",
+          "role": "Cosponsor"
+        }
+      ],
+      "committee": "House Science, Space, and Technology; Senate Commerce, Science, and Transportation",
+      "dates": {
+        "last_action": "2026-12-15"
+      },
+      "timeline": [
+        {
+          "date": "2026-04-28",
+          "text": "Senate companion S. 4414 introduced."
+        },
+        {
+          "date": "2026-12-14",
+          "text": "House Science Committee files report H. Rept. 119-929."
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Received in the Senate and referred to the Commerce Committee."
+        }
+      ],
+      "sources": [
+        {
+          "title": "H.R.5584 - LIFT AI Act (text)",
+          "publisher": "Congress.gov",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/5584/text"
+        },
+        {
+          "title": "H.R. 5584, LIFT AI Act",
+          "publisher": "House Committee on Science, Space, and Technology",
+          "url": "https://science.house.gov/2026/6/h-r-5584-lift-ai-act"
+        },
+        {
+          "title": "Text of S. 4414: LIFT AI Act",
+          "publisher": "GovTrack",
+          "url": "https://www.govtrack.us/congress/bills/119/s4414/text"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "us-hr8747-k12-ai-literacy-readiness-2026",
+      "kind": "bill",
+      "jurisdiction": "US",
+      "title": "Let schools use Title IV-A funds for AI instruction",
+      "official_name": "H.R. 8747, K-12 AI Literacy and Readiness Act of 2026",
+      "bill_number": "H.R. 8747",
+      "session": "2025-2026",
+      "status": "in_committee",
+      "status_note": "Ordered reported, as amended, by the House Education and Workforce Committee 18-15 on 2026-07-21; no House floor vote found.",
+      "topics": [
+        "ai_literacy",
+        "funding",
+        "teacher_training"
+      ],
+      "summary": "The bill would add AI instruction and training to the allowable uses of Student Support and Academic Enrichment Grants (Title IV-A of ESEA). It does not create a new grant program, add funding, or require schools to teach AI. A Senate companion (S. 5225, Sen. Tim Sheehy) was introduced 2026-08-04 and referred to the HELP Committee.",
+      "why_it_matters": "It would make explicit that districts can spend existing Title IV-A money on AI literacy programs.",
+      "what_to_watch": "The 119th Congress ends when the 120th Congress convenes on 2027-01-03; bills not enacted by then expire and would need to be reintroduced.",
+      "how_to_engage": [
+        "Contact your U.S. representative",
+        "Follow H.R. 8747 on Congress.gov"
+      ],
+      "sponsors": [
+        {
+          "name": "Rep. Randy Fine",
+          "role": "Sponsor",
+          "url": "https://fine.house.gov/news/documentsingle.aspx?DocumentID=209"
+        }
+      ],
+      "committee": "House Education and Workforce",
+      "dates": {
+        "introduced": "2026-05-12",
+        "last_action": "2026-07-21"
+      },
+      "timeline": [
+        {
+          "date": "2026-05-12",
+          "text": "Introduced in the House."
+        },
+        {
+          "date": "2026-07-21",
+          "text": "House Education and Workforce Committee orders it reported, 18-15."
+        },
+        {
+          "date": "2026-08-04",
+          "text": "Senate companion S. 5225 introduced."
+        }
+      ],
+      "sources": [
+        {
+          "title": "H.R.8747 - K-12 AI Literacy and Readiness Act of 2026 (text)",
+          "publisher": "Congress.gov",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8747/text/ih"
+        },
+        {
+          "title": "S.5225 - K-12 AI Literacy and Readiness Act of 2026",
+          "publisher": "Congress.gov",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5225"
+        },
+        {
+          "title": "Markup of H.R. 8781, H.R. 4986, H.R. 8747 and other bills",
+          "publisher": "House Committee on Education and the Workforce",
+          "url": "https://edworkforce.house.gov/calendar/eventsingle.aspx?EventID=413581",
+          "date": "2026-07-21"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "us-hr1275-focus-on-learning-act-2025",
+      "kind": "bill",
+      "jurisdiction": "US",
+      "title": "Focus on Learning Act: study and pilot grants for phone-free schools",
+      "official_name": "H.R. 1275 / S. 404, Focus on Learning Act",
+      "bill_number": "H.R. 1275 / S. 404",
+      "session": "2025-2026",
+      "status": "in_committee",
+      "status_note": "Introduced in February 2025; no committee action found as of October 2026 reporting.",
+      "topics": [
+        "phones_screen_time"
+      ],
+      "summary": "The bill would direct the Education Department and HHS to study mobile device use in K-12 schools and fund a pilot grant program for schools to buy phone storage such as lockable pouches. A separate Senate bill, the UNPLUGGED Schools Grant Act (Sens. Mark Kelly and Tom Cotton), would create grants for states that ban student phone use during the school day.",
+      "why_it_matters": "It would provide federal money for school phone restrictions, which many states and districts are already adopting.",
+      "what_to_watch": "The 119th Congress ends when the 120th Congress convenes on 2027-01-03; bills not enacted by then expire and would need to be reintroduced.",
+      "how_to_engage": [
+        "Contact your U.S. representative and senators",
+        "Follow the bills on Congress.gov"
+      ],
+      "dates": {
+        "introduced": "2025-02-12"
+      },
+      "timeline": [
+        {
+          "date": "2025-02-12",
+          "text": "H.R. 1275 introduced in the House."
+        }
+      ],
+      "sources": [
+        {
+          "title": "H.R.1275 - Focus on Learning Act",
+          "publisher": "Congress.gov",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/1275"
+        },
+        {
+          "title": "S.404 - Focus on Learning Act",
+          "publisher": "Congress.gov",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/404"
+        },
+        {
+          "title": "Bipartisan Bill in Congress Would Help Schools Put Cellphone Bans or Restrictions in Place",
+          "publisher": "Education Week",
+          "url": "https://www.edweek.org/policy-politics/bipartisan-bill-in-congress-would-help-schools-put-cellphone-bans-or-restrictions-in-place/2026/10"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "us-senate-help-k12-ai-hearing-2026",
+      "kind": "event",
+      "jurisdiction": "US",
+      "title": "Senate hearing on the future of K-12 education and AI",
+      "official_name": "Senate HELP Subcommittee on Education and the American Family hearing: The Future of K-12 Education in the Age of Artificial Intelligence",
+      "status": "held",
+      "status_note": "Held 2026-06-16; the chair said GAO agreed to begin a study of AI's effects in K-12 education.",
+      "topics": [
+        "ai_guidance",
+        "data_privacy",
+        "chatbots",
+        "teacher_training"
+      ],
+      "summary": "Sen. Tommy Tuberville chaired the subcommittee hearing, with witnesses including Delaware Secretary of Education Cynthia Marten. Topics included student data privacy, school cybersecurity, AI bias, student mental health, teacher professional development, and chatbots and virtual companions. Sen. Hawley said at the hearing that the GUARD Act would not affect schools' educational use of AI chatbots.",
+      "why_it_matters": "It is the main recent Senate hearing focused on AI in K-12 schools and prompted a requested GAO study.",
+      "what_to_watch": "Release of the Government Accountability Office study on AI in K-12 education.",
+      "how_to_engage": [
+        "Watch the hearing video on the HELP Committee website",
+        "Share input with your senators' education staff"
+      ],
+      "event": {
+        "date": "2026-06-16",
+        "where": "430 Dirksen Senate Office Building, Washington, DC",
+        "host": "Senate HELP Subcommittee on Education and the American Family"
+      },
+      "dates": {
+        "last_action": "2026-06-16"
+      },
+      "timeline": [
+        {
+          "date": "2026-06-16",
+          "text": "Hearing held."
+        }
+      ],
+      "sources": [
+        {
+          "title": "The Future of K-12 Education in the Age of Artificial Intelligence",
+          "publisher": "Senate HELP Committee",
+          "url": "https://www.help.senate.gov/hearings/the-future-of-k-12-education-in-the-age-of-artificial-intelligence",
+          "date": "2026-06-16"
+        },
+        {
+          "title": "Tuberville Leads HELP Subcommittee Hearing on AI in K-12 Education",
+          "publisher": "Office of Sen. Tommy Tuberville",
+          "url": "https://www.tuberville.senate.gov/newsroom/press-releases/tuberville-leads-help-subcommittee-hearing-on-ai-in-k-12-education/"
+        },
+        {
+          "title": "Senate Holds Hearing on AI in K-12 Education",
+          "publisher": "ACTE",
+          "url": "https://www.acteonline.org/blog/cte-policy-watch/senate-holds-hearing-on-ai-in-k-12-education/"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "oh-district-ai-policy-requirement-2025",
+      "kind": "bill",
+      "jurisdiction": "OH",
+      "title": "Ohio requires every district to adopt an AI-use policy",
+      "official_name": "Ohio Revised Code 3301.24, Artificial intelligence policy (enacted in H.B. 96, 2025 state budget)",
+      "bill_number": "H.B. 96",
+      "session": "2025-2026",
+      "status": "signed",
+      "status_note": "The deadline for districts, community schools and STEM schools to adopt a policy passed on 2026-07-01.",
+      "topics": [
+        "ai_guidance",
+        "data_privacy"
+      ],
+      "summary": "Ohio law required the Department of Education and Workforce to publish a model AI policy and required every public district, community school and STEM school to adopt an AI-use policy by July 1, 2026. Schools may adopt the state model, which covers appropriate student and staff use, ethics, and data privacy and security, or write their own.",
+      "why_it_matters": "It is one of the first state laws to require every public school system to have an AI policy, a possible model for other states.",
+      "what_to_watch": "Whether Ohio updates its model policy or adds requirements for policy content.",
+      "how_to_engage": [
+        "Ohio residents can ask their school board for its adopted AI policy"
+      ],
+      "dates": {
+        "last_action": "2026-07-01"
+      },
+      "timeline": [
+        {
+          "date": "2026-01-06",
+          "text": "Department announces the model AI in education policy."
+        },
+        {
+          "date": "2026-07-01",
+          "text": "Deadline for districts and schools to adopt AI policies."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Section 3301.24 - Ohio Revised Code",
+          "publisher": "Ohio Laws",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-3301.24"
+        },
+        {
+          "title": "AI Model Policy for Ohio Districts and Schools",
+          "publisher": "Ohio Department of Education and Workforce",
+          "url": "https://education.ohio.gov/Topics/AI-in-Ohio-s-Education/Model-Policy"
+        },
+        {
+          "title": "Department releases model policy for artificial intelligence in education",
+          "publisher": "Ohio Department of Education and Workforce",
+          "url": "https://education.ohio.gov/Media/Ed-Connection/Jan-6-2026/Department-releases-model-policy-for-artificial-in",
+          "date": "2026-01-06"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "ca-sb1119-adams-law-2026",
+      "kind": "bill",
+      "jurisdiction": "CA",
+      "title": "California 'Adam's Law' on companion chatbots and children",
+      "official_name": "SB 1119, Companion chatbots: children's safety (Adam's Law), Chapter 190, Statutes of 2026",
+      "bill_number": "SB 1119",
+      "session": "2025-2026",
+      "status": "signed",
+      "status_note": "Signed 2026-09-10; age-assurance provisions take effect 2027-01-01 and main operator duties 2027-07-01.",
+      "topics": [
+        "chatbots",
+        "online_safety"
+      ],
+      "summary": "The law builds on California's 2025 companion chatbot law (SB 243, in effect since 2026-01-01) by requiring operators either to determine users' ages or apply minor protections to all users. It requires risk assessments, crisis protocols and protective defaults for minors, with independent child-safety audits for larger operators starting 2029. It allows enforcement by the Attorney General, public prosecutors and private lawsuits.",
+      "why_it_matters": "California's rules often shape how national AI products work for all users, including students in other states.",
+      "what_to_watch": "Age-assurance provisions take effect 2027-01-01.",
+      "how_to_engage": [
+        "Follow implementation guidance from the California Attorney General"
+      ],
+      "sponsors": [
+        {
+          "name": "Sen. Steve Padilla",
+          "role": "Sponsor",
+          "url": "https://sd18.senate.ca.gov/news/governor-newsom-signs-adams-law"
+        }
+      ],
+      "dates": {
+        "last_action": "2026-09-10",
+        "effective": "2027-01-01"
+      },
+      "next": {
+        "date": "2027-01-01",
+        "what": "Age-assurance provisions take effect",
+        "where": "California"
+      },
+      "timeline": [
+        {
+          "date": "2026-01-01",
+          "text": "SB 243 companion chatbot law takes effect."
+        },
+        {
+          "date": "2026-09-10",
+          "text": "Governor signs SB 1119."
+        },
+        {
+          "date": "2027-01-01",
+          "text": "Age-assurance provisions take effect."
+        },
+        {
+          "date": "2027-07-01",
+          "text": "Main operator duties take effect."
+        }
+      ],
+      "sources": [
+        {
+          "title": "SB-1119 Companion chatbots: children's safety",
+          "publisher": "California Legislative Information",
+          "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1119"
+        },
+        {
+          "title": "Governor Newsom signs the strongest child safety chatbot and social media laws in the nation",
+          "publisher": "Office of the Governor of California",
+          "url": "https://www.gov.ca.gov/2026/09/10/governor-newsom-signs-the-strongest-child-safety-chatbot-and-social-media-laws-in-the-nation/",
+          "date": "2026-09-10"
+        },
+        {
+          "title": "California Enacts Comprehensive Child Safety Laws Targeting AI Chatbots, Social Media, and Age Verification",
+          "publisher": "Fenwick",
+          "url": "https://www.fenwick.com/insights/publications/california-enacts-comprehensive-child-safety-laws-targeting-ai-chatbots"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "us-120th-congress-convenes-2027",
+      "kind": "event",
+      "jurisdiction": "US",
+      "title": "120th Congress begins; unfinished federal bills expire",
+      "official_name": "Convening of the 120th Congress",
+      "status": "scheduled",
+      "status_note": "The 120th Congress convenes at noon on January 3, 2027. Federal bills from the 119th Congress that have not become law expire and must be reintroduced.",
+      "topics": [
+        "ai_guidance",
+        "online_safety",
+        "chatbots",
+        "phones_screen_time"
+      ],
+      "summary": "Each Congress lasts two years. When the 119th Congress ends, every pending bill tracked here, including the GUARD Act, CHATBOT Act, KIDS Act, COPPA 2.0 and AI literacy bills, expires unless it is enacted first. Sponsors can reintroduce them in the new Congress, where they start over in committee.",
+      "why_it_matters": "Several kids' online safety and AI-in-schools bills are near the finish line but not law. Watch which ones are reintroduced early in 2027 and which committees take them up.",
+      "what_to_watch": "Reintroduction of expired bills, new committee assignments, and early hearings in the House Education and Workforce, Senate HELP and Senate Commerce committees.",
+      "how_to_engage": [
+        "Ask your U.S. representative and senators whether they will reintroduce or cosponsor bills you care about",
+        "Watch for new bill numbers on Congress.gov after January 3"
+      ],
+      "event": {
+        "date": "2027-01-03",
+        "time": "12:00 PM ET",
+        "where": "U.S. Capitol, Washington, D.C.",
+        "host": "U.S. Congress"
+      },
+      "timeline": [
+        {
+          "date": "2027-01-03",
+          "text": "The 120th Congress is scheduled to convene."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Tentative 2027 Legislative Schedule",
+          "publisher": "U.S. Senate",
+          "url": "https://www.senate.gov/legislative/2027_schedule.htm"
+        },
+        {
+          "title": "The CLARITY Act's clock runs out Jan. 3: what to track next",
+          "publisher": "Quorum",
+          "url": "https://www.quorum.us/policy-pulse/the-clarity-acts-clock-runs-out-jan-3-what-to-track-next/"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    }
+  ],
+  "news": [
+    {
+      "id": "google-gemini-search-off-by-default-k12",
+      "date": "2026-11-05",
+      "outlet": "Forbes",
+      "headline": "Google Leverages Search Against K-12 Schools Opting Out Of AI",
+      "summary": "Google announced on November 3 that Gemini and Google Search would be switched off by default for K-12 student accounts until administrators enable them. Districts that want Search could not separate it from its built-in AI features, which put districts that bar student AI in a bind.",
+      "url": "https://www.forbes.com/sites/gabrielalinzainescu/2026/11/05/google-turns-off-search-and-gemini-for-k-12-students-by-default/",
+      "jurisdiction": "US",
+      "topics": [
+        "chatbots",
+        "procurement",
+        "ai_guidance"
+      ]
+    },
+    {
+      "id": "ed-proposed-super-intelligence-grant-priorities",
+      "date": "2026-11-05",
+      "outlet": "Federal Register (U.S. Department of Education)",
+      "headline": "Proposed Priorities and Definitions-Secretary's Supplemental Priorities and Definitions",
+      "summary": "The U.S. Department of Education proposed renaming its AI-related grant priorities, replacing \"artificial intelligence\" with \"super intelligence,\" and adding literacy efforts aligned with the Labor Department's AI Literacy Framework. Public comments were accepted through December 7, 2026.",
+      "url": "https://www.federalregister.gov/documents/2026/11/05/2026-22615/proposed-priorities-and-definitions-secretarys-supplemental-priorities-and-definitions",
+      "jurisdiction": "US",
+      "topics": [
+        "funding",
+        "ai_literacy",
+        "ai_guidance"
+      ]
+    },
+    {
+      "id": "anthropic-aft-uft-binding-ai-privacy-agreement",
+      "date": "2026-11-10",
+      "outlet": "Education Week",
+      "headline": "Anthropic Agrees to Protections for Teachers Who Use Claude",
+      "summary": "Anthropic signed an agreement with the AFT and New York City's UFT making the unions' AI Safety and Privacy Standard for Schools contractually enforceable for districts using Claude for Teachers. Terms include a ban on using school data to train models and 72-hour breach notification, and districts must opt in for future contracts.",
+      "url": "https://www.edweek.org/technology/anthropic-agrees-to-protections-for-teachers-who-use-claude/2026/11",
+      "jurisdiction": "US",
+      "topics": [
+        "data_privacy",
+        "procurement",
+        "teacher_training"
+      ]
+    },
+    {
+      "id": "lausd-blocks-google-ai-overviews",
+      "date": "2026-11-27",
+      "outlet": "Associated Press (via U.S. News)",
+      "headline": "Los Angeles Schools Block Google's AI Features, Consider Dropping Tech Giant's Products",
+      "summary": "Los Angeles Unified quietly turned off Google's AI Overviews on school-issued devices and said it was weighing whether to keep Google products. The move made it the largest district to sideline Google's AI features after the company said it would not separate Search from AI for schools.",
+      "url": "https://www.usnews.com/news/us/articles/2026-11-27/as-google-threatens-to-cut-schools-search-access-los-angeles-blocks-ai-features",
+      "jurisdiction": "CA",
+      "topics": [
+        "chatbots",
+        "procurement",
+        "online_safety"
+      ]
+    },
+    {
+      "id": "ny-assembly-hearing-ai-in-schools",
+      "date": "2026-12-01",
+      "outlet": "Spectrum News",
+      "headline": "N.Y. Assembly investigating AI usage in the classroom",
+      "summary": "Three Assembly committees held a day-long hearing on AI in New York K-12 classrooms, where lawmakers pressed the State Education Department on the lack of a statewide policy. Department officials said districts are best positioned to decide, while NYSUT urged limits on student-facing AI in early grades.",
+      "url": "https://spectrumlocalnews.com/nys/central-ny/politics/2026/12/01/ai-in-schools",
+      "jurisdiction": "NY",
+      "topics": [
+        "ai_guidance",
+        "chatbots"
+      ]
+    },
+    {
+      "id": "house-democrats-doj-ftc-google-schools-ai",
+      "date": "2026-12-01",
+      "outlet": "Office of Rep. Pramila Jayapal",
+      "headline": "Casar, Jayapal, Balint Lead Demand for Department of Justice Investigation Into Google AI Requirements for Students",
+      "summary": "Nearly 40 House Democrats asked the Justice Department and FTC to examine Google's policy tying school access to Search with its AI features. The letters raised antitrust concerns and questions about children's privacy protections under COPPA.",
+      "url": "https://jayapal.house.gov/2026/12/01/casar-jayapal-balint-lead-demand-for-department-of-justice-investigation-into-google-ai-requirements-for-students/",
+      "jurisdiction": "US",
+      "topics": [
+        "data_privacy",
+        "procurement",
+        "chatbots"
+      ]
+    },
+    {
+      "id": "parents-sue-google-gemini-schools",
+      "date": "2026-12-02",
+      "outlet": "Chicago Sun-Times (AP)",
+      "headline": "Google faces lawsuit from parents over AI in schools",
+      "summary": "Parents from eight states filed a proposed class action in federal court in Marshall, Texas, against Google, DeepMind and Alphabet over Gemini in school products. They seek court orders to disable the AI features for K-12 students or require verifiable parental consent, not monetary damages.",
+      "url": "https://chicago.suntimes.com/education/2026/12/02/google-faces-lawsuit-from-parents-over-ai-in-schools",
+      "jurisdiction": "US",
+      "topics": [
+        "chatbots",
+        "data_privacy",
+        "online_safety"
+      ]
+    },
+    {
+      "id": "nyc-schools-clash-with-google-ai-tools",
+      "date": "2026-12-03",
+      "outlet": "Chalkbeat New York",
+      "headline": "Can your child still access Google AI on school devices? Here is what NYC families need to know.",
+      "summary": "New York City Public Schools blocked Google's AI search features on student devices while weighing alternative search engines. The step aligns with the city's yearlong moratorium on student-facing generative AI from prekindergarten through eighth grade.",
+      "url": "https://www.chalkbeat.org/newyork/2026/12/03/nyc-schools-clash-with-google-over-student-ai-tools/",
+      "jurisdiction": "NY",
+      "topics": [
+        "chatbots",
+        "procurement",
+        "ai_guidance"
+      ]
+    },
+    {
+      "id": "dream-charter-15-million-ai",
+      "date": "2026-12-08",
+      "outlet": "Chalkbeat New York",
+      "headline": "As NYC restricts AI in schools, DREAM Charter Schools gets $15 million to expand its use",
+      "summary": "A Bronx charter network received a $15 million gift to help educators at 15 schools bring AI into instruction over three years. The grant comes as the city's district schools operate under a moratorium on student-facing generative AI.",
+      "url": "https://www.chalkbeat.org/newyork/2026/12/08/bronx-charter-network-gets-15-million-to-expand-ai/",
+      "jurisdiction": "NY",
+      "topics": [
+        "funding",
+        "teacher_training"
+      ]
+    },
+    {
+      "id": "education-groups-letter-google-ai-overviews",
+      "date": "2026-12-10",
+      "outlet": "Chalkbeat",
+      "headline": "Education groups ask Google to let schools disable AI overviews and still use Search",
+      "summary": "An ISTE-led coalition of more than 50 education organizations wrote to Google asking it to let schools turn off AI-generated search results while keeping regular Search. The letter said decisions about classroom technology belong with educators and families and asked Google to pause other Workspace for Education changes.",
+      "url": "https://www.chalkbeat.org/2026/12/10/education-groups-ask-google-to-let-schools-disable-ai-overviews/",
+      "jurisdiction": "US",
+      "topics": [
+        "procurement",
+        "chatbots",
+        "ai_guidance"
+      ]
+    },
+    {
+      "id": "washington-phone-free-schools-bill-filed",
+      "date": "2026-12-11",
+      "outlet": "Seattle Weekly",
+      "headline": "Ferguson's Phone-Free Schools bill officially introduced",
+      "summary": "Washington Gov. Bob Ferguson's Phone-Free Schools Act was pre-filed with bipartisan sponsors for the session opening January 11, 2027. It would require K-12 schools to keep personal devices away from students for the full school day.",
+      "url": "https://www.seattleweekly.com/2026/12/11/fergusons-phone-free-schools-bill-officially-introduced/",
+      "jurisdiction": "WA",
+      "topics": [
+        "phones_screen_time"
+      ]
+    },
+    {
+      "id": "nyc-technology-in-schools-coalition",
+      "date": "2026-12-11",
+      "outlet": "Chalkbeat New York",
+      "headline": "Who's on NYC's new coalition on AI and screen time in public schools?",
+      "summary": "Mayor Zohran Mamdani and Chancellor Kamar Samuels named about 50 parents, principals, officials, union leaders, advocates, students and experts to a Technology in Schools Coalition. The group is to recommend AI and screen-time policy by the end of June, and its roster does not include current classroom teachers.",
+      "url": "https://www.chalkbeat.org/newyork/2026/12/11/nyc-schools-ai-screen-time-policy-coalition/",
+      "jurisdiction": "NY",
+      "topics": [
+        "ai_guidance",
+        "phones_screen_time"
+      ]
+    },
+    {
+      "id": "google-ftc-settlement-schools-opt-out-ai",
+      "date": "2026-12-16",
+      "outlet": "NPR",
+      "headline": "Google allows schools to turn off AI after one billion settlement",
+      "summary": "Google agreed to a record $1 billion settlement with the FTC over children's privacy and said K-12 schools will be able to choose a version of Search without AI Overviews, AI Mode or Lens. Google did not admit wrongdoing, and said Gemini will stay off by default for school accounts.",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
+      "jurisdiction": "US",
+      "topics": [
+        "data_privacy",
+        "chatbots",
+        "procurement"
+      ]
+    },
+    {
+      "id": "nyc-ai-literacy-classes-nyu-study",
+      "date": "2026-12-17",
+      "outlet": "Chalkbeat New York",
+      "headline": "NYC schools roll out AI literacy classes as students lean on generative tools for homework. Is it enough?",
+      "summary": "New York City high schools began the first of two required 45-minute AI literacy sessions. An NYU Research Alliance study found that even with well-trained teachers, about 30% of surveyed students lacked confidence judging whether AI tools were safe.",
+      "url": "https://www.chalkbeat.org/newyork/2026/12/17/generative-ai-in-nyc-schools-study-finds-gaps-in-training/",
+      "jurisdiction": "NY",
+      "topics": [
+        "ai_literacy",
+        "teacher_training"
+      ]
+    },
+    {
+      "id": "massachusetts-school-phone-ban-signed",
+      "date": "2026-12-17",
+      "outlet": "WHDH 7News",
+      "headline": "Healey signs bill banning cell phones in Mass. schools",
+      "summary": "Massachusetts Gov. Maura Healey signed a law barring student use of personal devices from the opening bell to the end of instructional time, with district policies due by September 1, 2027. The law also restricts social media accounts for children under 14, with exceptions for disabilities, medical needs and emergencies in schools.",
+      "url": "https://whdh.com/news/healey-signs-bill-banning-cell-phones-in-mass-schools/",
+      "jurisdiction": "MA",
+      "topics": [
+        "phones_screen_time",
+        "online_safety"
+      ]
+    }
+  ]
+}
