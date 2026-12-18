@@ -282,6 +282,7 @@ main:focus, h1[tabindex="-1"]:focus { outline: none; }
 .footer-inner p { margin: 0 0 10px; max-width: 720px; }
 .footer-links { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 4px 22px; }
 .footer-links a { display: inline-flex; min-height: 44px; align-items: center; }
+.footer-links .credit { display: inline-flex; align-items: center; }
 .theme-control { display: inline-flex; margin: 0; padding: 2px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); font-size: .8125rem; line-height: 1; color: var(--muted); }
 :root[data-theme="dark"] .theme-control { background: var(--white); }
 .theme-option { position: relative; display: grid; min-width: 62px; min-height: 44px; padding: 2px; cursor: pointer; }
