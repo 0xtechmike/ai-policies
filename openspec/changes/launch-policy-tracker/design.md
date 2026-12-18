@@ -43,7 +43,7 @@ A strict Content-Security-Policy (`default-src 'self'`, no inline scripts, `obje
 A missing key or a failed request skips that source with a warning; the AI then relies on web search.
 
 ### 6. Daily workflow
-Job 1 (research, read-only token, no shell for the AI) fetches official records, then runs Claude with `Read`, `WebSearch`, `WebFetch` and `Edit` on the data file only, at most 120 turns and 45 minutes. A step fails the run if any other file changed. Job 2 (publish, no AI) validates the data, sets the date, builds `feed.xml` and `calendar.ics`, and commits as the GitHub Actions bot.
+Job 1 (research, read-only token) fetches official records, then runs Claude with `Read`, `WebSearch`, `WebFetch`, `Edit` on the data file only, and one command, the data checker, so it can fix its own mistakes before finishing; at most 120 turns and 45 minutes. (The first two launch runs failed the publish checks on one overlong field each, because the AI could not run the checker.) A step fails the run if any other file changed. Job 2 (publish, no AI) validates the data, sets the date, builds `feed.xml` and `calendar.ics`, and commits as the GitHub Actions bot.
 
 ### 7. Checks (`scripts/check_data.py`)
 Required fields per kind; allowed kinds, statuses, topics and jurisdictions; ISO dates; unique IDs; http(s) links only; at least one source per entry; text length limits; no email addresses, phone numbers or credential-looking strings; no position fields written by the AI; news summaries under 400 characters.

@@ -139,7 +139,7 @@ class Checker:
                 self.err(w, "must be an object")
                 continue
             self.text(w + ".title", s.get("title"), 300, required=True)
-            self.text(w + ".publisher", s.get("publisher"), 120)
+            self.text(w + ".publisher", s.get("publisher"), 200)
             self.url(w + ".url", s.get("url"), required=True)
             self.date(w + ".date", s.get("date"))
 
@@ -166,8 +166,8 @@ class Checker:
             self.err(where, f"unknown jurisdiction {it.get('jurisdiction')!r}")
         self.text(where + ".title", it.get("title"), LIMITS["title"], required=True)
         self.text(where + ".official_name", it.get("official_name"), LIMITS["official_name"])
-        self.text(where + ".bill_number", it.get("bill_number"), 80)
-        self.text(where + ".session", it.get("session"), 40)
+        self.text(where + ".bill_number", it.get("bill_number"), 120)
+        self.text(where + ".session", it.get("session"), 60)
         self.text(where + ".status_note", it.get("status_note"), LIMITS["status_note"], required=True)
         self.text(where + ".summary", it.get("summary"), LIMITS["summary"], required=True)
         self.text(where + ".why_it_matters", it.get("why_it_matters"), LIMITS["why_it_matters"])
@@ -192,8 +192,8 @@ class Checker:
             if not isinstance(s, dict):
                 self.err(w, "must be an object")
                 continue
-            self.text(w + ".name", s.get("name"), 120, required=True)
-            self.text(w + ".role", s.get("role"), 80)
+            self.text(w + ".name", s.get("name"), 160, required=True)
+            self.text(w + ".role", s.get("role"), 200)
             self.url(w + ".url", s.get("url"))
         dates = it.get("dates") or {}
         if not isinstance(dates, dict):
@@ -212,10 +212,10 @@ class Checker:
                 self.err(w, "must be an object")
                 continue
             self.date(w + ".date", block.get("date"), required=True)
-            self.text(w + ".time", block.get("time"), 60)
-            self.text(w + ".what", block.get("what"), 80, required=(key == "next"))
-            self.text(w + ".where", block.get("where"), 200)
-            self.text(w + ".host", block.get("host"), 160)
+            self.text(w + ".time", block.get("time"), 100)
+            self.text(w + ".what", block.get("what"), 120, required=(key == "next"))
+            self.text(w + ".where", block.get("where"), 300)
+            self.text(w + ".host", block.get("host"), 250)
             self.url(w + ".livestream", block.get("livestream"))
         if kind == "event" and not isinstance(it.get("event"), dict):
             self.err(where, "an event needs an event block with its date")

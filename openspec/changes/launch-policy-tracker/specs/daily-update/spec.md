@@ -21,7 +21,11 @@ Before the AI step, a script with no AI SHALL gather New York bills from Open St
 - **THEN** that source is skipped with a warning and the run continues
 
 ### Requirement: Limited AI access
-The AI step SHALL be able to read the project, search the web and edit only the data file. It SHALL have no shell and no write credentials. The run SHALL fail if any other file changed.
+The AI step SHALL be able to read the project, search the web, edit only the data file and run only the data checker (`python3 scripts/check_data.py`), so it can find and fix its own mistakes. It SHALL have no other commands and no write credentials. The run SHALL fail if any other file changed.
+
+#### Scenario: Self-check before finishing
+- **WHEN** the AI's edit leaves a field over its length limit
+- **THEN** the AI runs the checker, sees the problem and fixes it before the publish step
 
 #### Scenario: Extra file changed
 - **WHEN** the research step changes a file other than the data file

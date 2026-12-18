@@ -1,6 +1,7 @@
 # AI Guidance and Policy Tracker daily update.
 # Job 1 (research): a plain script gathers official records, then the AI reads the project and
-#   the web and edits only the data file. It has a read-only token, no stored git credentials and no shell.
+#   the web and edits only the data file. It has a read-only token and no stored git credentials;
+#   its only shell command is the data checker (python3 scripts/check_data.py), so it can fix problems itself.
 # Job 2 (publish): plain code, no AI. It checks the new data, builds the feeds and saves one dated change.
 name: Daily update
 
@@ -50,8 +51,8 @@ jobs:
             Follow the instructions in scripts/daily_prompt.md exactly.
           claude_args: >-
             --max-turns 120
-            --allowedTools "Read,WebSearch,WebFetch,Edit(public/data/tracker.json)"
-            --disallowedTools "Bash,Write,NotebookEdit,Read(//proc/**),Read(//sys/**),Read(//etc/**),Read(//root/**),Read(//tmp/**),Read(//home/runner/.*/**),Read(//home/runner/work/_temp/**),Read(//home/runner/work/_actions/**),Read(.git/**)"
+            --allowedTools "Read,WebSearch,WebFetch,Edit(public/data/tracker.json),Bash(python3 scripts/check_data.py)"
+            --disallowedTools "Write,NotebookEdit,Read(//proc/**),Read(//sys/**),Read(//etc/**),Read(//root/**),Read(//tmp/**),Read(//home/runner/.*/**),Read(//home/runner/work/_temp/**),Read(//home/runner/work/_actions/**),Read(.git/**)"
 
       - name: Post research notes and check that the research step was not blocked
         env:
