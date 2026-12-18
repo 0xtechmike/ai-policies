@@ -5,7 +5,42 @@
 <link>https://aiedpolicies.netlify.app/</link>
 <description>New and updated entries on AI and screen-time policy for schools, New York and federal first, plus top AI in education news.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 17 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Updated: Ban on unsafe AI companion chatbot features for minors (New York, Signed into law)</title>
+<link>https://aiedpolicies.netlify.app/#/i/ny-s9051b-ai-companions-minors</link>
+<guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/ny-s9051b-ai-companions-minors@2026-12-18</guid>
+<pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+<description>Bill. Signed by Governor Hochul on October 28, 2026 as Chapter 368 of the Laws of 2026; the Governor agreed with the Legislature to delay the original January 1, 2027 start by five months, and the Attorney General's office (November 17, 2026) says it takes effect in June 2027. The law adds Article 48 to the General Business Law, barring operators from offering minors AI companion features such as pretending to be a real person, claiming a romantic or authority relationship, encouraging secrecy or isolation, promoting self-harm, eating disorders or substance use, or sexually explicit content. Operators must use reasonable age assurance before offering these features to adults. The Attorney General enforces it.</description>
+</item>
+<item>
+<title>New: Five-year moratorium on toys with built-in AI chatbots (New York, Signed into law)</title>
+<link>https://aiedpolicies.netlify.app/#/i/ny-s9408-ai-chatbot-toys-moratorium</link>
+<guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/ny-s9408-ai-chatbot-toys-moratorium@2026-12-18</guid>
+<pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+<description>Bill. Signed by Governor Hochul on November 24, 2026 with agreed chapter amendments on product scope and exceptions; the Governor's office says it takes effect 90 days after signing. The law places a five-year moratorium on making, distributing and selling toys in New York that have embedded or integrated AI chatbots, such as talking stuffed animals, dolls and robots. The Attorney General enforces it, with civil penalties of up to $15,000 per day for each violation. The Governor's office said the moratorium would not be in effect for the 2026 holiday season.</description>
+</item>
+<item>
+<title>New: Education Dept. withdraws 2024 civil rights guidance on AI bias in schools (Federal, Rescinded)</title>
+<link>https://aiedpolicies.netlify.app/#/i/us-ed-ocr-ai-discrimination-guidance-rescinded-2026</link>
+<guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/us-ed-ocr-ai-discrimination-guidance-rescinded-2026@2026-12-18</guid>
+<pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+<description>Guidance. Rescinded as one of 118 guidance documents announced December 3, 2026 and listed in a Federal Register notice published December 4, 2026. The 2024 Office for Civil Rights resource described scenarios in which OCR might investigate complaints arising from a school's use of AI tools, such as faulty AI translation for families or AI grading software that gave English learners or students with disabilities lower-quality feedback. The Department said the scenarios were speculative and that OCR would offer technical assistance if problems arise. Federal civil rights laws themselves are unchanged.</description>
+</item>
+<item>
+<title>Updated: KIDS Act: House kids' online safety package (includes House KOSA) (Federal, Passed one chamber)</title>
+<link>https://aiedpolicies.netlify.app/#/i/us-hr7757-kids-act-2026</link>
+<guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/us-hr7757-kids-act-2026@2026-12-18</guid>
+<pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+<description>Bill. Passed the House 267-117 on 2026-06-29; referred to the Senate Commerce Committee on 2026-07-13 with no Senate vote found. The KIDS Act combines several children's online safety proposals, including a House version of the Kids Online Safety Act, into one package. The version that passed the House does not impose KOSA's 'duty of care' on platforms and dropped preemption of stricter state laws. The Senate's separate Kids Online Safety Act (S. 1748, Sen. Blackburn), which keeps the duty of care, was approved by the Senate Commerce Committee by voice vote on 2026-08-05 but has had no Senate floor vote.</description>
+</item>
+<item>
+<title>Grant updated: E-Rate Funding Year 2027 (FCC Form 471 filing window) (Federal Communications Commission / USAC)</title>
+<link>https://aiedpolicies.netlify.app/grants.html#g-fcc-erate-fy2027</link>
+<guid isPermaLink="false">https://aiedpolicies.netlify.app/grants.html#g-fcc-erate-fy2027@2026-12-18</guid>
+<pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+<description>E-Rate provides discounts to schools and libraries for internet access and internal network connections. For Funding Year 2027, USAC lists the Form 471 window as opening at noon ET on January 13, 2027 and closing at 11:59 PM ET on April 1, 2027; March 4, 2027 is the last day to certify a Form 470 and still meet the 28-day wait. Deadline 2027-04-01.</description>
+</item>
 <item>
 <title>New: Statewide bell-to-bell restriction on smartphones in K-12 schools (New York, In effect)</title>
 <link>https://aiedpolicies.netlify.app/#/i/ny-phone-free-schools-law</link>
@@ -33,13 +68,6 @@
 <guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/ny-s10671-humanoid-robots-schools@2026-12-17</guid>
 <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
 <description>Bill. Introduced by the Senate Education Committee chair in late July 2026; no committee action reported, and the bill would need to be reintroduced in 2027. The bill would require every school district, charter school and BOCES to adopt a written policy prohibiting AI-enabled humanoid robots from instructional roles. Robots could still be used in robotics, engineering, computer science and AI courses, demonstrations, research and non-instructional tasks. A related Assembly proposal (A11662, at the request of Assemblymember Yudelka Tapia) would bar AI systems or humanoid robots from serving as a primary instructor and restrict collection of biometric and personally identifiable student data by AI systems.</description>
-</item>
-<item>
-<title>New: Ban on unsafe AI companion chatbot features for minors (New York, Signed into law)</title>
-<link>https://aiedpolicies.netlify.app/#/i/ny-s9051b-ai-companions-minors</link>
-<guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/ny-s9051b-ai-companions-minors@2026-12-17</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<description>Bill. Signed by Governor Hochul on October 28, 2026 as Chapter 368 of the Laws of 2026; the bill text says January 1, 2027, but the Attorney General's office (November 17, 2026) and KFF report it now takes effect in June 2027. The law adds Article 48 to the General Business Law, barring operators from offering minors AI companion features such as pretending to be a real person, claiming a romantic or authority relationship, encouraging secrecy or isolation, promoting self-harm, eating disorders or substance use, or sexually explicit content. Operators must use reasonable age assurance before offering these features to adults. The Attorney General enforces it.</description>
 </item>
 <item>
 <title>New: Final SAFE for Kids Act rules on addictive feeds, age checks and parental consent (New York, Final)</title>
@@ -189,13 +217,6 @@
 <description>Bill. Reported by the Senate Commerce Committee on 2026-12-03 (S. Rept. 119-179) and placed on the Senate calendar; no floor vote scheduled. The bill would require AI chatbot providers to offer family accounts that let parents oversee and control chatbot use; these would be required for users under 13 and optional for teens, with verifiable parental consent for teens. The FTC and state attorneys general would enforce it, with no private right of action. A companion bill, the Youth AI Privacy Act (S. 4199, Sen. Markey), was reported the same day and would require periodic AI disclosures, limit personalization using minors' data, and ban addictive features.</description>
 </item>
 <item>
-<title>New: KIDS Act: House kids' online safety package (includes House KOSA) (Federal, Passed one chamber)</title>
-<link>https://aiedpolicies.netlify.app/#/i/us-hr7757-kids-act-2026</link>
-<guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/us-hr7757-kids-act-2026@2026-12-17</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<description>Bill. Passed the House 267-117 on 2026-06-29; referred to the Senate Commerce Committee on 2026-07-13 with no Senate vote found. The KIDS Act combines several children's online safety proposals, including a House version of the Kids Online Safety Act, into one package. The version that passed the House does not impose KOSA's 'duty of care' on platforms and dropped preemption of stricter state laws. The Senate's separate Kids Online Safety Act (S. 1748, Sen. Blackburn) has remained in the Senate Commerce Committee since 2025-05-14.</description>
-</item>
-<item>
 <title>New: COPPA 2.0: extend children's online privacy protections to teens (Federal, Passed one chamber)</title>
 <link>https://aiedpolicies.netlify.app/#/i/us-s836-coppa-2-2025</link>
 <guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/us-s836-coppa-2-2025@2026-12-17</guid>
@@ -264,27 +285,6 @@
 <guid isPermaLink="false">https://aiedpolicies.netlify.app/grants.html#g-nys-smart-schools-bond-act@2026-12-17</guid>
 <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
 <description>Districts draw on their Smart Schools Bond Act allocations by submitting Smart Schools Investment Plans, which NYSED must approve before any bidding, contracting or spending. NYSED guidance states there is no specific submission deadline because the funds do not expire, and educational technology purchases require an approved Instructional Technology Plan on file.</description>
-</item>
-<item>
-<title>New grant: Innovations in Digital Equity &amp; Access (IDEA) Grant (NYS ConnectALL Office (Empire State Development))</title>
-<link>https://aiedpolicies.netlify.app/grants.html#g-connectall-idea-grant</link>
-<guid isPermaLink="false">https://aiedpolicies.netlify.app/grants.html#g-connectall-idea-grant@2026-12-17</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<description>Funds novel or creative digital inclusion approaches with potential to be reproduced or expanded, for project periods of 12 to 18 months. It is one of two ConnectALL Digital Equity Program opportunities released October 7, 2026, which together make $12 million available. Deadline 2027-01-29.</description>
-</item>
-<item>
-<title>New grant: E-Rate Funding Year 2027 (FCC Form 471 filing window) (Federal Communications Commission / USAC)</title>
-<link>https://aiedpolicies.netlify.app/grants.html#g-fcc-erate-fy2027</link>
-<guid isPermaLink="false">https://aiedpolicies.netlify.app/grants.html#g-fcc-erate-fy2027@2026-12-17</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<description>E-Rate provides discounts to schools and libraries for internet access and internal network connections. For Funding Year 2027 the Form 471 window is reported to open January 13, 2027 and close April 1, 2027, and the Form 470 must be certified at least 28 days before the applicant files its Form 471. Deadline 2027-04-01.</description>
-</item>
-<item>
-<title>New grant: NSF STEM K-12 (NSF 25-545) (U.S. National Science Foundation)</title>
-<link>https://aiedpolicies.netlify.app/grants.html#g-nsf-stem-k12</link>
-<guid isPermaLink="false">https://aiedpolicies.netlify.app/grants.html#g-nsf-stem-k12@2026-12-17</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<description>Supports fundamental, applied and translational research that advances preK-12 STEM teaching and learning, including computer science. It replaced the archived DRK-12, Computer Science for All, AISL and Translation and Diffusion programs, and proposals are accepted anytime.</description>
 </item>
 </channel>
 </rss>

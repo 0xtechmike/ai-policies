@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "items": [
     {
       "id": "ny-phone-free-schools-law",
@@ -290,7 +290,7 @@
       "bill_number": "S9051B / A10379C",
       "session": "2025-2026",
       "status": "signed",
-      "status_note": "Signed by Governor Hochul on October 28, 2026 as Chapter 368 of the Laws of 2026; the bill text says January 1, 2027, but the Attorney General's office (November 17, 2026) and KFF report it now takes effect in June 2027.",
+      "status_note": "Signed by Governor Hochul on October 28, 2026 as Chapter 368 of the Laws of 2026; the Governor agreed with the Legislature to delay the original January 1, 2027 start by five months, and the Attorney General's office (November 17, 2026) says it takes effect in June 2027.",
       "topics": [
         "chatbots",
         "online_safety"
@@ -354,19 +354,76 @@
           "date": "2026-11-17"
         },
         {
-          "title": "New York Law Limits Human-Like AI Chatbot Features for Minors",
-          "publisher": "KFF",
-          "url": "https://www.kff.org/health-information-trust/new-york-law-limits-human-like-ai-chatbot-features-for-minors/",
-          "date": "2026-11-23"
+          "title": "Here's where key legislation stands with Gov. Kathy Hochul",
+          "publisher": "City & State New York",
+          "url": "https://www.cityandstateny.com/policy/2026/12/heres-where-key-legislation-stands-gov-kathy-hochul/417125/",
+          "date": "2026-12-15"
         }
       ],
       "added": "2026-12-17",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "next": {
         "date": "2027-06-01",
         "what": "Law reported to take effect",
         "where": "Statewide"
       }
+    },
+    {
+      "id": "ny-s9408-ai-chatbot-toys-moratorium",
+      "kind": "bill",
+      "jurisdiction": "NY",
+      "title": "Five-year moratorium on toys with built-in AI chatbots",
+      "official_name": "S9408-A / A11144-B, five-year moratorium on the manufacture, distribution and sale of toys with embedded or integrated AI chatbots",
+      "bill_number": "S9408A / A11144B",
+      "session": "2025-2026",
+      "status": "signed",
+      "status_note": "Signed by Governor Hochul on November 24, 2026 with agreed chapter amendments on product scope and exceptions; the Governor's office says it takes effect 90 days after signing.",
+      "topics": [
+        "chatbots",
+        "online_safety"
+      ],
+      "summary": "The law places a five-year moratorium on making, distributing and selling toys in New York that have embedded or integrated AI chatbots, such as talking stuffed animals, dolls and robots. The Attorney General enforces it, with civil penalties of up to $15,000 per day for each violation. The Governor's office said the moratorium would not be in effect for the 2026 holiday season.",
+      "why_it_matters": "It limits AI chatbot products marketed to young children in New York, adding to the state's 2026 laws on chatbots and minors.",
+      "what_to_watch": "The text of the chapter amendment, the effective date about 90 days after signing, and any Attorney General guidance or enforcement.",
+      "how_to_engage": [
+        "Contact Sen. Andrew Gounardes or Assemblymember Rebecca Kassay with questions about the law",
+        "Report concerns about chatbot toys to the New York Attorney General"
+      ],
+      "sponsors": [
+        {
+          "name": "Sen. Andrew Gounardes",
+          "role": "Senate sponsor"
+        },
+        {
+          "name": "Assemblymember Rebecca Kassay",
+          "role": "Assembly sponsor"
+        }
+      ],
+      "dates": {
+        "last_action": "2026-11-24"
+      },
+      "timeline": [
+        {
+          "date": "2026-11-24",
+          "text": "Signed by Governor Hochul, with chapter amendments agreed on product scope and exceptions"
+        }
+      ],
+      "sources": [
+        {
+          "title": "As Consumers Begin Their Holiday Shopping Season, Governor Hochul Signs Five-Year Ban on AI Chatbot Toys",
+          "publisher": "Office of the Governor",
+          "url": "https://governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "Here's where key legislation stands with Gov. Kathy Hochul",
+          "publisher": "City & State New York",
+          "url": "https://www.cityandstateny.com/policy/2026/12/heres-where-key-legislation-stands-gov-kathy-hochul/417125/",
+          "date": "2026-12-15"
+        }
+      ],
+      "added": "2026-12-18",
+      "updated": "2026-12-18"
     },
     {
       "id": "ny-safe-for-kids-act-rules",
@@ -1204,6 +1261,55 @@
       "updated": "2026-12-17"
     },
     {
+      "id": "us-ed-ocr-ai-discrimination-guidance-rescinded-2026",
+      "kind": "guidance",
+      "jurisdiction": "US",
+      "title": "Education Dept. withdraws 2024 civil rights guidance on AI bias in schools",
+      "official_name": "Office for Civil Rights resource on avoiding the discriminatory use of artificial intelligence (2024), rescinded in the Notice of the Rescission of Guidance Documents (Federal Register document 2026-24677)",
+      "status": "rescinded",
+      "status_note": "Rescinded as one of 118 guidance documents announced December 3, 2026 and listed in a Federal Register notice published December 4, 2026.",
+      "topics": [
+        "ai_guidance",
+        "data_privacy"
+      ],
+      "summary": "The 2024 Office for Civil Rights resource described scenarios in which OCR might investigate complaints arising from a school's use of AI tools, such as faulty AI translation for families or AI grading software that gave English learners or students with disabilities lower-quality feedback. The Department said the scenarios were speculative and that OCR would offer technical assistance if problems arise. Federal civil rights laws themselves are unchanged.",
+      "why_it_matters": "Schools no longer have this federal resource on how civil rights law applies to AI tools, though their legal obligations under civil rights laws remain.",
+      "what_to_watch": "Whether the Department issues any replacement guidance on AI and civil rights in schools.",
+      "how_to_engage": [
+        "Read the rescission notice in the Federal Register",
+        "Review district AI procurement and use policies for civil rights compliance"
+      ],
+      "dates": {
+        "last_action": "2026-12-04"
+      },
+      "timeline": [
+        {
+          "date": "2026-12-03",
+          "text": "Department announces it is rescinding more than 100 guidance documents, including the 2024 AI and bias resource."
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Notice listing 118 rescinded guidance documents published in the Federal Register."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Notice of the Rescission of Guidance Documents",
+          "publisher": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24677/notice-of-the-rescission-of-guidance-documents",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Trump Administration Scraps Biden-Era Guidance on AI Bias in Schools",
+          "publisher": "Education Week",
+          "url": "https://www.edweek.org/technology/trump-administration-scraps-biden-era-guidance-on-ai-bias-in-schools/2026/12",
+          "date": "2026-12-03"
+        }
+      ],
+      "added": "2026-12-18",
+      "updated": "2026-12-18"
+    },
+    {
       "id": "us-ftc-coppa-rule-2025",
       "kind": "rule",
       "jurisdiction": "US",
@@ -1608,7 +1714,7 @@
         "chatbots",
         "phones_screen_time"
       ],
-      "summary": "The KIDS Act combines several children's online safety proposals, including a House version of the Kids Online Safety Act, into one package. The version that passed the House does not impose KOSA's 'duty of care' on platforms and dropped preemption of stricter state laws. The Senate's separate Kids Online Safety Act (S. 1748, Sen. Blackburn) has remained in the Senate Commerce Committee since 2025-05-14.",
+      "summary": "The KIDS Act combines several children's online safety proposals, including a House version of the Kids Online Safety Act, into one package. The version that passed the House does not impose KOSA's 'duty of care' on platforms and dropped preemption of stricter state laws. The Senate's separate Kids Online Safety Act (S. 1748, Sen. Blackburn), which keeps the duty of care, was approved by the Senate Commerce Committee by voice vote on 2026-08-05 but has had no Senate floor vote.",
       "why_it_matters": "It is the furthest-advanced federal kids' online safety bill; differences with Senate bills on duty of care, age verification and chatbots must be resolved before anything becomes law.",
       "what_to_watch": "The 119th Congress ends when the 120th Congress convenes on 2027-01-03; bills not enacted by then expire and would need to be reintroduced.",
       "how_to_engage": [
@@ -1639,6 +1745,10 @@
         {
           "date": "2026-07-13",
           "text": "Received in the Senate and referred to the Commerce Committee."
+        },
+        {
+          "date": "2026-08-05",
+          "text": "Senate Commerce Committee approves the Senate KOSA (S. 1748) by voice vote."
         }
       ],
       "sources": [
@@ -1657,10 +1767,16 @@
           "title": "S.1748 - Kids Online Safety Act",
           "publisher": "Congress.gov",
           "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1748"
+        },
+        {
+          "title": "Kids Online Safety Act clears key Senate panel with bipartisan support",
+          "publisher": "K-12 Dive",
+          "url": "https://www.k12dive.com/news/kids-online-safety-act-clears-key-senate-panel-with-bipartisan-support/827133/",
+          "date": "2026-08-05"
         }
       ],
       "added": "2026-12-17",
-      "updated": "2026-12-17"
+      "updated": "2026-12-18"
     },
     {
       "id": "us-s836-coppa-2-2025",
@@ -2174,6 +2290,18 @@
       ]
     },
     {
+      "id": "alpha-school-linked-scholarship-tax-credit-groups",
+      "date": "2026-12-16",
+      "outlet": "Chalkbeat",
+      "headline": "Leaders linked to AI-powered Alpha School plan expansion using Trump-backed education tax credits",
+      "summary": "Chalkbeat reported that people connected to Alpha School, a private school chain built around AI-driven learning, registered scholarship-granting nonprofits in 49 states and D.C. to use the new federal scholarship tax credit. An Alpha spokesperson said the scholarships are meant for eligible public and private school students and not limited to Alpha.",
+      "url": "https://www.chalkbeat.org/2026/12/16/alpha-school-linked-leaders-tap-federal-scholarship-tax-credits/",
+      "jurisdiction": "US",
+      "topics": [
+        "funding"
+      ]
+    },
+    {
       "id": "google-ftc-settlement-schools-opt-out-ai",
       "date": "2026-12-16",
       "outlet": "NPR",
@@ -2473,7 +2601,7 @@
         "digital_equity",
         "edtech"
       ],
-      "summary": "E-Rate provides discounts to schools and libraries for internet access and internal network connections. For Funding Year 2027 the Form 471 window is reported to open January 13, 2027 and close April 1, 2027, and the Form 470 must be certified at least 28 days before the applicant files its Form 471.",
+      "summary": "E-Rate provides discounts to schools and libraries for internet access and internal network connections. For Funding Year 2027, USAC lists the Form 471 window as opening at noon ET on January 13, 2027 and closing at 11:59 PM ET on April 1, 2027; March 4, 2027 is the last day to certify a Form 470 and still meet the 28-day wait.",
       "how_to_apply": "File FCC Forms 470 and 471 in USAC's E-Rate Productivity Center (EPC) during the filing window.",
       "url": "https://www.usac.org/e-rate/resources/upcoming-dates/",
       "sources": [
@@ -2490,7 +2618,7 @@
         }
       ],
       "added": "2026-12-17",
-      "updated": "2026-12-17"
+      "updated": "2026-12-18"
     },
     {
       "id": "fcc-cybersecurity-pilot",
