@@ -22,9 +22,10 @@ Today's date is given in the message that started this run. Everything you write
 2. **Update existing entries first.** For every entry not in a closed status, check for news since its last timeline date. When something changed: add a dated timeline entry, update `status`, `status_note`, `dates.last_action`, `next` and the summary as needed. Remove a `next` block once its date has passed and set the next real date if there is one. Mark scheduled events `held` after they happen, with a one-line note on what happened.
 3. **Look for new items**, covering every area under "What to look for".
 4. **Avoid duplicates.** Before adding an entry, search the file for the bill number, the agency document title and key words. Companion bills (Senate and Assembly versions of the same bill) are one entry; list both numbers in `bill_number` (for example "S1234 / A5678"). A new hearing about a tracked bill is a separate event entry that names the bill in its summary.
-5. **Update news.** Add the most important AI-in-education and school screen-time stories from the past two days (usually 2–6). Keep the newest 60.
-6. **Check your work.** Run `python3 scripts/check_data.py` (the only command you can run). Fix every problem it lists, then run it again until it prints OK. Then review the checklist below. The publish step runs the same checks and publishes nothing if any fail.
-7. **Write research notes as your final message**, for the maintainer: sources checked and any you could not reach; each entry added or updated, in one line; candidates you skipped and why.
+5. **Update grants.** Check every grant that is not closed: confirm its deadline, amount and status on the funder's page, and set `upcoming` grants to `open` once applications open. Then look for new grants under "Grants to look for" (usually 0–3 a day). Do not re-add a grant that is already listed; update it instead, including when a yearly program announces a new round (set the new deadline and status).
+6. **Update news.** Add the most important AI-in-education and school screen-time stories from the past two days (usually 2–6). Keep the newest 60.
+7. **Check your work.** Run `python3 scripts/check_data.py` (the only command you can run). Fix every problem it lists, then run it again until it prints OK. Then review the checklist below. The publish step runs the same checks and publishes nothing if any fail.
+8. **Write research notes as your final message**, for the maintainer: sources checked and any you could not reach; each entry added or updated, in one line; candidates you skipped and why.
 
 ## What to look for
 
@@ -43,6 +44,13 @@ Today's date is given in the message that started this run. Everything you write
 
 **Other states (only when nationally significant)**
 - A first-of-its-kind law, a major statewide AI guidance release, or a policy other states are copying. Keep these few.
+
+**Grants to look for**
+- Grants and funding for K-12 schools, districts, BOCES, teachers or education nonprofits for AI, AI literacy, computer science, education technology, digital equity or school cybersecurity.
+- Federal: U.S. Department of Education competitions (especially those using the AI priority), NSF (ITEST, DRK-12, Computer Science for All), FCC E-Rate and cybersecurity programs, Grants.gov listings.
+- New York: NYSED grant opportunities, Smart Schools Bond Act updates, other state programs for schools.
+- Private: foundations and companies with education grant programs (for example technology company education funds, teacher grant programs).
+- Include only programs with an official page. Never list a grant you cannot confirm is real and current.
 
 **News**
 - Education Week, Chalkbeat, The 74, K-12 Dive, EdSurge, AP, Politico, Times Union, Gothamist, Spectrum News, NYSUT and NYSSBA news, and agency press releases.
@@ -74,6 +82,26 @@ Each entry in `items`:
 | `event` | events only: `{date, time, where, host, livestream}` |
 | `timeline` | 2–6 `{date, text}` entries, oldest first |
 | `sources` | 1–4 `{title, publisher, url, date}`, official first |
+
+Each grant in `grants`:
+
+| Field | Rule |
+|---|---|
+| `id` | lowercase words and hyphens, e.g. `nsf-itest-2027` |
+| `title`, `funder` | program name and funder |
+| `funder_type` | `federal`, `state` or `private` |
+| `jurisdiction` | `US` for federal and national funders, `NY` for New York programs, or another state code |
+| `status` | `open` (accepting applications, with a `deadline`), `rolling` (no fixed deadline), `upcoming` (announced, not yet open; add `opens` if known) or `closed` |
+| `deadline`, `opens` | YYYY-MM-DD, only when confirmed |
+| `amount` | short text such as "Up to $50,000", when known |
+| `eligible` | from: `districts`, `schools`, `teachers`, `nonprofits`, `higher_ed`, `states`, `libraries` |
+| `focus` | from: `ai`, `ai_literacy`, `computer_science`, `edtech`, `digital_equity`, `cybersecurity`, `teacher_training`, `research` |
+| `summary` | 2 sentences, facts only: what it funds. No promotional language |
+| `how_to_apply` | 1 sentence: where and how to apply |
+| `url` | the official program page |
+| `sources` | 1–3 `{title, publisher, url, date}`, official first |
+
+Do not set `added` or `updated` on grants either. The publish step also closes any open grant whose deadline has passed.
 
 Each story in `news`: `{id, date, outlet, headline, summary, url, jurisdiction, topics}`. The summary is at most two sentences in your own words (under 400 characters). Never copy article text beyond the headline. Only include a story whose publication date you can confirm.
 

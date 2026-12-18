@@ -5,6 +5,7 @@ A free public website that tracks laws, guidance, rules, hearings, meetings and 
 - **Coming up:** hearings, meetings, deadlines and start dates in the next 30 days
 - **Every entry:** status, summary, why it matters for schools, what to watch, how to engage, sponsors, timeline and sources
 - **News:** short summaries in our own words, with links to the original stories
+- **Grants:** open, rolling and upcoming funding for AI, computer science, ed tech and school cybersecurity, with deadlines in "Coming up" and the calendar
 - **Find your elected officials:** links to official lookup tools; the site never asks for an address
 - **Feeds:** `feed.xml` (RSS, for readers and newsletter digests) and `calendar.ics` (subscribe in Outlook or Google Calendar)
 
@@ -29,10 +30,11 @@ The workflow is `.github/workflows/daily.yml` (5:30 a.m. Eastern, plus a "Run wo
 public/                 the website (plain files, no build step)
   index.html            tracker
   news.html             news
+  grants.html           grants for AI and technology in education
   officials.html        find your elected officials
   about.html            about, statuses and policies
   app.js, styles.css, theme.js, fonts/, assets/
-  data/tracker.json     all entries and news (the source of truth)
+  data/tracker.json     all entries, news and grants (the source of truth)
   feed.xml, calendar.ics  built by the publish step
 scripts/                checks, official records, publish step, feeds, AI instructions, tests
 openspec/               the plan: proposal, design, specs and tasks

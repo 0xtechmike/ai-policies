@@ -2350,5 +2350,578 @@
         "ai_guidance"
       ]
     }
+  ],
+  "grants": [
+    {
+      "id": "nysed-smart-start-2",
+      "title": "Smart Start 2.0 (RFP #138)",
+      "funder": "New York State Education Department",
+      "funder_type": "state",
+      "jurisdiction": "NY",
+      "status": "open",
+      "deadline": "2026-12-22",
+      "amount": "$6 million awarded annually over a three-year cycle (statewide total)",
+      "eligible": [
+        "districts"
+      ],
+      "focus": [
+        "computer_science",
+        "edtech",
+        "teacher_training"
+      ],
+      "summary": "Funds programs that provide professional development and support to K-8 teachers in computer science, engineering and/or educational technology, aligned to the NYS Computer Science and Digital Fluency Learning Standards. Rest-of-State districts with P-12 enrollment below 3,000 must apply as a consortium.",
+      "how_to_apply": "Submit the required documents through the online form linked on the NYSED RFP #138 page by December 22, 2026.",
+      "url": "https://www.nysed.gov/funding-opportunities/rfp-138-smart-start-20",
+      "sources": [
+        {
+          "title": "RFP #138: Smart Start 2.0",
+          "publisher": "New York State Education Department",
+          "url": "https://www.nysed.gov/funding-opportunities/rfp-138-smart-start-20"
+        },
+        {
+          "title": "Smart Start Grant Program",
+          "publisher": "New York State Education Department",
+          "url": "https://www.nysed.gov/edtech/smart-start-grant-program"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "nys-smart-schools-bond-act",
+      "title": "Smart Schools Bond Act (Smart Schools Investment Plans)",
+      "funder": "New York State Education Department",
+      "funder_type": "state",
+      "jurisdiction": "NY",
+      "status": "rolling",
+      "eligible": [
+        "districts"
+      ],
+      "focus": [
+        "edtech",
+        "digital_equity"
+      ],
+      "summary": "Districts draw on their Smart Schools Bond Act allocations by submitting Smart Schools Investment Plans, which NYSED must approve before any bidding, contracting or spending. NYSED guidance states there is no specific submission deadline because the funds do not expire, and educational technology purchases require an approved Instructional Technology Plan on file.",
+      "how_to_apply": "Submit a Smart Schools Investment Plan to NYSED following its Smart Schools Bond Act implementation guidance.",
+      "url": "https://www.nysed.gov/edtech/smart-schools-bond-act",
+      "sources": [
+        {
+          "title": "Smart Schools Bond Act",
+          "publisher": "New York State Education Department",
+          "url": "https://www.nysed.gov/edtech/smart-schools-bond-act"
+        },
+        {
+          "title": "Smart Schools Bond Act Implementation Guidance",
+          "publisher": "New York State Education Department",
+          "url": "https://p12.nysed.gov/mgtserv/smart_schools/docs/SSBA%20Implementation%20Guidance_Smart%20Schools%20-%20FINAL%2020241104.pdf"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "connectall-idea-grant",
+      "title": "Innovations in Digital Equity & Access (IDEA) Grant",
+      "funder": "NYS ConnectALL Office (Empire State Development)",
+      "funder_type": "state",
+      "jurisdiction": "NY",
+      "status": "open",
+      "deadline": "2027-01-29",
+      "eligible": [
+        "nonprofits",
+        "districts",
+        "higher_ed",
+        "libraries"
+      ],
+      "focus": [
+        "digital_equity"
+      ],
+      "summary": "Funds novel or creative digital inclusion approaches with potential to be reproduced or expanded, for project periods of 12 to 18 months. It is one of two ConnectALL Digital Equity Program opportunities released October 7, 2026, which together make $12 million available.",
+      "how_to_apply": "Apply through New York's Consolidated Funding Application (CFA) portal as described on the ConnectALL IDEA Grant page.",
+      "url": "https://broadband.ny.gov/innovations-digital-equity-access-grant",
+      "sources": [
+        {
+          "title": "Innovations in Digital Equity & Access Grant",
+          "publisher": "NYS ConnectALL Office",
+          "url": "https://broadband.ny.gov/innovations-digital-equity-access-grant"
+        },
+        {
+          "title": "ESD: $12M in new digital equity grant opportunities",
+          "publisher": "WNY Papers",
+          "url": "https://www.wnypapers.com/news/article/current/2026/10/09/167232/esd-12m-in-new-digital-equity-grant-opportunities-expanded-public-awareness-campaign-for-affordable-broadband-launch-of-statewide-resource-finder",
+          "date": "2026-10-09"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "fcc-erate-fy2027",
+      "title": "E-Rate Funding Year 2027 (FCC Form 471 filing window)",
+      "funder": "Federal Communications Commission / USAC",
+      "funder_type": "federal",
+      "jurisdiction": "US",
+      "status": "upcoming",
+      "opens": "2027-01-13",
+      "deadline": "2027-04-01",
+      "eligible": [
+        "schools",
+        "districts",
+        "libraries"
+      ],
+      "focus": [
+        "digital_equity",
+        "edtech"
+      ],
+      "summary": "E-Rate provides discounts to schools and libraries for internet access and internal network connections. For Funding Year 2027 the Form 471 window is reported to open January 13, 2027 and close April 1, 2027, and the Form 470 must be certified at least 28 days before the applicant files its Form 471.",
+      "how_to_apply": "File FCC Forms 470 and 471 in USAC's E-Rate Productivity Center (EPC) during the filing window.",
+      "url": "https://www.usac.org/e-rate/resources/upcoming-dates/",
+      "sources": [
+        {
+          "title": "Upcoming Dates",
+          "publisher": "Universal Service Administrative Company",
+          "url": "https://www.usac.org/e-rate/resources/upcoming-dates/"
+        },
+        {
+          "title": "E-rate Form 471 FY2027 Application Filing Window Dates Announced",
+          "publisher": "Nebraska Library Commission",
+          "url": "https://nlcblogs.nebraska.gov/nlcblog/2026/12/17/e-rate-form-471-fy2027-application-filing-window-dates-announced/",
+          "date": "2026-12-17"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "fcc-cybersecurity-pilot",
+      "title": "Schools and Libraries Cybersecurity Pilot Program",
+      "funder": "Federal Communications Commission / USAC",
+      "funder_type": "federal",
+      "jurisdiction": "US",
+      "status": "closed",
+      "amount": "Up to $200 million total over three years",
+      "eligible": [
+        "schools",
+        "districts",
+        "libraries"
+      ],
+      "focus": [
+        "cybersecurity"
+      ],
+      "summary": "A three-year pilot providing up to $200 million in universal service support for cybersecurity services and equipment to participants the FCC selected on January 16, 2025. It is not accepting new participants; the FCC has said it will explore whether universal service funds should support cybersecurity after the pilot ends.",
+      "how_to_apply": "Not accepting new applicants; selected participants file forms through USAC's Cybersecurity Pilot Program portal.",
+      "url": "https://www.fcc.gov/cybersecurity-pilot-program",
+      "sources": [
+        {
+          "title": "Schools and Libraries Cybersecurity Pilot Program",
+          "publisher": "Federal Communications Commission",
+          "url": "https://www.fcc.gov/cybersecurity-pilot-program"
+        },
+        {
+          "title": "Cybersecurity Pilot Program",
+          "publisher": "Universal Service Administrative Company",
+          "url": "https://www.usac.org/e-rate/cybersecurity-pilot-program/"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "nsf-stem-k12",
+      "title": "NSF STEM K-12 (NSF 25-545)",
+      "funder": "U.S. National Science Foundation",
+      "funder_type": "federal",
+      "jurisdiction": "US",
+      "status": "rolling",
+      "amount": "Most awards $25,000–$750,000 (about 40 awards, ~$30M total anticipated)",
+      "eligible": [
+        "higher_ed",
+        "nonprofits"
+      ],
+      "focus": [
+        "research",
+        "computer_science",
+        "teacher_training"
+      ],
+      "summary": "Supports fundamental, applied and translational research that advances preK-12 STEM teaching and learning, including computer science. It replaced the archived DRK-12, Computer Science for All, AISL and Translation and Diffusion programs, and proposals are accepted anytime.",
+      "how_to_apply": "Submit a proposal under solicitation NSF 25-545 through Research.gov or Grants.gov.",
+      "url": "https://www.nsf.gov/funding/opportunities/stem-k-12-nsf-stem-k-12/nsf25-545/solicitation",
+      "sources": [
+        {
+          "title": "NSF 25-545: NSF STEM K-12",
+          "publisher": "U.S. National Science Foundation",
+          "url": "https://www.nsf.gov/funding/opportunities/stem-k-12-nsf-stem-k-12/nsf25-545/solicitation"
+        },
+        {
+          "title": "Opportunity Listing - NSF STEM K-12",
+          "publisher": "Simpler.Grants.gov",
+          "url": "https://simpler.grants.gov/opportunity/5b441628-d177-4d99-920d-70c016da6fb9"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "nsf-techaccess-ai-ready-america",
+      "title": "TechAccess: AI-Ready America (NSF 26-508)",
+      "funder": "U.S. National Science Foundation",
+      "funder_type": "federal",
+      "jurisdiction": "US",
+      "status": "open",
+      "deadline": "2027-01-15",
+      "amount": "Coordination Hub awards of $1M per year for three years",
+      "eligible": [
+        "higher_ed",
+        "nonprofits",
+        "states"
+      ],
+      "focus": [
+        "ai",
+        "ai_literacy"
+      ],
+      "summary": "Funds State/Territory Coordination Hubs that coordinate AI skills and AI literacy efforts, with full-proposal rounds on July 16, 2026, January 15, 2027 and July 1, 2027. Each round requires a letter of intent a month earlier (the round-two letter was due December 15, 2026), and institutions are limited to one hub proposal.",
+      "how_to_apply": "Submit a letter of intent and then a full proposal under solicitation NSF 26-508; the next open round is July 1, 2027 for applicants who missed the December 15 letter of intent.",
+      "url": "https://www.nsf.gov/funding/opportunities/techaccess-ai-ready-america/nsf26-508/solicitation",
+      "sources": [
+        {
+          "title": "NSF 26-508: TechAccess: AI-Ready America",
+          "publisher": "U.S. National Science Foundation",
+          "url": "https://www.nsf.gov/funding/opportunities/techaccess-ai-ready-america/nsf26-508/solicitation"
+        },
+        {
+          "title": "TechAccess: AI-Ready America",
+          "publisher": "U.S. National Science Foundation",
+          "url": "https://www.nsf.gov/funding/initiatives/ai-ready"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "nsf-dcl-children-digital-era",
+      "title": "NSF Dear Colleague Letter: Empowering and Educating Children to Thrive in a Digital Era",
+      "funder": "U.S. National Science Foundation",
+      "funder_type": "federal",
+      "jurisdiction": "US",
+      "status": "rolling",
+      "eligible": [
+        "higher_ed",
+        "nonprofits"
+      ],
+      "focus": [
+        "ai_literacy",
+        "research",
+        "teacher_training"
+      ],
+      "summary": "Invites proposals on evidence-based strategies, including AI and other emerging technologies, to strengthen children's online safety and privacy, promote AI literacy in classrooms and communities, and build the capacity of educators, parents and caregivers. The letter has no dedicated budget; proposals go through existing NSF solicitations and their deadlines.",
+      "how_to_apply": "Submit through a participating NSF solicitation with a proposal title beginning \"Empowering Children to Thrive DCL:\".",
+      "url": "https://www.nsf.gov/funding/opportunities/dcl-empowering-educating-children-thrive-digital-era",
+      "sources": [
+        {
+          "title": "Empowering and Educating Children to Thrive in a Digital Era",
+          "publisher": "U.S. National Science Foundation",
+          "url": "https://www.nsf.gov/funding/opportunities/dcl-empowering-educating-children-thrive-digital-era"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "ed-federal-funds-ai-guidance",
+      "title": "Using existing federal education funds for AI (ED guidance and AI grant priority)",
+      "funder": "U.S. Department of Education",
+      "funder_type": "federal",
+      "jurisdiction": "US",
+      "status": "rolling",
+      "eligible": [
+        "districts",
+        "schools",
+        "states"
+      ],
+      "focus": [
+        "ai",
+        "ai_literacy",
+        "teacher_training",
+        "edtech"
+      ],
+      "summary": "A July 22, 2025 Dear Colleague Letter states that federal formula and discretionary grant funds may support AI uses, such as AI-powered instructional tools and educator training, when the use is allowable under the funding program; commentators note it covers programs including Title I-A, Title II-A and Title IV-A. Separately, ED's final \"Advancing Artificial Intelligence in Education\" priority (April 13, 2026) can be added to any discretionary grant competition.",
+      "how_to_apply": "Districts budget allowable AI uses within existing federal program applications (for NY, through NYSED's consolidated application); watch the Federal Register for competitions that use the AI priority.",
+      "url": "https://www.ed.gov/media/document/opepd-ai-dear-colleague-letter-7222025-110427.pdf",
+      "sources": [
+        {
+          "title": "Dear Colleague Letter on AI and federal funds (July 22, 2025)",
+          "publisher": "U.S. Department of Education",
+          "url": "https://www.ed.gov/media/document/opepd-ai-dear-colleague-letter-7222025-110427.pdf",
+          "date": "2025-07-22"
+        },
+        {
+          "title": "Final Priority and Definitions: Advancing Artificial Intelligence in Education",
+          "publisher": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/04/13/2026-07087/final-priority-and-definitions-secretarys-supplemental-priority-and-definitions-on-advancing",
+          "date": "2026-04-13"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "nea-foundation-student-success",
+      "title": "NEA Foundation Student Success Grants",
+      "funder": "NEA Foundation",
+      "funder_type": "private",
+      "jurisdiction": "US",
+      "status": "open",
+      "deadline": "2027-02-18",
+      "amount": "Up to $5,000",
+      "eligible": [
+        "teachers"
+      ],
+      "focus": [
+        "edtech",
+        "teacher_training"
+      ],
+      "summary": "Funds educator-led projects that improve student learning, with activities lasting 12 months from the award date. Applicants must be teachers, education support professionals or specialized instructional support personnel who are current NEA members.",
+      "how_to_apply": "Register in the NEA Foundation's Fluxx portal by noon ET February 16, 2027, then submit the application by February 18, 2027.",
+      "url": "https://www.neafoundation.org/educator-grants-and-fellowships/student-success-grants/",
+      "sources": [
+        {
+          "title": "Student Success Grants",
+          "publisher": "NEA Foundation",
+          "url": "https://www.neafoundation.org/educator-grants-and-fellowships/student-success-grants/"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "nea-foundation-learning-leadership",
+      "title": "NEA Foundation Learning & Leadership Grants",
+      "funder": "NEA Foundation",
+      "funder_type": "private",
+      "jurisdiction": "US",
+      "status": "open",
+      "deadline": "2027-02-18",
+      "amount": "Up to $5,000",
+      "eligible": [
+        "teachers"
+      ],
+      "focus": [
+        "teacher_training"
+      ],
+      "summary": "Funds professional learning for NEA-member educators, individually or in groups. The winter application period runs December 1, 2026 to February 18, 2027.",
+      "how_to_apply": "Register in the NEA Foundation's Fluxx portal by noon ET February 16, 2027, then submit the application by February 18, 2027.",
+      "url": "https://www.neafoundation.org/educator-grants-and-fellowships/learning-leadership-grants/",
+      "sources": [
+        {
+          "title": "Learning & Leadership Grants",
+          "publisher": "NEA Foundation",
+          "url": "https://www.neafoundation.org/educator-grants-and-fellowships/learning-leadership-grants/"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "fund-for-teachers-2027",
+      "title": "Fund for Teachers 2027 Fellowships",
+      "funder": "Fund for Teachers",
+      "funder_type": "private",
+      "jurisdiction": "US",
+      "status": "open",
+      "deadline": "2027-01-21",
+      "amount": "Up to $5,000 (individuals); up to $10,000 (teams)",
+      "eligible": [
+        "teachers"
+      ],
+      "focus": [
+        "teacher_training"
+      ],
+      "summary": "Funds self-designed summer learning experiences for full-time PreK-12 teachers with at least three years of experience, carried out between the end of the spring term and the start of the fall term. Proposals that rely substantially on AI-generated content are removed from consideration.",
+      "how_to_apply": "Submit the online application on the Fund for Teachers site by 5:00 p.m. Central on January 21, 2027.",
+      "url": "https://fundforteachers.org/grants/",
+      "sources": [
+        {
+          "title": "For Grantseekers",
+          "publisher": "Fund for Teachers",
+          "url": "https://fundforteachers.org/grants/"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "toshiba-america-foundation",
+      "title": "Toshiba America Foundation K-12 STEM Classroom Grants",
+      "funder": "Toshiba America Foundation",
+      "funder_type": "private",
+      "jurisdiction": "US",
+      "status": "rolling",
+      "amount": "Grades 6-12: up to $5,000 (larger requests considered); K-5: up to $1,000",
+      "eligible": [
+        "teachers",
+        "schools"
+      ],
+      "focus": [
+        "computer_science",
+        "edtech"
+      ],
+      "summary": "Funds teacher-designed, project-based STEM classroom projects during the school day; summer, club and after-school programs are not eligible and computer hardware is not funded. Grades 6-12 requests up to $5,000 are reviewed on quarterly dates (March 1, June 1, September 1, December 1), larger requests on May 1 and November 1, and K-5 requests by October 1.",
+      "how_to_apply": "Apply online through the Toshiba America Foundation website; the foundation's 2027 schedule should be confirmed there.",
+      "url": "https://toshiba.com/taf/",
+      "sources": [
+        {
+          "title": "Grants for Grades 6-12",
+          "publisher": "Toshiba America Foundation",
+          "url": "https://toshiba.com/taf/612-2/"
+        },
+        {
+          "title": "Grants for Grades K-5",
+          "publisher": "Toshiba America Foundation",
+          "url": "https://toshiba.com/taf/k5/"
+        },
+        {
+          "title": "About Our Mission",
+          "publisher": "Toshiba America Foundation",
+          "url": "https://toshiba.com/taf/about/"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "donorschoose-match-offers",
+      "title": "DonorsChoose Match Offers",
+      "funder": "DonorsChoose and partner funders",
+      "funder_type": "private",
+      "jurisdiction": "US",
+      "status": "rolling",
+      "eligible": [
+        "teachers"
+      ],
+      "focus": [
+        "edtech",
+        "computer_science"
+      ],
+      "summary": "Public school teachers post classroom project requests, including technology and computer science materials, and partner funders periodically offer matching donations for qualifying projects. Match offers change frequently and each has its own criteria and end date.",
+      "how_to_apply": "Post a project on DonorsChoose and check the Match Offers page for currently active matches.",
+      "url": "https://www.donorschoose.org/match-offers",
+      "sources": [
+        {
+          "title": "Get Match Offers on Your Projects",
+          "publisher": "DonorsChoose",
+          "url": "https://www.donorschoose.org/match-offers"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "aws-imagine-grant",
+      "title": "AWS Imagine Grant (U.S.)",
+      "funder": "Amazon Web Services",
+      "funder_type": "private",
+      "jurisdiction": "US",
+      "status": "upcoming",
+      "amount": "Up to $200,000 unrestricted cash plus up to $100,000 in AWS Promotional Credit (top tier)",
+      "eligible": [
+        "nonprofits"
+      ],
+      "focus": [
+        "ai",
+        "edtech"
+      ],
+      "summary": "Funds U.S. registered 501(c) nonprofits using cloud technology and AI to advance their missions, through Pathfinder, Go Further Faster and Momentum to Modernize award categories. Educational institutions are currently excluded; AWS says the next cycle opens in spring 2027.",
+      "how_to_apply": "Sign up for launch alerts on the AWS Imagine Grant page and apply when the spring 2027 cycle opens.",
+      "url": "https://aws.amazon.com/government-education/nonprofits/aws-imagine-grant-program/",
+      "sources": [
+        {
+          "title": "AWS Imagine Grant",
+          "publisher": "Amazon Web Services",
+          "url": "https://aws.amazon.com/government-education/nonprofits/aws-imagine-grant-program/"
+        },
+        {
+          "title": "AWS IMAGINE Grant FAQ",
+          "publisher": "Amazon Web Services",
+          "url": "https://aws.amazon.com/government-education/nonprofits/aws-imagine-grant-program/aws-imagine-grant-faq/"
+        },
+        {
+          "title": "Amazon Announces 28 AWS Nonprofit Imagine Grant Recipients",
+          "publisher": "Amazon",
+          "url": "https://press.aboutamazon.com/aws/2026/12/amazon-announces-28-aws-nonprofit-imagine-grant-recipients-delivering-ai-solutions-in-health-climate-and-community-resilience",
+          "date": "2026-12-01"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "verizon-innovative-learning-schools",
+      "title": "Verizon Innovative Learning Schools",
+      "funder": "Verizon and Digital Promise",
+      "funder_type": "private",
+      "jurisdiction": "US",
+      "status": "closed",
+      "eligible": [
+        "districts",
+        "schools"
+      ],
+      "focus": [
+        "digital_equity",
+        "edtech",
+        "teacher_training"
+      ],
+      "summary": "Provides devices, connectivity and coaching to Title I middle and high schools; 33 schools from 13 districts, including Yonkers Public Schools, were announced in April 2026. Applications for the latest cohort are closed and no 2027 timeline has been published.",
+      "how_to_apply": "Districts can submit the Digital Promise interest form to be notified about future cohorts.",
+      "url": "https://digitalpromise.org/verizon-innovative-learning-schools/join-verizon-innovative-learning-schools/",
+      "sources": [
+        {
+          "title": "Join Verizon Innovative Learning Schools",
+          "publisher": "Digital Promise",
+          "url": "https://digitalpromise.org/verizon-innovative-learning-schools/join-verizon-innovative-learning-schools/"
+        },
+        {
+          "title": "33 Schools Nationwide Join Verizon Innovative Learning",
+          "publisher": "Digital Promise",
+          "url": "https://digitalpromise.org/2026/04/23/33-schools-nationwide-join-verizon-innovative-learning/",
+          "date": "2026-04-23"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "code-org-professional-learning",
+      "title": "Code.org (CodeAI) Professional Learning and Regional Scholarships",
+      "funder": "Code.org",
+      "funder_type": "private",
+      "jurisdiction": "US",
+      "status": "rolling",
+      "eligible": [
+        "teachers",
+        "districts"
+      ],
+      "focus": [
+        "computer_science",
+        "ai_literacy",
+        "teacher_training"
+      ],
+      "summary": "Code.org offers free self-paced computer science and AI professional learning for any teacher, and a free District Program for districts expanding CS and AI offerings. Scholarships for facilitated workshops are offered through regional partners, with eligibility and deadlines that vary by region.",
+      "how_to_apply": "Start from Code.org's professional learning page and check with the regional partner serving your area for scholarship availability.",
+      "url": "https://code.org/en-US/professional-learning",
+      "sources": [
+        {
+          "title": "CodeAI Professional Learning",
+          "publisher": "Code.org",
+          "url": "https://code.org/en-US/professional-learning"
+        },
+        {
+          "title": "What's the cost of your training programs?",
+          "publisher": "Code.org",
+          "url": "https://support.code.org/hc/en-us/articles/360001791491-What-s-the-cost-of-your-training-programs"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    }
   ]
 }

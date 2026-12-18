@@ -137,6 +137,7 @@ function loadData() {
     DATA = data;
     DATA.items = list(data.items);
     DATA.news = list(data.news);
+    DATA.grants = list(data.grants);
     setMarkers();
     return data;
   });
@@ -215,6 +216,17 @@ function upcoming() {
     var d = daysBetween(today, n.date);
     if (d !== null && d >= 0 && d <= UPCOMING_DAYS) rows.push({ item: item, next: n });
   });
+  // Grant deadlines appear here too, linked to the grants page.
+  DATA.grants.forEach(function (g) {
+    if (!matchesJuris(g) || g.status !== "open" || !g.deadline) return;
+    var d = daysBetween(today, g.deadline);
+    if (d === null || d < 0 || d > UPCOMING_DAYS) return;
+    rows.push({
+      item: { id: g.id, title: g.title, jurisdiction: g.jurisdiction, status_note: [str(g.funder), str(g.amount)].filter(Boolean).join(". ") + "." },
+      next: { date: g.deadline, what: "Grant deadline" },
+      href: "grants.html#g-" + encodeURIComponent(g.id)
+    });
+  });
   rows.sort(function (a, b) { return a.next.date < b.next.date ? -1 : a.next.date > b.next.date ? 1 : 0; });
   return rows;
 }
@@ -235,7 +247,7 @@ function paintUpcoming(container) {
     el("div", { class: "section-heading" }, [
       el("div", {}, [
         el("h2", { id: "upcoming-heading", text: "Coming up" }),
-        el("p", { text: "Hearings, meetings, deadlines and start dates in the next " + UPCOMING_DAYS + " days, soonest first." })
+        el("p", { text: "Hearings, meetings, comment and grant deadlines, and start dates in the next " + UPCOMING_DAYS + " days, soonest first." })
       ]),
       el("a", { class: "button secondary small", href: "calendar.ics", text: "Add all to your calendar" })
     ])
@@ -261,7 +273,7 @@ function paintUpcoming(container) {
             el("span", { class: "type-tag", text: str(n.what) || KIND_LABEL[item.kind] || "Date" }),
             el("span", { class: "juris", text: jurisName(item.jurisdiction) })
           ]),
-          el("h3", {}, [el("a", { href: "#/i/" + encodeURIComponent(item.id), text: str(item.title) })]),
+          el("h3", {}, [el("a", { href: row.href || "#/i/" + encodeURIComponent(item.id), text: str(item.title) })]),
           item.status_note ? el("p", { text: str(item.status_note) }) : null,
           meta
         ])
@@ -675,9 +687,158 @@ function startNews(root) {
   }).catch(function () { showLoadError(root); });
 }
 
+/* ---------- grants page ---------- */
+
+var GRANT_STATUS = { open: "Open", rolling: "Rolling", upcoming: "Opening soon", closed: "Closed" };
+var FUNDER_TYPE = { federal: "Federal", state: "State", private: "Private" };
+var FOCUS_LABEL = {
+  ai: "AI", ai_literacy: "AI literacy", computer_science: "Computer science", edtech: "Education technology",
+  digital_equity: "Digital equity", cybersecurity: "Cybersecurity", teacher_training: "Teacher training", research: "Research"
+};
+var ELIGIBLE_LABEL = {
+  districts: "Districts", schools: "Schools", teachers: "Teachers", nonprofits: "Nonprofits",
+  higher_ed: "Colleges", states: "States", libraries: "Libraries"
+};
+
+function grantStatusClass(s) {
+  return s === "open" ? "status is-open" : s === "rolling" ? "status is-done" : s === "closed" ? "status is-closed" : "status";
+}
+
+function grantCard(g) {
+  var href = safeHref(g.url);
+  var days = g.deadline ? daysBetween(isoToday(), g.deadline) : null;
+  var when = g.status === "rolling" ? "Rolling: apply any time"
+    : g.deadline ? "Deadline: " + longDate(g.deadline) + (days !== null && days >= 0 && days <= 30 ? " (" + (days === 0 ? "today" : days === 1 ? "tomorrow" : "in " + days + " days") + ")" : "")
+    : g.opens ? "Expected to open " + longDate(g.opens)
+    : "Deadline not yet announced";
+  var facts = el("dl", { class: "facts grant-facts" });
+  function fact(label, value) {
+    if (!value) return;
+    facts.appendChild(el("dt", { text: label }));
+    facts.appendChild(el("dd", { text: value }));
+  }
+  fact("Funder", str(g.funder));
+  fact("Amount", str(g.amount));
+  fact("Who can apply", list(g.eligible).map(function (e) { return ELIGIBLE_LABEL[e] || e; }).join(", "));
+  var sources = list(g.sources).filter(function (s) { return s && s.url && s.url !== g.url; });
+  return el("li", { class: "resource-card grant-card", id: "g-" + str(g.id) }, [
+    el("div", { class: "resource-top" }, [
+      el("span", { class: "type-tag", text: FUNDER_TYPE[g.funder_type] || "Funder" }),
+      el("span", { class: "juris", text: jurisName(g.jurisdiction) }),
+      el("span", { class: grantStatusClass(g.status), text: GRANT_STATUS[g.status] || str(g.status) })
+    ]),
+    el("h3", {}, [href ? el("a", { href: href, rel: "noopener noreferrer", text: str(g.title) }) : el("span", { text: str(g.title) })]),
+    el("p", { class: "next-line" }, [el("strong", { text: when })]),
+    facts,
+    el("p", { class: "description", text: str(g.summary) }),
+    g.how_to_apply ? el("p", { class: "description" }, [el("strong", { text: "How to apply: " }), str(g.how_to_apply)]) : null,
+    list(g.focus).length ? el("ul", { class: "tags", "aria-label": "Focus" }, list(g.focus).map(function (f) { return el("li", { text: FOCUS_LABEL[f] || f }); })) : null,
+    sources.length ? el("p", { class: "fine-print" }, ["Source: "].concat(sources.slice(0, 2).map(function (s, i) {
+      return el("span", {}, [i ? "; " : "", linkOrText(str(s.publisher) || str(s.title), s.url)]);
+    }))) : null,
+    href ? el("a", { class: "resource-link", href: href, rel: "noopener noreferrer", "aria-label": "Program page: " + str(g.title) }, [
+      el("span", { text: "Program page" }), el("span", { "aria-hidden": "true", text: "↗" })
+    ]) : null
+  ]);
+}
+
+function startGrants(root) {
+  loadData().then(function () {
+    root.querySelectorAll('[role="status"]').forEach(function (n) { n.remove(); });
+    var params = new URLSearchParams(location.search);
+    var state = { who: params.get("who") || "", focus: params.get("focus") || "", funder: params.get("funder") || "", q: params.get("q") || "" };
+    var whoSel = el("select", { id: "g-who" }, [option("", "Anyone", !state.who)].concat(
+      Object.keys(ELIGIBLE_LABEL).map(function (k) { return option(k, ELIGIBLE_LABEL[k], state.who === k); })));
+    var focusSel = el("select", { id: "g-focus" }, [option("", "All focus areas", !state.focus)].concat(
+      Object.keys(FOCUS_LABEL).map(function (k) { return option(k, FOCUS_LABEL[k], state.focus === k); })));
+    var funderSel = el("select", { id: "g-funder" }, [option("", "All funders", !state.funder)].concat(
+      Object.keys(FUNDER_TYPE).map(function (k) { return option(k, FUNDER_TYPE[k], state.funder === k); })));
+    var q = el("input", { id: "g-q", type: "search", value: state.q, placeholder: "Program, funder or keyword", autocomplete: "off" });
+    var form = el("form", { class: "library-bar grants-bar", role: "search", "aria-label": "Filter grants" }, [
+      el("div", { class: "field search-field" }, [el("label", { for: "g-q", text: "Search" }), q]),
+      el("div", { class: "field" }, [el("label", { for: "g-who", text: "Who can apply" }), whoSel]),
+      el("div", { class: "field" }, [el("label", { for: "g-focus", text: "Focus" }), focusSel]),
+      el("div", { class: "field" }, [el("label", { for: "g-funder", text: "Funder" }), funderSel])
+    ]);
+    form.addEventListener("submit", function (e) { e.preventDefault(); });
+    root.appendChild(el("p", { class: "notice" }, [
+      "Listed for information only, not as an endorsement. Amounts, deadlines and eligibility change, so confirm them on the funder's page."
+    ]));
+    root.appendChild(el("p", { class: "fine-print", text: "Updated " + longDate(DATA.generated) + "." }));
+    root.appendChild(form);
+    var out = el("div");
+    root.appendChild(out);
+
+    function sortGrants(a, b) {
+      var order = { open: 0, upcoming: 1, rolling: 2, closed: 3 };
+      var oa = a.status in order ? order[a.status] : 9, ob = b.status in order ? order[b.status] : 9;
+      if (oa !== ob) return oa - ob;
+      var da = a.deadline || a.opens || "9999", db = b.deadline || b.opens || "9999";
+      if (a.status === "closed") return da < db ? 1 : da > db ? -1 : 0;
+      return da < db ? -1 : da > db ? 1 : str(a.title).localeCompare(str(b.title));
+    }
+
+    function paint() {
+      out.textContent = "";
+      var terms = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+      var shown = DATA.grants.filter(function (g) {
+        if (state.who && list(g.eligible).indexOf(state.who) === -1) return false;
+        if (state.focus && list(g.focus).indexOf(state.focus) === -1) return false;
+        if (state.funder && g.funder_type !== state.funder) return false;
+        var hay = [g.title, g.funder, g.summary, g.amount].map(str).join(" ").toLowerCase();
+        return terms.every(function (t) { return hay.indexOf(t) !== -1; });
+      }).sort(sortGrants);
+      var current = shown.filter(function (g) { return g.status !== "closed"; });
+      var closed = shown.filter(function (g) { return g.status === "closed"; });
+      out.appendChild(el("div", { class: "results-meta" }, [el("p", { role: "status", text: current.length === 1 ? "Showing 1 grant" : "Showing " + current.length + " grants" })]));
+      if (!current.length) {
+        out.appendChild(el("div", { class: "empty-state" }, [el("p", { text: "No open or upcoming grants match. Try Anyone or another focus area." })]));
+      } else {
+        out.appendChild(el("ul", { class: "resource-grid grant-grid" }, current.map(grantCard)));
+      }
+      if (closed.length) {
+        var details = el("details", { class: "closed-group" });
+        var summary = el("summary", { class: "button secondary" }, ["Show closed grants (" + closed.length + ")"]);
+        details.appendChild(summary);
+        details.appendChild(el("p", { class: "fine-print", text: "Deadlines that have passed. Many programs run every year, so these show what to watch for." }));
+        details.appendChild(el("ul", { class: "resource-grid grant-grid" }, closed.map(grantCard)));
+        details.addEventListener("toggle", function () {
+          summary.textContent = details.open ? "Hide closed grants" : "Show closed grants (" + closed.length + ")";
+        });
+        out.appendChild(details);
+      }
+    }
+    function update() {
+      state.who = whoSel.value; state.focus = focusSel.value; state.funder = funderSel.value; state.q = q.value.trim();
+      var p = new URLSearchParams();
+      ["who", "focus", "funder", "q"].forEach(function (k) { if (state[k]) p.set(k, state[k]); });
+      var qs = p.toString();
+      history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash);
+      paint();
+    }
+    [whoSel, focusSel, funderSel].forEach(function (s) { s.addEventListener("change", update); });
+    var timer = null;
+    q.addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(update, 200); });
+    paint();
+    // Arriving from "Coming up": scroll to the grant and open its group if it is closed.
+    var m = /^#g-(.+)$/.exec(location.hash);
+    if (m) {
+      var target = document.getElementById("g-" + decodeURIComponent(m[1]));
+      if (target) {
+        var group = target.closest("details");
+        if (group) group.open = true;
+        target.scrollIntoView();
+        target.classList.add("is-target");
+      }
+    }
+  }).catch(function () { showLoadError(root); });
+}
+
 document.addEventListener("DOMContentLoaded", function () {
   var tracker = document.getElementById("app");
   if (tracker) { tracker.querySelectorAll('[role="status"]').forEach(function (n) { n.remove(); }); startTracker(tracker); }
   var news = document.getElementById("news-app");
   if (news) startNews(news);
+  var grants = document.getElementById("grants-app");
+  if (grants) startGrants(grants);
 });

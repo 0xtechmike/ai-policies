@@ -242,6 +242,13 @@ main:focus, h1[tabindex="-1"]:focus { outline: none; }
 .news-card .resource-top { margin-bottom: 12px; }
 .news-card h3 { font-size: 1.1rem; }
 
+/* Grants */
+.library-bar.grants-bar { grid-template-columns: 2fr 1fr 1fr 1fr; }
+.grant-card .resource-top .status { margin-left: auto; }
+.grant-facts { font-size: .86rem; margin-bottom: 12px; grid-template-columns: auto minmax(0, 1fr); }
+.grant-card.is-target { outline: 3px solid var(--gold); outline-offset: 3px; }
+.grant-card .description strong { color: var(--ink); }
+
 /* Officials and About */
 .prose { max-width: 760px; }
 .prose h2 { margin-top: 36px; }
@@ -280,7 +287,7 @@ main:focus, h1[tabindex="-1"]:focus { outline: none; }
 
 /* Responsive */
 @media (max-width: 1080px) {
-  .library-bar { grid-template-columns: 1fr 1fr; }
+  .library-bar, .library-bar.grants-bar { grid-template-columns: 1fr 1fr; }
   .library-bar .search-field { grid-column: 1 / -1; }
   .resource-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .detail-grid { grid-template-columns: 1fr; }
@@ -297,7 +304,7 @@ main:focus, h1[tabindex="-1"]:focus { outline: none; }
   .page-title { grid-template-columns: 1fr; padding: 34px 0 20px; }
   .page-title h1 { font-size: 2.2rem; }
   .eyebrow { font-size: .66rem; letter-spacing: .11em; }
-  .library-bar, .library-bar.news-bar { grid-template-columns: 1fr; padding: 16px; }
+  .library-bar, .library-bar.news-bar, .library-bar.grants-bar { grid-template-columns: 1fr; padding: 16px; }
   .resource-grid, .news-list, .path-grid { grid-template-columns: 1fr; }
   .meeting-card { grid-template-columns: 64px minmax(0, 1fr); gap: 14px; padding: 18px 16px; }
   .date-block strong { font-size: 1.6rem; }

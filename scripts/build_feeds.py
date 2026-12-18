@@ -41,6 +41,18 @@ def build_rss(data, site):
             "desc": f"{KIND.get(it['kind'], it['kind'])}. {it['status_note']} {it.get('summary', '')}".strip(),
             "date": it["updated"],
         }))
+    for g in data.get("grants", []):
+        if g.get("status") == "closed" or not g.get("updated"):
+            continue
+        verb = "New grant" if g.get("added") == g.get("updated") else "Grant updated"
+        when = f" Deadline {g['deadline']}." if g.get("deadline") else ""
+        entries.append((g["updated"], {
+            "title": f"{verb}: {g['title']} ({g['funder']})",
+            "link": f"{site}grants.html#g-{g['id']}",
+            "guid": f"{site}grants.html#g-{g['id']}@{g['updated']}",
+            "desc": f"{g['summary']}{when}",
+            "date": g["updated"],
+        }))
     for s in data.get("news", []):
         entries.append((s["date"], {
             "title": f"News: {s['headline']} ({s['outlet']})",
@@ -140,6 +152,25 @@ def build_ics(data, site):
         if where:
             lines.append(f"LOCATION:{ics_text(where)}")
         lines.append("END:VEVENT")
+    for g in data.get("grants", []):
+        if g.get("status") != "open" or not g.get("deadline"):
+            continue
+        start = date.fromisoformat(g["deadline"])
+        if start < generated - timedelta(days=7):
+            continue
+        desc = " ".join(x for x in [g["funder"] + ".", g.get("amount", ""), g["summary"],
+                                    f"Details: {site}grants.html#g-{g['id']}"] if x)
+        lines += [
+            "BEGIN:VEVENT",
+            f"UID:grant-{g['id']}-{g['deadline']}@ai-policy-tracker",
+            f"DTSTAMP:{stamp}",
+            f"DTSTART;VALUE=DATE:{start.strftime('%Y%m%d')}",
+            f"DTEND;VALUE=DATE:{(start + timedelta(days=1)).strftime('%Y%m%d')}",
+            f"SUMMARY:{ics_text('Grant deadline: ' + g['title'])}",
+            f"DESCRIPTION:{ics_text(desc)}",
+            f"URL:{site}grants.html#g-{g['id']}",
+            "END:VEVENT",
+        ]
     lines.append("END:VCALENDAR")
     return "\r\n".join(fold(line) for line in lines) + "\r\n"
 

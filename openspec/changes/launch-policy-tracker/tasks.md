@@ -35,3 +35,12 @@
 - [ ] 4.5 Publish under nysaic.org: either copy `public/` into a folder of nysaic.org, or point a subdomain (for example `policy.nysaic.org`) at the Netlify site. Update `SITE_URL`.
 - [ ] 4.6 Turn on GitHub secret scanning and push protection.
 - [ ] 4.7 Check that no personal information or credentials are in the repository: search for email addresses, phone numbers and key patterns, and confirm `check_data.py` passes.
+
+## 5. Grants page
+
+- [x] 5.1 Add `grants` to the data file with the fields in the grants spec, and grant rules to `scripts/check_data.py`. Verify one broken copy per rule fails (`scripts/test_check_data.py`).
+- [x] 5.2 Build `grants.html` and its filters, sorting and closed list; add Grants to every page's navigation and the About page.
+- [x] 5.3 Show open grant deadlines in "Coming up", the calendar file and the RSS feed. Verify by test.
+- [x] 5.4 Close passed deadlines in `scripts/prepare_publish.py` with no AI. Verify by unit test.
+- [x] 5.5 Add grant research and the grant format to `scripts/daily_prompt.md`.
+- [ ] 5.6 Maintainer review of the launch grants list.

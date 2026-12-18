@@ -34,6 +34,15 @@ ITEM_KEYS = {
     "committee", "dates", "next", "event", "timeline", "sources", "added", "updated", "last_stage",
 }
 NEWS_KEYS = {"id", "date", "outlet", "headline", "summary", "url", "jurisdiction", "topics"}
+GRANT_KEYS = {
+    "id", "title", "funder", "funder_type", "jurisdiction", "status", "deadline", "opens", "amount",
+    "eligible", "focus", "summary", "how_to_apply", "url", "sources", "added", "updated",
+}
+GRANT_STATUSES = {"open", "rolling", "upcoming", "closed"}
+FUNDER_TYPES = {"federal", "state", "private"}
+ELIGIBLE = {"districts", "schools", "teachers", "nonprofits", "higher_ed", "states", "libraries"}
+FOCUS = {"ai", "ai_literacy", "computer_science", "edtech", "digital_equity", "cybersecurity", "teacher_training", "research"}
+MAX_GRANTS = 80
 # Positions are set by people only, in a separate file; the AI-written data may never carry one.
 FORBIDDEN_KEYS = {"position", "positions", "stance", "nysaic_position", "recommendation"}
 
@@ -256,12 +265,60 @@ class Checker:
             self.err(where, f"unknown jurisdiction {s.get('jurisdiction')!r}")
         self.topics(where + ".topics", s.get("topics"))
 
+    def choices(self, where, value, allowed, required=False):
+        if value is None:
+            if required:
+                self.err(where, "is required")
+            return
+        if not isinstance(value, list) or not all(isinstance(v, str) for v in value):
+            self.err(where, "must be a list of names")
+            return
+        if required and not value:
+            self.err(where, "needs at least one value")
+        for v in value:
+            if v not in allowed:
+                self.err(where, f"unknown value {v!r}")
+
+    def grant(self, n, g):
+        where = f"grants[{n}]"
+        if not isinstance(g, dict):
+            self.err(where, "must be an object")
+            return
+        if isinstance(g.get("id"), str):
+            where = f"grant {g['id']}"
+        if not isinstance(g.get("id"), str) or not ID_RE.match(g["id"]) or len(g["id"]) > 100:
+            self.err(where, "id must be lowercase letters, numbers and hyphens (max 100)")
+        for k in g:
+            if k not in GRANT_KEYS and k not in FORBIDDEN_KEYS:
+                self.err(where, f"unknown field {k!r}")
+        self.forbidden(where, g)
+        self.text(where + ".title", g.get("title"), 140, required=True)
+        self.text(where + ".funder", g.get("funder"), 160, required=True)
+        if g.get("funder_type") not in FUNDER_TYPES:
+            self.err(where, f"unknown funder_type {g.get('funder_type')!r}")
+        if g.get("jurisdiction") not in JURISDICTIONS:
+            self.err(where, f"unknown jurisdiction {g.get('jurisdiction')!r}")
+        status = g.get("status")
+        if status not in GRANT_STATUSES:
+            self.err(where, f"unknown status {status!r}")
+        self.date(where + ".deadline", g.get("deadline"), required=(status == "open"))
+        self.date(where + ".opens", g.get("opens"))
+        self.text(where + ".amount", g.get("amount"), 160)
+        self.choices(where + ".eligible", g.get("eligible"), ELIGIBLE, required=True)
+        self.choices(where + ".focus", g.get("focus"), FOCUS, required=True)
+        self.text(where + ".summary", g.get("summary"), 600, required=True)
+        self.text(where + ".how_to_apply", g.get("how_to_apply"), 300)
+        self.url(where + ".url", g.get("url"), required=True)
+        self.sources(where + ".sources", g.get("sources"))
+        self.date(where + ".added", g.get("added"))
+        self.date(where + ".updated", g.get("updated"))
+
     def run(self, data):
         if not isinstance(data, dict):
             self.err("file", "must be a JSON object")
             return
         for k in data:
-            if k not in ("generated", "items", "news"):
+            if k not in ("generated", "items", "news", "grants"):
                 self.err("file", f"unknown top-level field {k!r}")
         self.date("generated", data.get("generated"), required=True)
         items = data.get("items")
@@ -281,6 +338,19 @@ class Checker:
                 if it.get("id") in seen:
                     self.err(f"item {it.get('id')}", "duplicate id")
                 seen.add(it.get("id"))
+        grants = data.get("grants", [])
+        if not isinstance(grants, list):
+            self.err("grants", "must be a list")
+            grants = []
+        if len(grants) > MAX_GRANTS:
+            self.err("grants", f"has {len(grants)} grants; the limit is {MAX_GRANTS}")
+        seen_grants = set()
+        for n, g in enumerate(grants):
+            self.grant(n, g)
+            if isinstance(g, dict):
+                if g.get("id") in seen_grants:
+                    self.err(f"grant {g.get('id')}", "duplicate id")
+                seen_grants.add(g.get("id"))
         seen_news, seen_urls = set(), set()
         for n, s in enumerate(news):
             self.news(n, s)
@@ -313,7 +383,8 @@ def main(argv):
         for e in errors:
             print("  - " + e)
         return 1
-    print(f"OK: {len(data['items'])} entries and {len(data.get('news', []))} news stories passed all checks")
+    print(f"OK: {len(data['items'])} entries, {len(data.get('news', []))} news stories and "
+          f"{len(data.get('grants', []))} grants passed all checks")
     return 0
 
 

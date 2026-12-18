@@ -53,6 +53,26 @@ def stamp(new, previous, run_date):
             it["updated"] = before.get("updated", run_date)
 
 
+def stamp_grants(new, previous, run_date):
+    """Same as stamp(), for grants. Also closes any open grant whose deadline has passed,
+    in plain code, so the page never shows an expired deadline as open."""
+    old = {g.get("id"): g for g in previous.get("grants", []) if isinstance(g, dict)}
+    for g in new.get("grants", []):
+        if not isinstance(g, dict):
+            continue
+        if g.get("status") == "open" and isinstance(g.get("deadline"), str) and g["deadline"] < run_date:
+            g["status"] = "closed"
+        before = old.get(g.get("id"))
+        if before is None:
+            g["added"] = g["updated"] = run_date
+        elif comparable(before) != comparable(g):
+            g["added"] = before.get("added", run_date)
+            g["updated"] = run_date
+        else:
+            g["added"] = before.get("added", run_date)
+            g["updated"] = before.get("updated", run_date)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--new", required=True, help="researched tracker.json")
@@ -78,6 +98,7 @@ def main():
         return 1
     new["generated"] = args.date
     stamp(new, previous, args.date)
+    stamp_grants(new, previous, args.date)
     # Keep the newest stories only, so the file stays small.
     if isinstance(new.get("news"), list):
         new["news"] = sorted((s for s in new["news"] if isinstance(s, dict)),
@@ -101,7 +122,8 @@ def main():
         for f in others:
             print(" -", f)
         return 1
-    print(f"OK: {len(new['items'])} entries and {len(new.get('news', []))} stories ready to publish for {args.date}")
+    print(f"OK: {len(new['items'])} entries, {len(new.get('news', []))} stories and "
+          f"{len(new.get('grants', []))} grants ready to publish for {args.date}")
     return 0
 
 

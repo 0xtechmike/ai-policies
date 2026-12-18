@@ -31,6 +31,7 @@ The **AI Guidance and Policy Tracker** is a free public website that answers the
 - **Filters** by jurisdiction (New York, Federal, other states), kind, topic and status, plus text search. Topics include AI guidance, AI literacy, student data privacy, deepfakes, AI chatbots and minors, academic integrity, teacher training, procurement, phones and screen time, and kids' online safety.
 - **A detail page for every entry**: at a glance, summary, why it matters for schools, what to watch next, how to engage, sponsors and committee, timeline and sources.
 - **A "Top AI in education news" page**: short summaries in our own words, with the outlet, date and a link.
+- **A "Grants for AI and technology in education" page**: open, rolling and upcoming funding from federal, state and private funders, with deadlines, amounts, eligibility and links to apply. Deadlines also appear in "Coming up" and the calendar, and closed grants close automatically.
 - **A "Find your elected officials" page** that links to official lookup tools (U.S. House, U.S. Senate, New York State Senate and Assembly, Board of Regents, Open States). The site never asks for an address.
 - **Feeds**: an RSS feed for newsletters and digest emails, and a calendar file of upcoming dates that members can subscribe to.
 - **NYSAIC styling**: the look, typefaces, colors and Auto/Light/Dark appearance control of nysaic.org, so the tracker can be published there.

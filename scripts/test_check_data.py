@@ -100,6 +100,75 @@ class BrokenData(unittest.TestCase):
         self.assertFails(lambda d: d["news"].append(dict(d["news"][0], id="another-id")), "duplicate story link")
 
 
+SAMPLE_GRANT = {
+    "id": "sample-ai-grant-2027", "title": "Sample AI literacy grant", "funder": "Sample Foundation",
+    "funder_type": "private", "jurisdiction": "US", "status": "open", "deadline": "2027-02-01",
+    "amount": "Up to $10,000", "eligible": ["teachers", "schools"], "focus": ["ai_literacy"],
+    "summary": "Funds classroom AI literacy projects.", "how_to_apply": "Apply on the funder's site.",
+    "url": "https://example.org/grant", "sources": [{"title": "Program page", "url": "https://example.org/grant"}],
+}
+
+
+def with_grant(**changes):
+    data = copy.deepcopy(PUBLISHED)
+    g = dict(copy.deepcopy(SAMPLE_GRANT), **changes)
+    data["grants"] = [x for x in data.get("grants", []) if x.get("id") != g["id"]] + [g]
+    return data
+
+
+class Grants(unittest.TestCase):
+    def problems(self, **changes):
+        return check_data.check(with_grant(**changes))
+
+    def assertFails(self, words, **changes):
+        problems = self.problems(**changes)
+        self.assertTrue(any(words in p for p in problems), f"expected '{words}' in {problems}")
+
+    def test_sample_passes(self):
+        self.assertEqual(self.problems(), [])
+
+    def test_unknown_status(self):
+        self.assertFails("unknown status", status="maybe")
+
+    def test_open_needs_deadline(self):
+        data = with_grant()
+        data["grants"][-1].pop("deadline")
+        self.assertTrue(any("deadline: is required" in p for p in check_data.check(data)))
+
+    def test_unknown_funder_type(self):
+        self.assertFails("unknown funder_type", funder_type="crowd")
+
+    def test_unknown_eligible(self):
+        self.assertFails("unknown value", eligible=["students"])
+
+    def test_unknown_focus(self):
+        self.assertFails("unknown value", focus=["robots"])
+
+    def test_bad_link(self):
+        self.assertFails("http(s) link", url="javascript:alert(1)")
+
+    def test_contact_details(self):
+        self.assertFails("email address", how_to_apply="Email grants@example.org to apply.")
+
+    def test_passed_deadline_closes(self):
+        prev = copy.deepcopy(PUBLISHED)
+        new = with_grant(deadline="2027-01-15")
+        prepare_publish.stamp_grants(new, prev, "2027-01-16")
+        self.assertEqual(new["grants"][-1]["status"], "closed")
+        new = with_grant(deadline="2027-01-15")
+        prepare_publish.stamp_grants(new, prev, "2027-01-15")
+        self.assertEqual(new["grants"][-1]["status"], "open")
+
+    def test_deadline_in_calendar_and_feed(self):
+        data = with_grant(deadline="2027-01-10")
+        prepare_publish.stamp_grants(data, PUBLISHED, data["generated"])
+        ics = build_feeds.build_ics(data, "https://example.org/")
+        self.assertIn("Grant deadline: Sample AI literacy grant", ics.replace("\r\n ", ""))
+        only = dict(data, items=[], news=[], grants=data["grants"][-1:])
+        rss = build_feeds.build_rss(only, "https://example.org/")
+        self.assertIn("New grant: Sample AI literacy grant", rss)
+
+
 class Stamping(unittest.TestCase):
     def test_new_changed_and_unchanged(self):
         prev = copy.deepcopy(PUBLISHED)
