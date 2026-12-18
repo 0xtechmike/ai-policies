@@ -56,7 +56,7 @@ Each entry in `items`:
 | `kind` | `bill`, `guidance`, `executive`, `rule` or `event` |
 | `jurisdiction` | `NY`, `US` or another two-letter state code |
 | `title` | plain description, at most 90 characters, no bill number |
-| `official_name` | bill number and official short title, or the document's title |
+| `official_name` | bill number and official short title, or the document's title (at most 300 characters; shorten very long titles) |
 | `bill_number`, `session` | bills only; `session` like `2027-2028` |
 | `status` | bill: `introduced`, `in_committee`, `passed_one_chamber`, `passed_both`, `signed`, `vetoed`, `died` · guidance/executive/rule: `proposed`, `comment_open`, `final`, `in_effect`, `rescinded` · event: `scheduled`, `held`, `postponed` |
 | `last_stage` | only for a `died` bill: the furthest stage it reached |

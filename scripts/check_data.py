@@ -38,7 +38,7 @@ NEWS_KEYS = {"id", "date", "outlet", "headline", "summary", "url", "jurisdiction
 FORBIDDEN_KEYS = {"position", "positions", "stance", "nysaic_position", "recommendation"}
 
 LIMITS = {
-    "title": 110, "official_name": 220, "status_note": 320, "summary": 900, "why_it_matters": 600,
+    "title": 110, "official_name": 300, "status_note": 320, "summary": 900, "why_it_matters": 600,
     "what_to_watch": 400, "committee": 160, "headline": 220, "news_summary": 400, "engage_line": 300,
     "timeline_text": 400,
 }
