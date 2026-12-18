@@ -8,6 +8,8 @@ A free public website that tracks laws, guidance, rules, hearings, meetings and 
 - **Find your elected officials:** links to official lookup tools; the site never asks for an address
 - **Feeds:** `feed.xml` (RSS, for readers and newsletter digests) and `calendar.ics` (subscribe in Outlook or Google Calendar)
 
+Live site: https://aiedpolicies.netlify.app/
+
 Entries are written by an AI assistant from public sources every morning, checked automatically, and reviewed by a person after publishing. They describe policies without taking positions and are not legal advice.
 
 ## How it works

@@ -28,9 +28,9 @@
 
 ## 4. Go live
 
-- [ ] 4.1 Give the Claude GitHub App access to this repository, or push from a computer, so the launch commit can be pushed.
-- [ ] 4.2 Add the `ANTHROPIC_API_KEY` repository secret. Add `OPENSTATES_API_KEY` and `CONGRESS_API_KEY` (free) when available.
-- [ ] 4.3 Create the Netlify site from this repository (publish folder `public`), then set the `SITE_URL` repository variable to its address so feed links are correct.
+- [x] 4.1 Give the Claude GitHub App access to this repository, or push from a computer, so the launch commit can be pushed.
+- [x] 4.2 Add the `ANTHROPIC_API_KEY` repository secret. Add `OPENSTATES_API_KEY` and `CONGRESS_API_KEY` (free) when available.
+- [x] 4.3 Create the Netlify site from this repository (publish folder `public`), then set the `SITE_URL` repository variable to its address so feed links are correct.
 - [ ] 4.4 Run the daily workflow once by hand and review the research notes and the change.
 - [ ] 4.5 Publish under nysaic.org: either copy `public/` into a folder of nysaic.org, or point a subdomain (for example `policy.nysaic.org`) at the Netlify site. Update `SITE_URL`.
 - [ ] 4.6 Turn on GitHub secret scanning and push protection.

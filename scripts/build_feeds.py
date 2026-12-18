@@ -11,7 +11,7 @@ from email.utils import format_datetime
 from pathlib import Path
 from xml.sax.saxutils import escape
 
-DEFAULT_SITE = "https://nysaic-ai-policy-tracker.netlify.app/"
+DEFAULT_SITE = "https://aiedpolicies.netlify.app/"
 TITLE = "AI Guidance and Policy Tracker"
 FEED_LIMIT = 40
 KIND = {"bill": "Bill", "guidance": "Guidance", "executive": "Executive action", "rule": "Rule", "event": "Event"}
