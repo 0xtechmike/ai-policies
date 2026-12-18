@@ -14,7 +14,7 @@ Every page footer SHALL say that entries are written by AI from public sources, 
 - **THEN** the disclaimer and the About and corrections links appear in the footer
 
 ### Requirement: About page
-An About page SHALL explain who publishes the tracker, how and when it is updated, the AI disclosure, the official data sources, the status definitions, the neutrality and sourcing rules, the corrections policy and visitor privacy (no accounts, no tracking, nothing collected).
+An About page SHALL explain who publishes the tracker, how and when it is updated, the AI disclosure, the official data sources, the status definitions, the neutrality and sourcing rules, the corrections policy and visitor privacy (no accounts or forms, and visit counting through Google Tag Manager).
 
 #### Scenario: Status meanings
 - **WHEN** a visitor wonders what "Passed one chamber" means

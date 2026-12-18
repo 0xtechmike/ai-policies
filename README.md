@@ -68,7 +68,7 @@ python3 -m unittest discover -s scripts -p "test_*.py"
 
 ## Privacy
 
-No accounts, forms, cookies, analytics or third-party files. Entries name adults only in their public roles and never include student information, following the spirit of New York Education Law 2-d. Corrections: use the issue forms.
+No accounts, forms or ads. Google Tag Manager counts visits; no other third-party files load. Entries name adults only in their public roles and never include student information, following the spirit of New York Education Law 2-d. Corrections: use the issue forms.
 
 ## License
 
