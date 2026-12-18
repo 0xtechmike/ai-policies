@@ -6,21 +6,23 @@ METHOD:PUBLISH
 X-WR-CALNAME:AI Guidance and Policy Tracker
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:ny-s9051b-ai-companions-minors-2027-01-01@ai-policy-tracker
-DTSTAMP:20261218T000907Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Law takes effect: Ban on unsafe AI companion chatbot features for m
- inors
+UID:ny-s9051b-ai-companions-minors-2027-06-01@ai-policy-tracker
+DTSTAMP:20261218T002300Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Law reported to take effect: Ban on unsafe AI companion chatbot fea
+ tures for minors
 DESCRIPTION:Signed by Governor Hochul on October 28\, 2026 as Chapter 368 o
- f the Laws of 2026\; reported effective January 1\, 2027. Details: https:/
- /aiedpolicies.netlify.app/#/i/ny-s9051b-ai-companions-minors
+ f the Laws of 2026\; the bill text says January 1\, 2027\, but the Attorne
+ y General's office (November 17\, 2026) and KFF report it now takes effect
+  in June 2027. Details: https://aiedpolicies.netlify.app/#/i/ny-s9051b-ai-
+ companions-minors
 URL:https://aiedpolicies.netlify.app/#/i/ny-s9051b-ai-companions-minors
 LOCATION:Statewide
 END:VEVENT
 BEGIN:VEVENT
 UID:ny-safe-for-kids-act-rules-2027-01-25@ai-policy-tracker
-DTSTAMP:20261218T000907Z
+DTSTAMP:20261218T002300Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:SAFE for Kids Act takes effect: Final SAFE for Kids Act rules on ad
@@ -33,7 +35,7 @@ LOCATION:Statewide
 END:VEVENT
 BEGIN:VEVENT
 UID:ny-legislature-2027-session-convenes-2027-01-06@ai-policy-tracker
-DTSTAMP:20261218T000907Z
+DTSTAMP:20261218T002300Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:New York Legislature convenes the 2027 session
@@ -47,7 +49,7 @@ LOCATION:State Capitol\, Albany
 END:VEVENT
 BEGIN:VEVENT
 UID:ny-regents-meeting-2027-01-2027-01-11@ai-policy-tracker
-DTSTAMP:20261218T000907Z
+DTSTAMP:20261218T002300Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Board of Regents meeting\, January 2027
@@ -60,7 +62,7 @@ LOCATION:Albany\, with webcast
 END:VEVENT
 BEGIN:VEVENT
 UID:ny-state-of-the-state-2027-2027-01-20@ai-policy-tracker
-DTSTAMP:20261218T000907Z
+DTSTAMP:20261218T002300Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Governor Hochul's 2027 State of the State address
@@ -71,22 +73,22 @@ URL:https://aiedpolicies.netlify.app/#/i/ny-state-of-the-state-2027
 LOCATION:Albany
 END:VEVENT
 BEGIN:VEVENT
-UID:us-eo-14277-ai-education-2025-2026-12-18@ai-policy-tracker
-DTSTAMP:20261218T000907Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Presidential SI Challenge registration deadline: Executive order on
-  AI education for American youth
-DESCRIPTION:Time: 5:00 PM ET. In effect since signing on 2025-04-23\; the 2
- 026-27 round of the Presidential Challenge it created (renamed the Preside
- ntial SI Challenge) closes registration on 2026-12-18. Details: https://ai
- edpolicies.netlify.app/#/i/us-eo-14277-ai-education-2025
+UID:us-eo-14277-ai-education-2025-2027-04-30@ai-policy-tracker
+DTSTAMP:20261218T002300Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Presidential SI Challenge milestone submission deadline: Executive 
+ order on AI education for American youth
+DESCRIPTION:Time: 5:00 PM ET. In effect since signing on 2025-04-23\; regis
+ tration for the 2026-27 Presidential SI Challenge closed at 5:00 PM ET on 
+ 2026-12-18\, with no extension found. Details: https://aiedpolicies.netlif
+ y.app/#/i/us-eo-14277-ai-education-2025
 URL:https://aiedpolicies.netlify.app/#/i/us-eo-14277-ai-education-2025
 LOCATION:Online
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-sb1119-adams-law-2026-2027-01-01@ai-policy-tracker
-DTSTAMP:20261218T000907Z
+DTSTAMP:20261218T002300Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Age-assurance provisions take effect: California 'Adam's Law' on co
@@ -99,7 +101,7 @@ LOCATION:California
 END:VEVENT
 BEGIN:VEVENT
 UID:us-120th-congress-convenes-2027-2027-01-03@ai-policy-tracker
-DTSTAMP:20261218T000907Z
+DTSTAMP:20261218T002300Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:120th Congress begins\; unfinished federal bills expire

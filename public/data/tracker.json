@@ -62,11 +62,11 @@
       "kind": "bill",
       "jurisdiction": "NY",
       "title": "FOCUS Act: limits on screens, generative AI and ed tech in schools",
-      "official_name": "S10685, Fostering Optimal Classroom Use of Screens (FOCUS) Act",
-      "bill_number": "S10685",
+      "official_name": "S10685 / A11669, Fostering Optimal Classroom Use of Screens (FOCUS) Act",
+      "bill_number": "S10685 / A11669",
       "session": "2025-2026",
       "status": "in_committee",
-      "status_note": "Introduced August 21, 2026 and committed to the Senate Rules Committee; no further action reported, and 2025-2026 bills must be reintroduced in the 2027 session.",
+      "status_note": "S10685 was referred to Senate Rules on August 21, 2026, and the Assembly version A11669 was referred to the Assembly Education Committee on September 2, 2026; no further action, and both must be reintroduced in the 2027 session.",
       "topics": [
         "phones_screen_time",
         "ai_guidance",
@@ -78,32 +78,40 @@
       "why_it_matters": "If enacted, it would change which devices and software districts can issue to students and add a vendor registration step to ed tech procurement.",
       "what_to_watch": "Whether the bill is reintroduced and assigned to committee after the Legislature convenes on January 6, 2027.",
       "how_to_engage": [
-        "Contact Sen. Andrew Gounardes's office or your own state senator and Assemblymember",
+        "Contact Sen. Andrew Gounardes's office, Assemblymember Sarahana Shrestha's office, or your own state senator and Assemblymember",
         "Track the bill on nysenate.gov"
       ],
       "sponsors": [
         {
           "name": "Sen. Andrew Gounardes",
-          "role": "Sponsor"
+          "role": "Senate sponsor (S10685)"
+        },
+        {
+          "name": "Assemblymember Sarahana Shrestha",
+          "role": "Assembly sponsor, per news reports"
         },
         {
           "name": "Sen. Jamaal Bailey",
           "role": "Co-sponsor"
-        },
-        {
-          "name": "Sen. Jessica Scarcella-Spanton",
-          "role": "Co-sponsor"
         }
       ],
-      "committee": "Senate Rules",
+      "committee": "Senate Rules; Assembly Education",
       "dates": {
         "introduced": "2026-08-21",
-        "last_action": "2026-08-21"
+        "last_action": "2026-09-02"
       },
       "timeline": [
         {
           "date": "2026-08-21",
           "text": "Introduced and committed to the Senate Rules Committee"
+        },
+        {
+          "date": "2026-09-02",
+          "text": "Assembly version A11669 referred to the Assembly Education Committee"
+        },
+        {
+          "date": "2026-11-24",
+          "text": "Assemblymember Shrestha's office announces the Assembly bill"
         },
         {
           "date": "2026-12-01",
@@ -122,9 +130,15 @@
           "url": "https://www.nysenate.gov/newsroom/press-releases/2026/andrew-gounardes/sen-gounardes-proposes-landmark-legislation-regulate"
         },
         {
-          "title": "Gounardes introduces landmark bill to regulate screens, AI and ed tech in schools",
-          "publisher": "Brooklyn Paper",
-          "url": "https://www.brooklynpaper.com/gounardes-bill-regulate-screens-ai-ed-tech-schools/"
+          "title": "NY A11669 (2025-2026)",
+          "publisher": "Open States",
+          "url": "https://openstates.org/ny/bills/2025-2026/A11669/"
+        },
+        {
+          "title": "New York Bill Would Curb Screens, AI, Social Media in Schools",
+          "publisher": "GovTech",
+          "url": "https://www.govtech.com/education/k-12/new-york-bill-would-curb-screens-ai-social-media-in-schools",
+          "date": "2026-11-25"
         }
       ],
       "added": "2026-12-17",
@@ -276,14 +290,14 @@
       "bill_number": "S9051B / A10379C",
       "session": "2025-2026",
       "status": "signed",
-      "status_note": "Signed by Governor Hochul on October 28, 2026 as Chapter 368 of the Laws of 2026; reported effective January 1, 2027.",
+      "status_note": "Signed by Governor Hochul on October 28, 2026 as Chapter 368 of the Laws of 2026; the bill text says January 1, 2027, but the Attorney General's office (November 17, 2026) and KFF report it now takes effect in June 2027.",
       "topics": [
         "chatbots",
         "online_safety"
       ],
       "summary": "The law adds Article 48 to the General Business Law, barring operators from offering minors AI companion features such as pretending to be a real person, claiming a romantic or authority relationship, encouraging secrecy or isolation, promoting self-harm, eating disorders or substance use, or sexually explicit content. Operators must use reasonable age assurance before offering these features to adults. The Attorney General enforces it.",
       "why_it_matters": "Students use general-purpose and companion chatbots outside and sometimes inside school; the law sets new limits on what those products can do with minors in New York.",
-      "what_to_watch": "The January 1, 2027 effective date and any Attorney General enforcement or legal challenge.",
+      "what_to_watch": "Confirmation of the effective date, reported as June 1, 2027, and any Attorney General enforcement or legal challenge.",
       "how_to_engage": [
         "Report concerns about chatbot products to the New York Attorney General",
         "Share the law's protections with families through school communications"
@@ -295,21 +309,30 @@
         }
       ],
       "dates": {
+        "introduced": "2026-01-27",
         "last_action": "2026-10-28",
-        "effective": "2027-01-01"
+        "effective": "2027-06-01"
       },
       "timeline": [
         {
-          "date": "2026-06-13",
-          "text": "Reported passed unanimously by the Senate (60-0) and Assembly (137-0)"
+          "date": "2026-01-27",
+          "text": "S9051 introduced and referred to the Senate Internet and Technology Committee"
+        },
+        {
+          "date": "2026-06-04",
+          "text": "Passed the Senate 60-0"
+        },
+        {
+          "date": "2026-06-05",
+          "text": "Passed the Assembly"
         },
         {
           "date": "2026-10-28",
-          "text": "Signed by Governor Hochul as Chapter 368"
+          "text": "Signed by Governor Hochul as Chapter 368 with an approval memo"
         },
         {
-          "date": "2027-01-01",
-          "text": "Reported effective date"
+          "date": "2026-11-17",
+          "text": "Attorney General announces a new AI enforcement unit and says the law takes effect in June 2027"
         }
       ],
       "sources": [
@@ -325,16 +348,23 @@
           "date": "2026-10-28"
         },
         {
-          "title": "New York Enacts AI Chatbot Safeguards for Minors",
-          "publisher": "Holland & Knight",
-          "url": "https://www.hklaw.com/en/insights/publications/2026/11/new-york-enacts-ai-chatbot-safeguards-for-minors"
+          "title": "Attorney General James Announces Creation of AI Safety, Standards, Enforcement, and Transparency Unit",
+          "publisher": "New York Attorney General",
+          "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-announces-creation-ai-safety-standards-enforcement-and",
+          "date": "2026-11-17"
+        },
+        {
+          "title": "New York Law Limits Human-Like AI Chatbot Features for Minors",
+          "publisher": "KFF",
+          "url": "https://www.kff.org/health-information-trust/new-york-law-limits-human-like-ai-chatbot-features-for-minors/",
+          "date": "2026-11-23"
         }
       ],
       "added": "2026-12-17",
       "updated": "2026-12-17",
       "next": {
-        "date": "2027-01-01",
-        "what": "Law takes effect",
+        "date": "2027-06-01",
+        "what": "Law reported to take effect",
         "where": "Statewide"
       }
     },
@@ -817,7 +847,7 @@
       "title": "Executive order on AI education for American youth",
       "official_name": "Executive Order 14277, Advancing Artificial Intelligence Education for American Youth",
       "status": "in_effect",
-      "status_note": "In effect since signing on 2025-04-23; the 2026-27 round of the Presidential Challenge it created (renamed the Presidential SI Challenge) closes registration on 2026-12-18.",
+      "status_note": "In effect since signing on 2025-04-23; registration for the 2026-27 Presidential SI Challenge closed at 5:00 PM ET on 2026-12-18, with no extension found.",
       "topics": [
         "ai_literacy",
         "teacher_training",
@@ -826,10 +856,10 @@
       ],
       "summary": "The order created the White House Task Force on AI Education, chaired by the Director of the Office of Science and Technology Policy, and directed it to plan a Presidential AI Challenge for students and educators. It calls for public-private partnerships to develop K-12 AI literacy resources and directs the Secretary of Education to prioritize AI in discretionary grant programs for teacher training. It does not create new dedicated federal funding or a national curriculum.",
       "why_it_matters": "It is the main federal policy statement on AI education for K-12 and drives the Education Department's AI grant priority and the national student AI competition.",
-      "what_to_watch": "Registration for the 2026-27 Presidential SI Challenge closes 2026-12-18 at 5:00 PM ET, with project submissions due 2026-12-23.",
+      "what_to_watch": "The April 30, 2027 milestone submission deadline for registered schools seeking the First Lady Seal of SI Readiness, with recipients announced by late May 2027.",
       "how_to_engage": [
-        "Review the challenge rules and timeline on the official ORISE challenge site before registering a team",
-        "A team leader age 21 or older (for example a teacher) must register each team"
+        "Registered schools can join the challenge's virtual mentorship and office hours (next on January 14, 2027) listed on the ORISE timeline",
+        "Review the challenge rules and timeline on the official ORISE challenge site"
       ],
       "dates": {
         "introduced": "2025-04-23",
@@ -837,9 +867,9 @@
         "effective": "2025-04-23"
       },
       "next": {
-        "date": "2026-12-18",
+        "date": "2027-04-30",
         "time": "5:00 PM ET",
-        "what": "Presidential SI Challenge registration deadline",
+        "what": "Presidential SI Challenge milestone submission deadline",
         "where": "Online"
       },
       "timeline": [
@@ -857,7 +887,7 @@
         },
         {
           "date": "2026-12-18",
-          "text": "Registration deadline for the 2026-27 round, now called the Presidential SI (Super Intelligence) Challenge."
+          "text": "School registration closes for the 2026-27 round, now called the Presidential SI (Super Intelligence) Challenge."
         }
       ],
       "sources": [
@@ -1066,7 +1096,7 @@
       "title": "Proposal to rename federal AI grant priority to 'Super Intelligence'",
       "official_name": "Proposed Priorities and Definitions - Secretary's Supplemental Priorities and Definitions (Docket ED-2026-OS-3169)",
       "status": "proposed",
-      "status_note": "Published 2026-11-05; a secondary summary reports the comment period closed 2026-12-07, and no final notice has been found.",
+      "status_note": "Published 2026-11-05; the comment period closed 2026-12-07 according to the Federal Register record, and no final notice has been found as of 2026-12-18.",
       "topics": [
         "ai_guidance",
         "funding"
@@ -1187,7 +1217,7 @@
       ],
       "summary": "The FTC amended the COPPA Rule, which governs collection of personal information from children under 13 by websites and online services, including ed tech. The amendments include new requirements such as separate parental consent for disclosing children's data to third parties and a written information security program, with most provisions requiring compliance by 2026-04-22. In February 2026 the FTC issued a policy statement limiting enforcement when general-audience services collect data solely to verify a user's age, under conditions.",
       "why_it_matters": "Ed tech vendors serving children under 13 must meet the updated rule, which affects district vendor reviews and data agreements.",
-      "what_to_watch": "FTC enforcement actions under the amended rule.",
+      "what_to_watch": "Court approval of the FTC's December 2026 COPPA settlement with Google over Gemini, and further enforcement under the amended rule.",
       "how_to_engage": [
         "Ask ed tech vendors to confirm compliance with the amended COPPA Rule",
         "Report suspected violations to the FTC"
@@ -1213,6 +1243,10 @@
         {
           "date": "2026-04-22",
           "text": "General compliance deadline."
+        },
+        {
+          "date": "2026-12-16",
+          "text": "FTC announces a proposed $1 billion COPPA settlement with Google over Gemini and children's accounts."
         }
       ],
       "sources": [
@@ -1271,6 +1305,63 @@
           "title": "6(b) Orders to File Special Report ... AI Companion Products or Services",
           "publisher": "Federal Trade Commission",
           "url": "https://www.ftc.gov/reports/6b-orders-file-special-report-regarding-advertising-safety-data-handling-practices-companies"
+        }
+      ],
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "us-ftc-google-gemini-coppa-settlement-2026",
+      "kind": "executive",
+      "jurisdiction": "US",
+      "title": "FTC's $1 billion children's privacy settlement with Google over Gemini",
+      "official_name": "FTC complaint and stipulated order, United States v. Google (Google Gemini), U.S. District Court for the Northern District of California",
+      "status": "proposed",
+      "status_note": "Announced 2026-12-16 after a 2-0 Commission vote; the stipulated order takes legal effect only once the federal court approves it.",
+      "topics": [
+        "data_privacy",
+        "chatbots",
+        "online_safety",
+        "procurement"
+      ],
+      "summary": "The FTC alleges Google violated the COPPA Rule by turning on its Gemini chatbot, and a Gemini-powered chat feature in Search, by default for children under 13 without adequately notifying parents and schools or getting their consent. The proposed order sets a $1 billion civil penalty, the largest ever for a COPPA Rule violation, and requires Google to let parents and schools choose a version of Search without chatbot modes, without charging more or retaliating, and to delete children's data collected through Gemini unless a parent consents or a school manages the deletion.",
+      "why_it_matters": "Districts using Google tools will be able to offer students Search without AI chat features, and the case shows how the FTC applies children's privacy law to AI tools used in schools.",
+      "what_to_watch": "Court approval of the order and when Google makes the Search option without AI features available to schools; Google has said it is coming in the coming months.",
+      "how_to_engage": [
+        "Read the complaint and proposed order on the FTC's case page",
+        "District technology staff can check Google for Education administrator settings for the new Search option once it is released"
+      ],
+      "dates": {
+        "introduced": "2026-12-16",
+        "last_action": "2026-12-16"
+      },
+      "timeline": [
+        {
+          "date": "2026-11-03",
+          "text": "Google says Gemini and Search will be off by default for K-12 student accounts until administrators turn them on, and that Search cannot be separated from its AI features."
+        },
+        {
+          "date": "2026-12-16",
+          "text": "FTC files complaint and proposed stipulated order; Google says schools will be able to choose Search without AI Overviews, AI Mode or Lens."
+        }
+      ],
+      "sources": [
+        {
+          "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children's Privacy Law by Turning its Gemini Service on by Default for Children",
+          "publisher": "Federal Trade Commission",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Google Gemini (case page)",
+          "publisher": "Federal Trade Commission",
+          "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini"
+        },
+        {
+          "title": "Google to let schools turn off AI search results in $1B FTC settlement",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/tech/tech-news/google-ai-search-student-devices-schools-can-disable-features-1b-ftc-s-rcna614970",
+          "date": "2026-12-16"
         }
       ],
       "added": "2026-12-17",
@@ -1346,7 +1437,7 @@
       "bill_number": "S. 3062",
       "session": "2025-2026",
       "status": "in_committee",
-      "status_note": "Approved 22-0 by the Senate Judiciary Committee on 2026-04-30; no full Senate vote found as of 2026-12-17.",
+      "status_note": "Reported by the Senate Judiciary Committee on 2026-05-11 and placed on the Senate calendar (Calendar No. 406); no full Senate vote found as of 2026-12-18.",
       "topics": [
         "chatbots",
         "online_safety"
@@ -1379,12 +1470,21 @@
       ],
       "committee": "Senate Judiciary",
       "dates": {
-        "last_action": "2026-04-30"
+        "introduced": "2025-10-28",
+        "last_action": "2026-05-11"
       },
       "timeline": [
         {
+          "date": "2025-10-28",
+          "text": "Introduced and referred to the Senate Judiciary Committee."
+        },
+        {
           "date": "2026-04-30",
           "text": "Senate Judiciary Committee approves the bill 22-0 with amendments."
+        },
+        {
+          "date": "2026-05-11",
+          "text": "Reported to the Senate with a substitute amendment and placed on the legislative calendar."
         }
       ],
       "sources": [
@@ -1620,7 +1720,7 @@
       "bill_number": "H.R. 5584",
       "session": "2025-2026",
       "status": "passed_one_chamber",
-      "status_note": "Reported by the House Science Committee (H. Rept. 119-929) and listed on Congress.gov as received in the Senate and referred to the Commerce Committee on 2026-12-15.",
+      "status_note": "Passed the House by voice vote on 2026-12-14 and referred to the Senate Commerce Committee on 2026-12-15; the 119th Congress ends 2027-01-03.",
       "topics": [
         "ai_literacy",
         "teacher_training",
@@ -1654,7 +1754,7 @@
         },
         {
           "date": "2026-12-14",
-          "text": "House Science Committee files report H. Rept. 119-929."
+          "text": "House passes the bill by voice vote under suspension of the rules."
         },
         {
           "date": "2026-12-15",
@@ -2035,58 +2135,135 @@
   ],
   "news": [
     {
-      "id": "google-gemini-search-off-by-default-k12",
-      "date": "2026-11-05",
-      "outlet": "Forbes",
-      "headline": "Google Leverages Search Against K-12 Schools Opting Out Of AI",
-      "summary": "Google announced on November 3 that Gemini and Google Search would be switched off by default for K-12 student accounts until administrators enable them. Districts that want Search could not separate it from its built-in AI features, which put districts that bar student AI in a bind.",
-      "url": "https://www.forbes.com/sites/gabrielalinzainescu/2026/11/05/google-turns-off-search-and-gemini-for-k-12-students-by-default/",
-      "jurisdiction": "US",
+      "id": "nyc-ai-literacy-classes-nyu-study",
+      "date": "2026-12-17",
+      "outlet": "Chalkbeat New York",
+      "headline": "NYC schools roll out AI literacy classes as students lean on generative tools for homework. Is it enough?",
+      "summary": "New York City high schools began the first of two required 45-minute AI literacy sessions. An NYU Research Alliance study found that even with well-trained teachers, about 30% of surveyed students lacked confidence judging whether AI tools were safe.",
+      "url": "https://www.chalkbeat.org/newyork/2026/12/17/generative-ai-in-nyc-schools-study-finds-gaps-in-training/",
+      "jurisdiction": "NY",
       "topics": [
-        "chatbots",
-        "procurement",
-        "ai_guidance"
-      ]
-    },
-    {
-      "id": "ed-proposed-super-intelligence-grant-priorities",
-      "date": "2026-11-05",
-      "outlet": "Federal Register (U.S. Department of Education)",
-      "headline": "Proposed Priorities and Definitions-Secretary's Supplemental Priorities and Definitions",
-      "summary": "The U.S. Department of Education proposed renaming its AI-related grant priorities, replacing \"artificial intelligence\" with \"super intelligence,\" and adding literacy efforts aligned with the Labor Department's AI Literacy Framework. Public comments were accepted through December 7, 2026.",
-      "url": "https://www.federalregister.gov/documents/2026/11/05/2026-22615/proposed-priorities-and-definitions-secretarys-supplemental-priorities-and-definitions",
-      "jurisdiction": "US",
-      "topics": [
-        "funding",
         "ai_literacy",
-        "ai_guidance"
-      ]
-    },
-    {
-      "id": "anthropic-aft-uft-binding-ai-privacy-agreement",
-      "date": "2026-11-10",
-      "outlet": "Education Week",
-      "headline": "Anthropic Agrees to Protections for Teachers Who Use Claude",
-      "summary": "Anthropic signed an agreement with the AFT and New York City's UFT making the unions' AI Safety and Privacy Standard for Schools contractually enforceable for districts using Claude for Teachers. Terms include a ban on using school data to train models and 72-hour breach notification, and districts must opt in for future contracts.",
-      "url": "https://www.edweek.org/technology/anthropic-agrees-to-protections-for-teachers-who-use-claude/2026/11",
-      "jurisdiction": "US",
-      "topics": [
-        "data_privacy",
-        "procurement",
         "teacher_training"
       ]
     },
     {
-      "id": "lausd-blocks-google-ai-overviews",
-      "date": "2026-11-27",
-      "outlet": "Associated Press (via U.S. News)",
-      "headline": "Los Angeles Schools Block Google's AI Features, Consider Dropping Tech Giant's Products",
-      "summary": "Los Angeles Unified quietly turned off Google's AI Overviews on school-issued devices and said it was weighing whether to keep Google products. The move made it the largest district to sideline Google's AI features after the company said it would not separate Search from AI for schools.",
-      "url": "https://www.usnews.com/news/us/articles/2026-11-27/as-google-threatens-to-cut-schools-search-access-los-angeles-blocks-ai-features",
-      "jurisdiction": "CA",
+      "id": "massachusetts-school-phone-ban-signed",
+      "date": "2026-12-17",
+      "outlet": "WHDH 7News",
+      "headline": "Healey signs bill banning cell phones in Mass. schools",
+      "summary": "Massachusetts Gov. Maura Healey signed a law barring student use of personal devices from the opening bell to the end of instructional time, with district policies due by September 1, 2027. The law also restricts social media accounts for children under 14, with exceptions for disabilities, medical needs and emergencies in schools.",
+      "url": "https://whdh.com/news/healey-signs-bill-banning-cell-phones-in-mass-schools/",
+      "jurisdiction": "MA",
+      "topics": [
+        "phones_screen_time",
+        "online_safety"
+      ]
+    },
+    {
+      "id": "delaware-hb42-chatbot-safeguards-minors",
+      "date": "2026-12-17",
+      "outlet": "WGMD",
+      "headline": "Legislation Introduced to Ensure Extensive Safeguards Around AI Chatbot Usage in Delaware",
+      "summary": "Delaware lawmakers introduced House Bill 42, which would bar chatbots offered to minors from using human-like features, manipulative engagement tactics, companionship design or sexual content. It would also require AI disclosure, self-harm detection with crisis referrals, and allow lawsuits by users or guardians.",
+      "url": "https://www.wgmd.com/legislation-introduced-to-ensure-extensive-safeguards-around-ai-chatbot-usage-in-delaware/",
+      "jurisdiction": "DE",
+      "topics": [
+        "chatbots",
+        "online_safety"
+      ]
+    },
+    {
+      "id": "google-ftc-settlement-schools-opt-out-ai",
+      "date": "2026-12-16",
+      "outlet": "NPR",
+      "headline": "Google allows schools to turn off AI after one billion settlement",
+      "summary": "Google agreed to a record $1 billion settlement with the FTC over children's privacy and said K-12 schools will be able to choose a version of Search without AI Overviews, AI Mode or Lens. Google did not admit wrongdoing, and said Gemini will stay off by default for school accounts.",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
+      "jurisdiction": "US",
+      "topics": [
+        "data_privacy",
+        "chatbots",
+        "procurement"
+      ]
+    },
+    {
+      "id": "washington-phone-free-schools-bill-filed",
+      "date": "2026-12-11",
+      "outlet": "Seattle Weekly",
+      "headline": "Ferguson's Phone-Free Schools bill officially introduced",
+      "summary": "Washington Gov. Bob Ferguson's Phone-Free Schools Act was pre-filed with bipartisan sponsors for the session opening January 11, 2027. It would require K-12 schools to keep personal devices away from students for the full school day.",
+      "url": "https://www.seattleweekly.com/2026/12/11/fergusons-phone-free-schools-bill-officially-introduced/",
+      "jurisdiction": "WA",
+      "topics": [
+        "phones_screen_time"
+      ]
+    },
+    {
+      "id": "nyc-technology-in-schools-coalition",
+      "date": "2026-12-11",
+      "outlet": "Chalkbeat New York",
+      "headline": "Who's on NYC's new coalition on AI and screen time in public schools?",
+      "summary": "Mayor Zohran Mamdani and Chancellor Kamar Samuels named about 50 parents, principals, officials, union leaders, advocates, students and experts to a Technology in Schools Coalition. The group is to recommend AI and screen-time policy by the end of June, and its roster does not include current classroom teachers.",
+      "url": "https://www.chalkbeat.org/newyork/2026/12/11/nyc-schools-ai-screen-time-policy-coalition/",
+      "jurisdiction": "NY",
+      "topics": [
+        "ai_guidance",
+        "phones_screen_time"
+      ]
+    },
+    {
+      "id": "education-groups-letter-google-ai-overviews",
+      "date": "2026-12-10",
+      "outlet": "Chalkbeat",
+      "headline": "Education groups ask Google to let schools disable AI overviews and still use Search",
+      "summary": "An ISTE-led coalition of more than 50 education organizations wrote to Google asking it to let schools turn off AI-generated search results while keeping regular Search. The letter said decisions about classroom technology belong with educators and families and asked Google to pause other Workspace for Education changes.",
+      "url": "https://www.chalkbeat.org/2026/12/10/education-groups-ask-google-to-let-schools-disable-ai-overviews/",
+      "jurisdiction": "US",
+      "topics": [
+        "procurement",
+        "chatbots",
+        "ai_guidance"
+      ]
+    },
+    {
+      "id": "dream-charter-15-million-ai",
+      "date": "2026-12-08",
+      "outlet": "Chalkbeat New York",
+      "headline": "As NYC restricts AI in schools, DREAM Charter Schools gets $15 million to expand its use",
+      "summary": "A Bronx charter network received a $15 million gift to help educators at 15 schools bring AI into instruction over three years. The grant comes as the city's district schools operate under a moratorium on student-facing generative AI.",
+      "url": "https://www.chalkbeat.org/newyork/2026/12/08/bronx-charter-network-gets-15-million-to-expand-ai/",
+      "jurisdiction": "NY",
+      "topics": [
+        "funding",
+        "teacher_training"
+      ]
+    },
+    {
+      "id": "nyc-schools-clash-with-google-ai-tools",
+      "date": "2026-12-03",
+      "outlet": "Chalkbeat New York",
+      "headline": "Can your child still access Google AI on school devices? Here is what NYC families need to know.",
+      "summary": "New York City Public Schools blocked Google's AI search features on student devices while weighing alternative search engines. The step aligns with the city's yearlong moratorium on student-facing generative AI from prekindergarten through eighth grade.",
+      "url": "https://www.chalkbeat.org/newyork/2026/12/03/nyc-schools-clash-with-google-over-student-ai-tools/",
+      "jurisdiction": "NY",
       "topics": [
         "chatbots",
         "procurement",
+        "ai_guidance"
+      ]
+    },
+    {
+      "id": "parents-sue-google-gemini-schools",
+      "date": "2026-12-02",
+      "outlet": "Chicago Sun-Times (AP)",
+      "headline": "Google faces lawsuit from parents over AI in schools",
+      "summary": "Parents from eight states filed a proposed class action in federal court in Marshall, Texas, against Google, DeepMind and Alphabet over Gemini in school products. They seek court orders to disable the AI features for K-12 students or require verifiable parental consent, not monetary damages.",
+      "url": "https://chicago.suntimes.com/education/2026/12/02/google-faces-lawsuit-from-parents-over-ai-in-schools",
+      "jurisdiction": "US",
+      "topics": [
+        "chatbots",
+        "data_privacy",
         "online_safety"
       ]
     },
@@ -2118,27 +2295,41 @@
       ]
     },
     {
-      "id": "parents-sue-google-gemini-schools",
-      "date": "2026-12-02",
-      "outlet": "Chicago Sun-Times (AP)",
-      "headline": "Google faces lawsuit from parents over AI in schools",
-      "summary": "Parents from eight states filed a proposed class action in federal court in Marshall, Texas, against Google, DeepMind and Alphabet over Gemini in school products. They seek court orders to disable the AI features for K-12 students or require verifiable parental consent, not monetary damages.",
-      "url": "https://chicago.suntimes.com/education/2026/12/02/google-faces-lawsuit-from-parents-over-ai-in-schools",
-      "jurisdiction": "US",
+      "id": "lausd-blocks-google-ai-overviews",
+      "date": "2026-11-27",
+      "outlet": "Associated Press (via U.S. News)",
+      "headline": "Los Angeles Schools Block Google's AI Features, Consider Dropping Tech Giant's Products",
+      "summary": "Los Angeles Unified quietly turned off Google's AI Overviews on school-issued devices and said it was weighing whether to keep Google products. The move made it the largest district to sideline Google's AI features after the company said it would not separate Search from AI for schools.",
+      "url": "https://www.usnews.com/news/us/articles/2026-11-27/as-google-threatens-to-cut-schools-search-access-los-angeles-blocks-ai-features",
+      "jurisdiction": "CA",
       "topics": [
         "chatbots",
-        "data_privacy",
+        "procurement",
         "online_safety"
       ]
     },
     {
-      "id": "nyc-schools-clash-with-google-ai-tools",
-      "date": "2026-12-03",
-      "outlet": "Chalkbeat New York",
-      "headline": "Can your child still access Google AI on school devices? Here is what NYC families need to know.",
-      "summary": "New York City Public Schools blocked Google's AI search features on student devices while weighing alternative search engines. The step aligns with the city's yearlong moratorium on student-facing generative AI from prekindergarten through eighth grade.",
-      "url": "https://www.chalkbeat.org/newyork/2026/12/03/nyc-schools-clash-with-google-over-student-ai-tools/",
-      "jurisdiction": "NY",
+      "id": "anthropic-aft-uft-binding-ai-privacy-agreement",
+      "date": "2026-11-10",
+      "outlet": "Education Week",
+      "headline": "Anthropic Agrees to Protections for Teachers Who Use Claude",
+      "summary": "Anthropic signed an agreement with the AFT and New York City's UFT making the unions' AI Safety and Privacy Standard for Schools contractually enforceable for districts using Claude for Teachers. Terms include a ban on using school data to train models and 72-hour breach notification, and districts must opt in for future contracts.",
+      "url": "https://www.edweek.org/technology/anthropic-agrees-to-protections-for-teachers-who-use-claude/2026/11",
+      "jurisdiction": "US",
+      "topics": [
+        "data_privacy",
+        "procurement",
+        "teacher_training"
+      ]
+    },
+    {
+      "id": "google-gemini-search-off-by-default-k12",
+      "date": "2026-11-05",
+      "outlet": "Forbes",
+      "headline": "Google Leverages Search Against K-12 Schools Opting Out Of AI",
+      "summary": "Google announced on November 3 that Gemini and Google Search would be switched off by default for K-12 student accounts until administrators enable them. Districts that want Search could not separate it from its built-in AI features, which put districts that bar student AI in a bind.",
+      "url": "https://www.forbes.com/sites/gabrielalinzainescu/2026/11/05/google-turns-off-search-and-gemini-for-k-12-students-by-default/",
+      "jurisdiction": "US",
       "topics": [
         "chatbots",
         "procurement",
@@ -2146,95 +2337,17 @@
       ]
     },
     {
-      "id": "dream-charter-15-million-ai",
-      "date": "2026-12-08",
-      "outlet": "Chalkbeat New York",
-      "headline": "As NYC restricts AI in schools, DREAM Charter Schools gets $15 million to expand its use",
-      "summary": "A Bronx charter network received a $15 million gift to help educators at 15 schools bring AI into instruction over three years. The grant comes as the city's district schools operate under a moratorium on student-facing generative AI.",
-      "url": "https://www.chalkbeat.org/newyork/2026/12/08/bronx-charter-network-gets-15-million-to-expand-ai/",
-      "jurisdiction": "NY",
+      "id": "ed-proposed-super-intelligence-grant-priorities",
+      "date": "2026-11-05",
+      "outlet": "Federal Register (U.S. Department of Education)",
+      "headline": "Proposed Priorities and Definitions-Secretary's Supplemental Priorities and Definitions",
+      "summary": "The U.S. Department of Education proposed renaming its AI-related grant priorities, replacing \"artificial intelligence\" with \"super intelligence,\" and adding literacy efforts aligned with the Labor Department's AI Literacy Framework. Public comments were accepted through December 7, 2026.",
+      "url": "https://www.federalregister.gov/documents/2026/11/05/2026-22615/proposed-priorities-and-definitions-secretarys-supplemental-priorities-and-definitions",
+      "jurisdiction": "US",
       "topics": [
         "funding",
-        "teacher_training"
-      ]
-    },
-    {
-      "id": "education-groups-letter-google-ai-overviews",
-      "date": "2026-12-10",
-      "outlet": "Chalkbeat",
-      "headline": "Education groups ask Google to let schools disable AI overviews and still use Search",
-      "summary": "An ISTE-led coalition of more than 50 education organizations wrote to Google asking it to let schools turn off AI-generated search results while keeping regular Search. The letter said decisions about classroom technology belong with educators and families and asked Google to pause other Workspace for Education changes.",
-      "url": "https://www.chalkbeat.org/2026/12/10/education-groups-ask-google-to-let-schools-disable-ai-overviews/",
-      "jurisdiction": "US",
-      "topics": [
-        "procurement",
-        "chatbots",
-        "ai_guidance"
-      ]
-    },
-    {
-      "id": "washington-phone-free-schools-bill-filed",
-      "date": "2026-12-11",
-      "outlet": "Seattle Weekly",
-      "headline": "Ferguson's Phone-Free Schools bill officially introduced",
-      "summary": "Washington Gov. Bob Ferguson's Phone-Free Schools Act was pre-filed with bipartisan sponsors for the session opening January 11, 2027. It would require K-12 schools to keep personal devices away from students for the full school day.",
-      "url": "https://www.seattleweekly.com/2026/12/11/fergusons-phone-free-schools-bill-officially-introduced/",
-      "jurisdiction": "WA",
-      "topics": [
-        "phones_screen_time"
-      ]
-    },
-    {
-      "id": "nyc-technology-in-schools-coalition",
-      "date": "2026-12-11",
-      "outlet": "Chalkbeat New York",
-      "headline": "Who's on NYC's new coalition on AI and screen time in public schools?",
-      "summary": "Mayor Zohran Mamdani and Chancellor Kamar Samuels named about 50 parents, principals, officials, union leaders, advocates, students and experts to a Technology in Schools Coalition. The group is to recommend AI and screen-time policy by the end of June, and its roster does not include current classroom teachers.",
-      "url": "https://www.chalkbeat.org/newyork/2026/12/11/nyc-schools-ai-screen-time-policy-coalition/",
-      "jurisdiction": "NY",
-      "topics": [
-        "ai_guidance",
-        "phones_screen_time"
-      ]
-    },
-    {
-      "id": "google-ftc-settlement-schools-opt-out-ai",
-      "date": "2026-12-16",
-      "outlet": "NPR",
-      "headline": "Google allows schools to turn off AI after one billion settlement",
-      "summary": "Google agreed to a record $1 billion settlement with the FTC over children's privacy and said K-12 schools will be able to choose a version of Search without AI Overviews, AI Mode or Lens. Google did not admit wrongdoing, and said Gemini will stay off by default for school accounts.",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
-      "jurisdiction": "US",
-      "topics": [
-        "data_privacy",
-        "chatbots",
-        "procurement"
-      ]
-    },
-    {
-      "id": "nyc-ai-literacy-classes-nyu-study",
-      "date": "2026-12-17",
-      "outlet": "Chalkbeat New York",
-      "headline": "NYC schools roll out AI literacy classes as students lean on generative tools for homework. Is it enough?",
-      "summary": "New York City high schools began the first of two required 45-minute AI literacy sessions. An NYU Research Alliance study found that even with well-trained teachers, about 30% of surveyed students lacked confidence judging whether AI tools were safe.",
-      "url": "https://www.chalkbeat.org/newyork/2026/12/17/generative-ai-in-nyc-schools-study-finds-gaps-in-training/",
-      "jurisdiction": "NY",
-      "topics": [
         "ai_literacy",
-        "teacher_training"
-      ]
-    },
-    {
-      "id": "massachusetts-school-phone-ban-signed",
-      "date": "2026-12-17",
-      "outlet": "WHDH 7News",
-      "headline": "Healey signs bill banning cell phones in Mass. schools",
-      "summary": "Massachusetts Gov. Maura Healey signed a law barring student use of personal devices from the opening bell to the end of instructional time, with district policies due by September 1, 2027. The law also restricts social media accounts for children under 14, with exceptions for disabilities, medical needs and emergencies in schools.",
-      "url": "https://whdh.com/news/healey-signs-bill-banning-cell-phones-in-mass-schools/",
-      "jurisdiction": "MA",
-      "topics": [
-        "phones_screen_time",
-        "online_safety"
+        "ai_guidance"
       ]
     }
   ]
