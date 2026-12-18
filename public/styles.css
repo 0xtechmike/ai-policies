@@ -109,6 +109,10 @@ p { margin-bottom: 1.1rem; }
 .site-nav a:hover { color: var(--blue); }
 .site-nav a[aria-current="page"] { color: var(--blue); text-decoration: underline; text-decoration-thickness: 2px; }
 .site-nav .nav-home { border-left: 1px solid var(--line); padding-left: 22px; }
+.site-nav { margin-left: auto; }
+/* QR code for showing the site on a projector; always dark on white so phones can read it in dark mode too. */
+.site-qr { display: block; width: 84px; height: 84px; flex-shrink: 0; background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 3px; }
+@media (max-width: 1180px) { .site-qr { display: none; } }
 .nav-toggle { display: none; align-items: center; gap: 10px; min-height: 44px; padding: 0 14px; border: 1px solid var(--line); border-radius: 8px; background: transparent; color: var(--ink); font: 600 .9rem/1 "Sora", ui-sans-serif, sans-serif; letter-spacing: -.02em; cursor: pointer; }
 .nav-toggle:hover { border-color: var(--blue); color: var(--blue); }
 .nav-toggle-icon, .nav-toggle-icon::before, .nav-toggle-icon::after { display: block; width: 18px; height: 2px; border-radius: 2px; background: currentColor; transition: transform .2s ease, background-color .2s ease; }
@@ -341,7 +345,7 @@ main:focus, h1[tabindex="-1"]:focus { outline: none; }
   .nav-toggle[aria-expanded="true"] .nav-toggle-icon { background: transparent; }
 }
 @media print {
-  .site-nav, .nav-toggle, .theme-control, .library-bar, .subscribe, .back, .skip-link { display: none !important; }
+  .site-nav, .nav-toggle, .site-qr, .theme-control, .library-bar, .subscribe, .back, .skip-link { display: none !important; }
   .resource-card, .side-card { box-shadow: none; break-inside: avoid; }
   a { color: inherit; }
 }
