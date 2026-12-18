@@ -55,3 +55,30 @@
   window.addEventListener("beforeprint", function () { root.setAttribute("data-theme", "light"); });
   window.addEventListener("afterprint", apply);
 })();
+
+/* Mobile menu: collapses the site links behind a Menu button on small screens.
+   Without JavaScript the links stay visible. */
+(function () {
+  document.documentElement.classList.add("js-nav");
+  document.addEventListener("DOMContentLoaded", function () {
+    var button = document.querySelector(".nav-toggle");
+    var nav = document.getElementById("site-nav");
+    if (!button || !nav) return;
+    var label = button.querySelector(".nav-toggle-label");
+    function set(open) {
+      button.setAttribute("aria-expanded", open ? "true" : "false");
+      nav.classList.toggle("is-open", open);
+      if (label) label.textContent = open ? "Close" : "Menu";
+    }
+    button.addEventListener("click", function () {
+      set(button.getAttribute("aria-expanded") !== "true");
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && nav.classList.contains("is-open")) { set(false); button.focus(); }
+    });
+    document.addEventListener("click", function (e) {
+      if (nav.classList.contains("is-open") && !e.target.closest(".site-header")) set(false);
+    });
+    window.matchMedia("(min-width: 721px)").addEventListener("change", function (m) { if (m.matches) set(false); });
+  });
+})();
