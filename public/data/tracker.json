@@ -847,7 +847,7 @@
       "title": "Executive order on AI education for American youth",
       "official_name": "Executive Order 14277, Advancing Artificial Intelligence Education for American Youth",
       "status": "in_effect",
-      "status_note": "In effect since signing on 2025-04-23; registration for the 2026-27 Presidential SI Challenge closed at 5:00 PM ET on 2026-12-18, with no extension found.",
+      "status_note": "In effect since signing on 2025-04-23; registration for the 2026-27 Presidential SI Challenge closes at 5:00 PM ET on 2026-12-18, and milestone submissions are due 2027-04-30.",
       "topics": [
         "ai_literacy",
         "teacher_training",
@@ -867,9 +867,9 @@
         "effective": "2025-04-23"
       },
       "next": {
-        "date": "2027-04-30",
+        "date": "2026-12-18",
         "time": "5:00 PM ET",
-        "what": "Presidential SI Challenge milestone submission deadline",
+        "what": "Presidential SI Challenge registration deadline",
         "where": "Online"
       },
       "timeline": [

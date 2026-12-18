@@ -13,6 +13,7 @@ Today's date is given in the message that started this run. Everything you write
 - **No contact details** in any field: no email addresses or phone numbers. Link to official pages instead.
 - **No credentials** or anything resembling a password, key or token.
 - **Do not set `generated`, `added` or `updated`.** The publish step manages them. Leave them as they are; give new entries any valid date.
+- **Today is the run date.** Write about anything dated today or later in the future tense ("closes", "is scheduled"), never as if it already happened. Keep a `next` date until it has passed.
 - **Only link to pages you found** in search results or opened. Never construct a URL by guessing.
 
 ## Steps
