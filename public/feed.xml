@@ -18,7 +18,7 @@
 <link>https://aiedpolicies.netlify.app/#/i/ny-s9408-ai-chatbot-toys-moratorium</link>
 <guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/ny-s9408-ai-chatbot-toys-moratorium@2026-12-18</guid>
 <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
-<description>Bill. Signed by Governor Hochul on November 24, 2026 with agreed chapter amendments on product scope and exceptions; the Governor's office says it takes effect 90 days after signing. The law places a five-year moratorium on making, distributing and selling toys in New York that have embedded or integrated AI chatbots, such as talking stuffed animals, dolls and robots. The Attorney General enforces it, with civil penalties of up to $15,000 per day for each violation. The Governor's office said the moratorium would not be in effect for the 2026 holiday season.</description>
+<description>Bill. Signed by Governor Hochul on November 24, 2026 with agreed chapter amendments on product scope and exceptions; it takes effect 90 days after signing, which the Attorney General's holiday consumer alert describes as February 2027. The law places a five-year moratorium on making, distributing and selling toys in New York that have embedded or integrated AI chatbots, such as talking stuffed animals, dolls and robots. The Attorney General enforces it, with civil penalties of up to $15,000 per day for each violation. The Governor's office said the moratorium would not be in effect for the 2026 holiday season.</description>
 </item>
 <item>
 <title>New: Education Dept. withdraws 2024 civil rights guidance on AI bias in schools (Federal, Rescinded)</title>
@@ -32,7 +32,14 @@
 <link>https://aiedpolicies.netlify.app/#/i/us-hr7757-kids-act-2026</link>
 <guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/us-hr7757-kids-act-2026@2026-12-18</guid>
 <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
-<description>Bill. Passed the House 267-117 on 2026-06-29; referred to the Senate Commerce Committee on 2026-07-13 with no Senate vote found. The KIDS Act combines several children's online safety proposals, including a House version of the Kids Online Safety Act, into one package. The version that passed the House does not impose KOSA's 'duty of care' on platforms and dropped preemption of stricter state laws. The Senate's separate Kids Online Safety Act (S. 1748, Sen. Blackburn), which keeps the duty of care, was approved by the Senate Commerce Committee by voice vote on 2026-08-05 but has had no Senate floor vote.</description>
+<description>Bill. Passed the House 267-117 on 2026-06-29; referred to the Senate Commerce Committee on 2026-07-13 with no Senate vote found. The KIDS Act combines several children's online safety proposals, including a House version of the Kids Online Safety Act, into one package. The version that passed the House does not impose KOSA's 'duty of care' on platforms and dropped preemption of stricter state laws. The Senate's separate Kids Online Safety Act (S. 1748, Sen. Blackburn), which keeps the duty of care, was approved by the Senate Commerce Committee by voice vote on 2026-08-05, formally reported on 2026-12-03 (S. Rept. 119-176) and placed on the Senate calendar, but has had no Senate floor vote.</description>
+</item>
+<item>
+<title>New: Federal study and action plan on AI-enabled toys for children (Federal, Passed one chamber)</title>
+<link>https://aiedpolicies.netlify.app/#/i/us-s5171-ai-toy-safety-act-2026</link>
+<guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/us-s5171-ai-toy-safety-act-2026@2026-12-18</guid>
+<pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+<description>Bill. Passed the Senate with an amendment by unanimous consent on 2026-12-10 and held at the desk in the House on 2026-12-11; the 119th Congress ends 2027-01-03. The bill would have the National Academies of Sciences, Engineering, and Medicine study the risks AI-enabled toys pose to children's physical, mental, emotional and social safety and well-being. It would also require the Federal Trade Commission and the Consumer Product Safety Commission to give Congress a coordinated action plan on AI-enabled toys. It does not itself ban or regulate the sale of such toys.</description>
 </item>
 <item>
 <title>Grant updated: E-Rate Funding Year 2027 (FCC Form 471 filing window) (Federal Communications Commission / USAC)</title>
@@ -278,13 +285,6 @@
 <guid isPermaLink="false">https://aiedpolicies.netlify.app/grants.html#g-nysed-smart-start-2@2026-12-17</guid>
 <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
 <description>Funds programs that provide professional development and support to K-8 teachers in computer science, engineering and/or educational technology, aligned to the NYS Computer Science and Digital Fluency Learning Standards. Rest-of-State districts with P-12 enrollment below 3,000 must apply as a consortium. Deadline 2026-12-22.</description>
-</item>
-<item>
-<title>New grant: Smart Schools Bond Act (Smart Schools Investment Plans) (New York State Education Department)</title>
-<link>https://aiedpolicies.netlify.app/grants.html#g-nys-smart-schools-bond-act</link>
-<guid isPermaLink="false">https://aiedpolicies.netlify.app/grants.html#g-nys-smart-schools-bond-act@2026-12-17</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<description>Districts draw on their Smart Schools Bond Act allocations by submitting Smart Schools Investment Plans, which NYSED must approve before any bidding, contracting or spending. NYSED guidance states there is no specific submission deadline because the funds do not expire, and educational technology purchases require an approved Instructional Technology Plan on file.</description>
 </item>
 </channel>
 </rss>

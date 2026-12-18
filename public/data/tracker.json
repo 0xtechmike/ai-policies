@@ -377,14 +377,14 @@
       "bill_number": "S9408A / A11144B",
       "session": "2025-2026",
       "status": "signed",
-      "status_note": "Signed by Governor Hochul on November 24, 2026 with agreed chapter amendments on product scope and exceptions; the Governor's office says it takes effect 90 days after signing.",
+      "status_note": "Signed by Governor Hochul on November 24, 2026 with agreed chapter amendments on product scope and exceptions; it takes effect 90 days after signing, which the Attorney General's holiday consumer alert describes as February 2027.",
       "topics": [
         "chatbots",
         "online_safety"
       ],
       "summary": "The law places a five-year moratorium on making, distributing and selling toys in New York that have embedded or integrated AI chatbots, such as talking stuffed animals, dolls and robots. The Attorney General enforces it, with civil penalties of up to $15,000 per day for each violation. The Governor's office said the moratorium would not be in effect for the 2026 holiday season.",
       "why_it_matters": "It limits AI chatbot products marketed to young children in New York, adding to the state's 2026 laws on chatbots and minors.",
-      "what_to_watch": "The text of the chapter amendment, the effective date about 90 days after signing, and any Attorney General guidance or enforcement.",
+      "what_to_watch": "The text of the chapter amendment, the February 2027 effective date, and any Attorney General guidance or enforcement; a separate federal study bill on AI toys (S. 5171) passed the U.S. Senate on December 10, 2026.",
       "how_to_engage": [
         "Contact Sen. Andrew Gounardes or Assemblymember Rebecca Kassay with questions about the law",
         "Report concerns about chatbot toys to the New York Attorney General"
@@ -414,6 +414,11 @@
           "publisher": "Office of the Governor",
           "url": "https://governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
           "date": "2026-11-24"
+        },
+        {
+          "title": "Consumer Alert: Attorney General James Warns New Yorkers About Dangerous Toys During Holiday Season",
+          "publisher": "New York Attorney General",
+          "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-warns-new-yorkers-about-dangerous-toys-during-holiday"
         },
         {
           "title": "Here's where key legislation stands with Gov. Kathy Hochul",
@@ -1714,7 +1719,7 @@
         "chatbots",
         "phones_screen_time"
       ],
-      "summary": "The KIDS Act combines several children's online safety proposals, including a House version of the Kids Online Safety Act, into one package. The version that passed the House does not impose KOSA's 'duty of care' on platforms and dropped preemption of stricter state laws. The Senate's separate Kids Online Safety Act (S. 1748, Sen. Blackburn), which keeps the duty of care, was approved by the Senate Commerce Committee by voice vote on 2026-08-05 but has had no Senate floor vote.",
+      "summary": "The KIDS Act combines several children's online safety proposals, including a House version of the Kids Online Safety Act, into one package. The version that passed the House does not impose KOSA's 'duty of care' on platforms and dropped preemption of stricter state laws. The Senate's separate Kids Online Safety Act (S. 1748, Sen. Blackburn), which keeps the duty of care, was approved by the Senate Commerce Committee by voice vote on 2026-08-05, formally reported on 2026-12-03 (S. Rept. 119-176) and placed on the Senate calendar, but has had no Senate floor vote.",
       "why_it_matters": "It is the furthest-advanced federal kids' online safety bill; differences with Senate bills on duty of care, age verification and chatbots must be resolved before anything becomes law.",
       "what_to_watch": "The 119th Congress ends when the 120th Congress convenes on 2027-01-03; bills not enacted by then expire and would need to be reintroduced.",
       "how_to_engage": [
@@ -1726,10 +1731,6 @@
         "last_action": "2026-07-13"
       },
       "timeline": [
-        {
-          "date": "2025-05-14",
-          "text": "Senate KOSA (S. 1748) introduced and referred to Senate Commerce."
-        },
         {
           "date": "2026-03-05",
           "text": "House Energy and Commerce Committee reports H.R. 7757, 28-24."
@@ -1749,6 +1750,10 @@
         {
           "date": "2026-08-05",
           "text": "Senate Commerce Committee approves the Senate KOSA (S. 1748) by voice vote."
+        },
+        {
+          "date": "2026-12-03",
+          "text": "S. 1748 reported to the Senate with a written report and placed on the calendar (Calendar No. 751)."
         }
       ],
       "sources": [
@@ -1764,9 +1769,9 @@
           "date": "2026-06-29"
         },
         {
-          "title": "S.1748 - Kids Online Safety Act",
-          "publisher": "Congress.gov",
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1748"
+          "title": "Bill status: S. 1748, Kids Online Safety Act",
+          "publisher": "GovInfo (U.S. Government Publishing Office)",
+          "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1748.xml"
         },
         {
           "title": "Kids Online Safety Act clears key Senate panel with bipartisan support",
@@ -1896,6 +1901,87 @@
       ],
       "added": "2026-12-17",
       "updated": "2026-12-17"
+    },
+    {
+      "id": "us-s5171-ai-toy-safety-act-2026",
+      "kind": "bill",
+      "jurisdiction": "US",
+      "title": "Federal study and action plan on AI-enabled toys for children",
+      "official_name": "S. 5171, Children's Artificial Intelligence Toy Safety Act of 2026",
+      "bill_number": "S. 5171",
+      "session": "2025-2026",
+      "status": "passed_one_chamber",
+      "status_note": "Passed the Senate with an amendment by unanimous consent on 2026-12-10 and held at the desk in the House on 2026-12-11; the 119th Congress ends 2027-01-03.",
+      "topics": [
+        "chatbots",
+        "online_safety",
+        "data_privacy"
+      ],
+      "summary": "The bill would have the National Academies of Sciences, Engineering, and Medicine study the risks AI-enabled toys pose to children's physical, mental, emotional and social safety and well-being. It would also require the Federal Trade Commission and the Consumer Product Safety Commission to give Congress a coordinated action plan on AI-enabled toys. It does not itself ban or regulate the sale of such toys.",
+      "why_it_matters": "It would produce the first federal research and plan on AI chatbot toys marketed to young children, an issue New York addressed in November 2026 with a five-year state moratorium.",
+      "what_to_watch": "Whether the House passes the bill before the 119th Congress ends on 2027-01-03; otherwise it expires and would need to be reintroduced.",
+      "how_to_engage": [
+        "Contact your U.S. representative",
+        "Read the bill text and status on GovInfo"
+      ],
+      "sponsors": [
+        {
+          "name": "Sen. Tammy Duckworth",
+          "role": "Sponsor",
+          "url": "https://www.duckworth.senate.gov/news/press-releases/duckworth-murkowski-bipartisan-bill-to-protect-children-from-dangers-of-ai-toys-passes-committee"
+        },
+        {
+          "name": "Sen. Lisa Murkowski",
+          "role": "Original cosponsor"
+        }
+      ],
+      "committee": "Senate Commerce, Science, and Transportation",
+      "dates": {
+        "introduced": "2026-07-29",
+        "last_action": "2026-12-11"
+      },
+      "timeline": [
+        {
+          "date": "2026-07-29",
+          "text": "Introduced and referred to the Senate Commerce Committee."
+        },
+        {
+          "date": "2026-08-05",
+          "text": "Senate Commerce Committee approves the bill with a substitute amendment."
+        },
+        {
+          "date": "2026-11-30",
+          "text": "Reported to the Senate (S. Rept. 119-170) and placed on the calendar."
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Passed the Senate with an amendment by unanimous consent."
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Received in the House and held at the desk."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bill status: S. 5171, Children's Artificial Intelligence Toy Safety Act of 2026",
+          "publisher": "GovInfo (U.S. Government Publishing Office)",
+          "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5171.xml"
+        },
+        {
+          "title": "S. 5171 introduced text",
+          "publisher": "GovInfo (U.S. Government Publishing Office)",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s5171is"
+        },
+        {
+          "title": "Duckworth, Murkowski Bipartisan Bill to Protect Children from Dangers of AI Toys Passes Committee",
+          "publisher": "Office of Sen. Tammy Duckworth",
+          "url": "https://www.duckworth.senate.gov/news/press-releases/duckworth-murkowski-bipartisan-bill-to-protect-children-from-dangers-of-ai-toys-passes-committee",
+          "date": "2026-08-05"
+        }
+      ],
+      "added": "2026-12-18",
+      "updated": "2026-12-18"
     },
     {
       "id": "us-hr8747-k12-ai-literacy-readiness-2026",
@@ -2250,6 +2336,20 @@
     }
   ],
   "news": [
+    {
+      "id": "ny-ag-characterai-bankruptcy-protections",
+      "date": "2026-12-17",
+      "outlet": "New York Attorney General",
+      "headline": "Attorney General James Secures Critical Protections for Children and Consumers in Character.AI Bankruptcy",
+      "summary": "New York's Attorney General and 47 other attorneys general announced terms for the sale of Character.AI's platform in bankruptcy, including that the buyer may not receive data or chat histories of known users under 18 and must keep age-assurance measures. The sale order still needs final approval from the bankruptcy court.",
+      "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-critical-protections-children-and-consumers",
+      "jurisdiction": "NY",
+      "topics": [
+        "chatbots",
+        "data_privacy",
+        "online_safety"
+      ]
+    },
     {
       "id": "nyc-ai-literacy-classes-nyu-study",
       "date": "2026-12-17",
