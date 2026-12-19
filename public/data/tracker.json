@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "items": [
     {
       "id": "ny-phone-free-schools-law",
@@ -909,7 +909,7 @@
       "title": "Executive order on AI education for American youth",
       "official_name": "Executive Order 14277, Advancing Artificial Intelligence Education for American Youth",
       "status": "in_effect",
-      "status_note": "In effect since signing on 2025-04-23; registration for the 2026-27 Presidential SI Challenge closes at 5:00 PM ET on 2026-12-18, and milestone submissions are due 2027-04-30.",
+      "status_note": "In effect since signing on 2025-04-23; school registration for the 2026-27 Presidential SI Challenge closed at 5:00 PM ET on 2026-12-18, and milestone submissions are due 2027-04-30.",
       "topics": [
         "ai_literacy",
         "teacher_training",
@@ -929,9 +929,8 @@
         "effective": "2025-04-23"
       },
       "next": {
-        "date": "2026-12-18",
-        "time": "5:00 PM ET",
-        "what": "Presidential SI Challenge registration deadline",
+        "date": "2027-01-14",
+        "what": "Presidential SI Challenge virtual mentorship and office hours",
         "where": "Online"
       },
       "timeline": [
@@ -949,7 +948,7 @@
         },
         {
           "date": "2026-12-18",
-          "text": "School registration closes for the 2026-27 round, now called the Presidential SI (Super Intelligence) Challenge."
+          "text": "School registration closed for the 2026-27 round, now called the Presidential SI (Super Intelligence) Challenge."
         }
       ],
       "sources": [
@@ -978,7 +977,7 @@
         }
       ],
       "added": "2026-12-17",
-      "updated": "2026-12-17"
+      "updated": "2026-12-19"
     },
     {
       "id": "us-eo-14365-state-ai-laws-2025",
@@ -1736,10 +1735,6 @@
           "text": "House Energy and Commerce Committee reports H.R. 7757, 28-24."
         },
         {
-          "date": "2026-06-22",
-          "text": "Committee chair and ranking member announce a bipartisan revised version."
-        },
-        {
           "date": "2026-06-29",
           "text": "House passes the bill 267-117 under suspension of the rules."
         },
@@ -1754,6 +1749,10 @@
         {
           "date": "2026-12-03",
           "text": "S. 1748 reported to the Senate with a written report and placed on the calendar (Calendar No. 751)."
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Sens. Blackburn and Blumenthal write to House and Senate leaders asking them to pass KOSA before the 119th Congress ends."
         }
       ],
       "sources": [
@@ -1774,14 +1773,14 @@
           "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1748.xml"
         },
         {
-          "title": "Kids Online Safety Act clears key Senate panel with bipartisan support",
-          "publisher": "K-12 Dive",
-          "url": "https://www.k12dive.com/news/kids-online-safety-act-clears-key-senate-panel-with-bipartisan-support/827133/",
-          "date": "2026-08-05"
+          "title": "Blackburn and Blumenthal want a kids' online safety law before January 3",
+          "publisher": "PPC Land",
+          "url": "https://ppc.land/blackburn-and-blumenthal-want-a-kids-online-safety-law-before-january-3/",
+          "date": "2026-12-19"
         }
       ],
       "added": "2026-12-17",
-      "updated": "2026-12-18"
+      "updated": "2026-12-19"
     },
     {
       "id": "us-s836-coppa-2-2025",
@@ -2333,9 +2332,99 @@
       ],
       "added": "2026-12-17",
       "updated": "2026-12-17"
+    },
+    {
+      "id": "ma-s3315-student-learning-mental-health-2026",
+      "kind": "bill",
+      "jurisdiction": "MA",
+      "title": "Massachusetts school phone ban and social media limits for children under 14",
+      "official_name": "S.3315, An Act to promote student learning and mental health",
+      "bill_number": "S.3315",
+      "session": "2025-2026",
+      "status": "signed",
+      "status_note": "Signed by Gov. Maura Healey on 2026-12-17 after both chambers passed the conference report unanimously on 2026-12-10.",
+      "topics": [
+        "phones_screen_time",
+        "online_safety"
+      ],
+      "summary": "The law requires Massachusetts public schools to bar student use of personal devices throughout the school day starting in the 2027-28 school year, with exceptions such as disability and health needs; school-issued devices for learning are still allowed. Separately, it bars social media platforms with addictive features from letting children under 14 hold accounts and requires default limits on addictive feeds, autoplay, infinite scroll, precise geolocation and overnight notifications for all users under 18, with the Attorney General setting age-verification rules.",
+      "why_it_matters": "It joins a short list of states pairing a bell-to-bell school phone ban with an under-14 social media account limit, a combination other states may copy.",
+      "what_to_watch": "The state education department's guidance and model policy, due by June 1, 2027, and district policies due by September 1, 2027, according to news reports.",
+      "how_to_engage": [
+        "Follow guidance from the Massachusetts Department of Elementary and Secondary Education",
+        "Share input with your local school committee as districts write their policies"
+      ],
+      "committee": "Conference committee (Massachusetts House and Senate)",
+      "dates": {
+        "last_action": "2026-12-17"
+      },
+      "timeline": [
+        {
+          "date": "2025-07-31",
+          "text": "Senate passes an earlier version of the bill."
+        },
+        {
+          "date": "2026-04-08",
+          "text": "House passes its version."
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Conference report passes the Senate 40-0 and the House 137-0 and is sent to the Governor."
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Gov. Healey signs the bill into law."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Legislature Acts to Support Children's Education and Mental Health",
+          "publisher": "Massachusetts Legislature",
+          "url": "https://malegislature.gov/PressRoom/Detail?pressReleaseId=1502",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "S.3315, An Act to promote student learning and mental health",
+          "publisher": "Massachusetts Legislature",
+          "url": "https://malegislature.gov/Bills/194/S3315"
+        },
+        {
+          "title": "Healey signs bill restricting children's social media use, bans phones in schools",
+          "publisher": "Boston.com",
+          "url": "https://www.boston.com/news/local-news/2026/12/17/healey-signs-bill-restricting-childrens-social-media-use-bans-phones-in-schools/",
+          "date": "2026-12-17"
+        }
+      ],
+      "added": "2026-12-19",
+      "updated": "2026-12-19"
     }
   ],
   "news": [
+    {
+      "id": "kosa-sponsors-letter-before-congress-ends",
+      "date": "2026-12-19",
+      "outlet": "PPC Land",
+      "headline": "Blackburn and Blumenthal want a kids' online safety law before January 3",
+      "summary": "Sens. Marsha Blackburn and Richard Blumenthal asked House and Senate leaders in a December 8 letter to pass the Kids Online Safety Act before the 119th Congress ends. The Senate bill has not had a floor vote and differs from the House-passed KIDS Act, which drops KOSA's duty of care.",
+      "url": "https://ppc.land/blackburn-and-blumenthal-want-a-kids-online-safety-law-before-january-3/",
+      "jurisdiction": "US",
+      "topics": [
+        "online_safety"
+      ]
+    },
+    {
+      "id": "springfield-teachers-ai-pause-petition",
+      "date": "2026-12-18",
+      "outlet": "WAMC",
+      "headline": "Springfield, Mass. teachers call on district to pause classroom AI additions for two years",
+      "summary": "The Springfield Education Association presented the city's school committee with a petition, reportedly signed by more than 2,000 members, asking for a two-year pause on new student-facing or educator-replacing AI tools. The district declined to comment at this time.",
+      "url": "https://www.wamc.org/news/2026-12-18/springfield-mass-teachers-call-on-district-to-pause-classroom-ai-additions-for-two-years",
+      "jurisdiction": "MA",
+      "topics": [
+        "ai_guidance",
+        "procurement"
+      ]
+    },
     {
       "id": "ny-ag-characterai-bankruptcy-protections",
       "date": "2026-12-17",
@@ -2655,6 +2744,7 @@
       "jurisdiction": "NY",
       "status": "open",
       "deadline": "2027-01-29",
+      "amount": "$100,000 to $250,000 per award (up to $2 million total)",
       "eligible": [
         "nonprofits",
         "districts",
@@ -2681,7 +2771,7 @@
         }
       ],
       "added": "2026-12-17",
-      "updated": "2026-12-17"
+      "updated": "2026-12-19"
     },
     {
       "id": "fcc-erate-fy2027",
