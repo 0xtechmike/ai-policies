@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "items": [
     {
       "id": "ny-phone-free-schools-law",
@@ -2422,6 +2422,20 @@
       "jurisdiction": "MA",
       "topics": [
         "ai_guidance",
+        "procurement"
+      ]
+    },
+    {
+      "id": "ap-2026-pushback-big-tech-schools",
+      "date": "2026-12-17",
+      "outlet": "Associated Press (via ABC News)",
+      "headline": "2026 was the year more people stood up to Big Tech and pushed back against AI proliferation",
+      "summary": "An AP year-end review lists school cellphone bans and limits on student AI use among 2026's pushback against big tech companies. It recaps the parents' lawsuit over Gemini in school products, Los Angeles Unified disabling Google's AI Overviews, and Google's decision under its $1 billion FTC settlement to let schools turn off AI in Search.",
+      "url": "https://abcnews.com/Technology/wireStory/2026-year-people-stood-big-tech-pushed-back-139028946",
+      "jurisdiction": "US",
+      "topics": [
+        "phones_screen_time",
+        "chatbots",
         "procurement"
       ]
     },
