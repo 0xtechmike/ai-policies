@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "items": [
     {
       "id": "ny-phone-free-schools-law",
@@ -1539,6 +1539,67 @@
       "updated": "2026-12-17"
     },
     {
+      "id": "us-s6019-james-t-woods-act-2026",
+      "kind": "bill",
+      "jurisdiction": "US",
+      "title": "James T. Woods Act: federal crimes for sextortion and online coercion of minors",
+      "official_name": "S. 6019, James T. Woods Act",
+      "bill_number": "S. 6019",
+      "session": "2025-2026",
+      "status": "passed_both",
+      "status_note": "Passed the Senate by unanimous consent and the House 423-0 on 2026-12-16; it awaits the President's signature as of 2026-12-21.",
+      "topics": [
+        "online_safety"
+      ],
+      "summary": "The bill combines three Senate Judiciary Committee bills led by Sens. Chuck Grassley and Dick Durbin: the SAFE Act, the ECCHO Act and the Stop Sextortion Act. It creates federal crimes for threatening to distribute child sexual abuse material to extort a minor (sextortion) and for coercing children to harm themselves or others online, and strengthens federal sentencing for child sexual abuse material offenses. It is named for an Ohio teenager who died by suicide in 2022 after being targeted by sextortion.",
+      "why_it_matters": "Sextortion schemes often target middle and high school students; the bill gives federal prosecutors new charges to use against people who exploit minors online.",
+      "what_to_watch": "Whether the President signs the bill into law.",
+      "how_to_engage": [
+        "Follow S. 6019 on Congress.gov for the signing and public law number"
+      ],
+      "committee": "Senate Judiciary",
+      "dates": {
+        "last_action": "2026-12-16"
+      },
+      "timeline": [
+        {
+          "date": "2026-02-26",
+          "text": "Senate Judiciary Committee advances the Grassley-Durbin online child safety bills that make up the package."
+        },
+        {
+          "date": "2026-12-16",
+          "text": "Senate passes S. 6019 by unanimous consent; the House passes it the same night, 423-0, under suspension of the rules."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Final vote results for Roll Call 375 (S. 6019)",
+          "publisher": "Office of the Clerk, U.S. House of Representatives",
+          "url": "https://clerk.house.gov/evs/2026/roll375",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Senate Judiciary Committee advances landmark online child safety package",
+          "publisher": "U.S. Senate Committee on the Judiciary",
+          "url": "https://www.judiciary.senate.gov/press/rep/releases/senate-judiciary-committee-advances-landmark-online-child-safety-package"
+        },
+        {
+          "title": "James T. Woods Act passes House with no opposing votes",
+          "publisher": "Legis1",
+          "url": "https://legis1.com/news/james-t-woods-act-house-passes-with-no-opposing",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "James T. Woods Act headed to President Trump's desk to be signed",
+          "publisher": "Cleveland 19 News",
+          "url": "https://www.cleveland19.com/2026/12/17/james-t-woods-act-headed-president-trumps-desk-be-signed/",
+          "date": "2026-12-16"
+        }
+      ],
+      "added": "2026-12-21",
+      "updated": "2026-12-21"
+    },
+    {
       "id": "us-s3062-guard-act-2025",
       "kind": "bill",
       "jurisdiction": "US",
@@ -2401,6 +2462,20 @@
   ],
   "news": [
     {
+      "id": "chalkbeat-nyc-ai-policy-high-school-students-2026-12-21",
+      "date": "2026-12-21",
+      "outlet": "Chalkbeat New York",
+      "headline": "NYC AI policy has made little change in high schools, students say",
+      "summary": "High school students interviewed by a student reporter said New York City's September AI policy, which bars generative AI through grade 8 and limits it in high school, has not changed how they use AI. Educators raised logistical concerns about the required AI literacy modules, and enforcement varies by teacher.",
+      "url": "https://www.chalkbeat.org/newyork/2026/12/21/high-school-students-respond-to-nyc-ai-policy/",
+      "jurisdiction": "NY",
+      "topics": [
+        "ai_guidance",
+        "ai_literacy",
+        "integrity"
+      ]
+    },
+    {
       "id": "kosa-sponsors-letter-before-congress-ends",
       "date": "2026-12-19",
       "outlet": "PPC Land",
@@ -2423,6 +2498,18 @@
       "topics": [
         "ai_guidance",
         "procurement"
+      ]
+    },
+    {
+      "id": "legis1-james-t-woods-act-passes-congress-2026-12-17",
+      "date": "2026-12-17",
+      "outlet": "Legis1",
+      "headline": "House Unanimously Passes Bill to Combat Online Child Exploitation",
+      "summary": "The House voted 423-0 on December 16 to pass the James T. Woods Act, hours after the Senate approved it by unanimous consent. The bill creates federal sextortion and online coercion offenses involving minors and now goes to the President.",
+      "url": "https://legis1.com/news/james-t-woods-act-house-passes-with-no-opposing",
+      "jurisdiction": "US",
+      "topics": [
+        "online_safety"
       ]
     },
     {
