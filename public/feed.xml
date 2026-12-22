@@ -5,13 +5,20 @@
 <link>https://aiedpolicies.netlify.app/</link>
 <description>New and updated entries on AI and screen-time policy for schools, New York and federal first, plus top AI in education news.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 21 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 12:00:00 +0000</lastBuildDate>
 <item>
-<title>New: James T. Woods Act: federal crimes for sextortion and online coercion of minors (Federal, Passed both chambers)</title>
+<title>Updated: James T. Woods Act: federal crimes for sextortion and online coercion of minors (Federal, Passed both chambers)</title>
 <link>https://aiedpolicies.netlify.app/#/i/us-s6019-james-t-woods-act-2026</link>
-<guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/us-s6019-james-t-woods-act-2026@2026-12-21</guid>
-<pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
-<description>Bill. Passed the Senate by unanimous consent and the House 423-0 on 2026-12-16; it awaits the President's signature as of 2026-12-21. The bill combines three Senate Judiciary Committee bills led by Sens. Chuck Grassley and Dick Durbin: the SAFE Act, the ECCHO Act and the Stop Sextortion Act. It creates federal crimes for threatening to distribute child sexual abuse material to extort a minor (sextortion) and for coercing children to harm themselves or others online, and strengthens federal sentencing for child sexual abuse material offenses. It is named for an Ohio teenager who died by suicide in 2022 after being targeted by sextortion.</description>
+<guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/us-s6019-james-t-woods-act-2026@2026-12-22</guid>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+<description>Bill. Passed the Senate by unanimous consent and the House 423-0 on 2026-12-16, and was presented to the President on 2026-12-18; no signing had been recorded as of 2026-12-22. The bill combines three Senate Judiciary Committee bills led by Sens. Chuck Grassley and Dick Durbin: the SAFE Act, the ECCHO Act and the Stop Sextortion Act. It creates federal crimes for threatening to distribute child sexual abuse material to extort a minor (sextortion) and for coercing children to harm themselves or others online, and strengthens federal sentencing for child sexual abuse material offenses. It is named for an Ohio teenager who died by suicide in 2022 after being targeted by sextortion.</description>
+</item>
+<item>
+<title>Updated: Let schools use Title IV-A funds for AI instruction (Federal, In committee)</title>
+<link>https://aiedpolicies.netlify.app/#/i/us-hr8747-k12-ai-literacy-readiness-2026</link>
+<guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/us-hr8747-k12-ai-literacy-readiness-2026@2026-12-22</guid>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+<description>Bill. Reported, as amended, by the House Education and Workforce Committee on 2026-12-21 (H. Rept. 119-944) and placed on the Union Calendar; no House floor vote is scheduled, and the 119th Congress ends 2027-01-03. The bill would add AI instruction and training to the allowable uses of Student Support and Academic Enrichment Grants (Title IV-A of ESEA). It does not create a new grant program, add funding, or require schools to teach AI. A Senate companion (S. 5225, Sen. Tim Sheehy) was introduced 2026-08-04 and referred to the HELP Committee.</description>
 </item>
 <item>
 <title>News: NYC AI policy has made little change in high schools, students say (Chalkbeat New York)</title>
@@ -47,6 +54,13 @@
 <guid isPermaLink="false">https://aiedpolicies.netlify.app/grants.html#g-connectall-idea-grant@2026-12-19</guid>
 <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
 <description>Funds novel or creative digital inclusion approaches with potential to be reproduced or expanded, for project periods of 12 to 18 months. It is one of two ConnectALL Digital Equity Program opportunities released October 7, 2026, which together make $12 million available. Deadline 2027-01-29.</description>
+</item>
+<item>
+<title>News: 'Don't look at us': Schools are grappling with AI policies. Nobody has it figured out (The Hechinger Report)</title>
+<link>https://hechingerreport.org/dont-look-at-us-schools-are-grappling-with-ai-policies-nobody-has-it-figured-out/</link>
+<guid isPermaLink="false">https://hechingerreport.org/dont-look-at-us-schools-are-grappling-with-ai-policies-nobody-has-it-figured-out/</guid>
+<pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+<description>With no federal policy and few state mandates, AI rules for students differ by state, district and even classroom, ranging from the temporary bans in New York City and Los Angeles to districts with no restrictions. The report cites a review of the 219 largest districts finding about 44 percent had no formal AI policy.</description>
 </item>
 <item>
 <title>News: Blackburn and Blumenthal want a kids' online safety law before January 3 (PPC Land)</title>
@@ -271,20 +285,6 @@
 <guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/us-s836-coppa-2-2025@2026-12-17</guid>
 <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
 <description>Bill. Passed the Senate by unanimous consent on 2026-03-05; held at the desk in the House since 2026-03-16. The bill would extend COPPA's privacy protections, which now cover children under 13, to teens, and would restrict targeted advertising to minors. Sources differ on whether it covers teens through 16 or under 17.</description>
-</item>
-<item>
-<title>New: LIFT AI Act: NSF support for K-12 AI literacy (Federal, Passed one chamber)</title>
-<link>https://aiedpolicies.netlify.app/#/i/us-hr5584-lift-ai-act-2025</link>
-<guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/us-hr5584-lift-ai-act-2025@2026-12-17</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<description>Bill. Passed the House by voice vote on 2026-12-14 and referred to the Senate Commerce Committee on 2026-12-15; the 119th Congress ends 2027-01-03. The bill would have the National Science Foundation support awards to colleges and nonprofits to develop K-12 AI literacy curricula, instructional materials, teacher professional development and evaluation methods. The House Science Committee approved it 34-1. A Senate version (S. 4414, Sens. Adam Schiff and Mike Rounds) was introduced 2026-04-28 and referred to Senate Commerce.</description>
-</item>
-<item>
-<title>New: Let schools use Title IV-A funds for AI instruction (Federal, In committee)</title>
-<link>https://aiedpolicies.netlify.app/#/i/us-hr8747-k12-ai-literacy-readiness-2026</link>
-<guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/us-hr8747-k12-ai-literacy-readiness-2026@2026-12-17</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<description>Bill. Ordered reported, as amended, by the House Education and Workforce Committee 18-15 on 2026-07-21; no House floor vote found. The bill would add AI instruction and training to the allowable uses of Student Support and Academic Enrichment Grants (Title IV-A of ESEA). It does not create a new grant program, add funding, or require schools to teach AI. A Senate companion (S. 5225, Sen. Tim Sheehy) was introduced 2026-08-04 and referred to the HELP Committee.</description>
 </item>
 </channel>
 </rss>

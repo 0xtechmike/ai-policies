@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "items": [
     {
       "id": "ny-phone-free-schools-law",
@@ -1547,7 +1547,7 @@
       "bill_number": "S. 6019",
       "session": "2025-2026",
       "status": "passed_both",
-      "status_note": "Passed the Senate by unanimous consent and the House 423-0 on 2026-12-16; it awaits the President's signature as of 2026-12-21.",
+      "status_note": "Passed the Senate by unanimous consent and the House 423-0 on 2026-12-16, and was presented to the President on 2026-12-18; no signing had been recorded as of 2026-12-22.",
       "topics": [
         "online_safety"
       ],
@@ -1559,7 +1559,7 @@
       ],
       "committee": "Senate Judiciary",
       "dates": {
-        "last_action": "2026-12-16"
+        "last_action": "2026-12-18"
       },
       "timeline": [
         {
@@ -1569,6 +1569,10 @@
         {
           "date": "2026-12-16",
           "text": "Senate passes S. 6019 by unanimous consent; the House passes it the same night, 423-0, under suspension of the rules."
+        },
+        {
+          "date": "2026-12-18",
+          "text": "Bill presented to the President."
         }
       ],
       "sources": [
@@ -1597,7 +1601,7 @@
         }
       ],
       "added": "2026-12-21",
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     {
       "id": "us-s3062-guard-act-2025",
@@ -2052,7 +2056,7 @@
       "bill_number": "H.R. 8747",
       "session": "2025-2026",
       "status": "in_committee",
-      "status_note": "Ordered reported, as amended, by the House Education and Workforce Committee 18-15 on 2026-07-21; no House floor vote found.",
+      "status_note": "Reported, as amended, by the House Education and Workforce Committee on 2026-12-21 (H. Rept. 119-944) and placed on the Union Calendar; no House floor vote is scheduled, and the 119th Congress ends 2027-01-03.",
       "topics": [
         "ai_literacy",
         "funding",
@@ -2075,7 +2079,7 @@
       "committee": "House Education and Workforce",
       "dates": {
         "introduced": "2026-05-12",
-        "last_action": "2026-07-21"
+        "last_action": "2026-12-21"
       },
       "timeline": [
         {
@@ -2089,6 +2093,10 @@
         {
           "date": "2026-08-04",
           "text": "Senate companion S. 5225 introduced."
+        },
+        {
+          "date": "2026-12-21",
+          "text": "Committee files its written report (H. Rept. 119-944); bill placed on the Union Calendar, Calendar No. 823."
         }
       ],
       "sources": [
@@ -2110,7 +2118,7 @@
         }
       ],
       "added": "2026-12-17",
-      "updated": "2026-12-17"
+      "updated": "2026-12-22"
     },
     {
       "id": "us-hr1275-focus-on-learning-act-2025",
@@ -2472,6 +2480,19 @@
       "topics": [
         "ai_guidance",
         "ai_literacy",
+        "integrity"
+      ]
+    },
+    {
+      "id": "hechinger-schools-grapple-ai-policies-2026-12",
+      "date": "2026-12-19",
+      "outlet": "The Hechinger Report",
+      "headline": "'Don't look at us': Schools are grappling with AI policies. Nobody has it figured out",
+      "summary": "With no federal policy and few state mandates, AI rules for students differ by state, district and even classroom, ranging from the temporary bans in New York City and Los Angeles to districts with no restrictions. The report cites a review of the 219 largest districts finding about 44 percent had no formal AI policy.",
+      "url": "https://hechingerreport.org/dont-look-at-us-schools-are-grappling-with-ai-policies-nobody-has-it-figured-out/",
+      "jurisdiction": "US",
+      "topics": [
+        "ai_guidance",
         "integrity"
       ]
     },
