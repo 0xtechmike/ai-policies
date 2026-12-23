@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "items": [
     {
       "id": "ny-phone-free-schools-law",
@@ -1547,7 +1547,7 @@
       "bill_number": "S. 6019",
       "session": "2025-2026",
       "status": "passed_both",
-      "status_note": "Passed the Senate by unanimous consent and the House 423-0 on 2026-12-16, and was presented to the President on 2026-12-18; no signing had been recorded as of 2026-12-22.",
+      "status_note": "Passed the Senate by unanimous consent and the House 423-0 on 2026-12-16, and was presented to the President on 2026-12-18; no signing had been recorded on Congress.gov as of 2026-12-23.",
       "topics": [
         "online_safety"
       ],
@@ -1601,7 +1601,7 @@
         }
       ],
       "added": "2026-12-21",
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     {
       "id": "us-s3062-guard-act-2025",
@@ -2470,6 +2470,32 @@
   ],
   "news": [
     {
+      "id": "k12dive-magicschool-security-incident-2026-12-22",
+      "date": "2026-12-22",
+      "outlet": "K-12 Dive",
+      "headline": "MagicSchool AI's 'security incident' and what it means for ed tech ahead",
+      "summary": "MagicSchool AI, an AI platform used by schools, said an unauthorized actor accessed some of its systems; it briefly took parts of the platform offline and notified district partners, and says service is restored. The company has not yet said what data was affected while outside experts investigate.",
+      "url": "https://www.k12dive.com/news/magicschool-ais-security-incident-and-what-it-means-for-ed-tech-ahead/886631/",
+      "jurisdiction": "US",
+      "topics": [
+        "data_privacy",
+        "procurement"
+      ]
+    },
+    {
+      "id": "edweek-ets-ai-student-simulator-teachers-2026-12-22",
+      "date": "2026-12-22",
+      "outlet": "Education Week",
+      "headline": "This AI Chatbot Acts Like a Struggling 3rd Grader to Help Teachers Improve",
+      "summary": "ETS Research built a generative AI chatbot that plays a 3rd grader struggling with fractions so teachers can practice instruction. In a study of 28 educators, most found its responses grade-appropriate and mostly realistic, with some concerns about speed and how childlike it sounded.",
+      "url": "https://www.edweek.org/technology/this-ai-chatbot-acts-like-a-struggling-3rd-grader-to-help-teachers-improve/2026/12",
+      "jurisdiction": "US",
+      "topics": [
+        "teacher_training",
+        "chatbots"
+      ]
+    },
+    {
       "id": "chalkbeat-nyc-ai-policy-high-school-students-2026-12-21",
       "date": "2026-12-21",
       "outlet": "Chalkbeat New York",
@@ -2797,7 +2823,7 @@
       "funder": "New York State Education Department",
       "funder_type": "state",
       "jurisdiction": "NY",
-      "status": "open",
+      "status": "closed",
       "deadline": "2026-12-22",
       "amount": "$6 million awarded annually over a three-year cycle (statewide total)",
       "eligible": [
@@ -2809,7 +2835,7 @@
         "teacher_training"
       ],
       "summary": "Funds programs that provide professional development and support to K-8 teachers in computer science, engineering and/or educational technology, aligned to the NYS Computer Science and Digital Fluency Learning Standards. Rest-of-State districts with P-12 enrollment below 3,000 must apply as a consortium.",
-      "how_to_apply": "Submit the required documents through the online form linked on the NYSED RFP #138 page by December 22, 2026.",
+      "how_to_apply": "Applications were due December 22, 2026 through the online form linked on the NYSED RFP #138 page; check that page for award announcements or a future round.",
       "url": "https://www.nysed.gov/funding-opportunities/rfp-138-smart-start-20",
       "sources": [
         {
@@ -2824,7 +2850,7 @@
         }
       ],
       "added": "2026-12-17",
-      "updated": "2026-12-17"
+      "updated": "2026-12-23"
     },
     {
       "id": "nys-smart-schools-bond-act",
