@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "items": [
     {
       "id": "ny-phone-free-schools-law",
@@ -1327,14 +1327,14 @@
       ],
       "summary": "The FTC amended the COPPA Rule, which governs collection of personal information from children under 13 by websites and online services, including ed tech. The amendments include new requirements such as separate parental consent for disclosing children's data to third parties and a written information security program, with most provisions requiring compliance by 2026-04-22. In February 2026 the FTC issued a policy statement limiting enforcement when general-audience services collect data solely to verify a user's age, under conditions.",
       "why_it_matters": "Ed tech vendors serving children under 13 must meet the updated rule, which affects district vendor reviews and data agreements.",
-      "what_to_watch": "Court approval of the FTC's December 2026 COPPA settlement with Google over Gemini, and further enforcement under the amended rule.",
+      "what_to_watch": "Court approval of the FTC's December 2026 COPPA settlement with Google over Gemini, the FTC's COPPA lawsuit against Roblox in federal court in Utah, and further enforcement under the amended rule.",
       "how_to_engage": [
         "Ask ed tech vendors to confirm compliance with the amended COPPA Rule",
         "Report suspected violations to the FTC"
       ],
       "dates": {
         "introduced": "2025-04-22",
-        "last_action": "2026-04-22",
+        "last_action": "2026-12-22",
         "effective": "2025-06-23"
       },
       "timeline": [
@@ -1357,6 +1357,10 @@
         {
           "date": "2026-12-16",
           "text": "FTC announces a proposed $1 billion COPPA settlement with Google over Gemini and children's accounts."
+        },
+        {
+          "date": "2026-12-22",
+          "text": "FTC, Pennsylvania and Utah sue Roblox, alleging COPPA violations and deceptive safety claims; FTC also warns four unnamed child-directed app and website operators about COPPA notice and data retention requirements."
         }
       ],
       "sources": [
@@ -1370,10 +1374,22 @@
           "title": "FTC prioritizes COPPA enforcement as new compliance obligations take effect",
           "publisher": "Davis Polk",
           "url": "https://www.davispolk.com/insights/client-update/ftc-prioritizes-coppa-enforcement-new-compliance-obligations-take-effect"
+        },
+        {
+          "title": "FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children's Privacy",
+          "publisher": "Federal Trade Commission",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "FTC Warns Four Companies About Compliance with Children's Privacy Law",
+          "publisher": "Federal Trade Commission",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law",
+          "date": "2026-12-22"
         }
       ],
       "added": "2026-12-17",
-      "updated": "2026-12-17"
+      "updated": "2026-12-24"
     },
     {
       "id": "us-ftc-6b-ai-companions-2025",
@@ -1547,7 +1563,7 @@
       "bill_number": "S. 6019",
       "session": "2025-2026",
       "status": "passed_both",
-      "status_note": "Passed the Senate by unanimous consent and the House 423-0 on 2026-12-16, and was presented to the President on 2026-12-18; no signing had been recorded on Congress.gov as of 2026-12-23.",
+      "status_note": "Passed the Senate by unanimous consent and the House 423-0 on 2026-12-16, and was presented to the President on 2026-12-18; no signing had been recorded on Congress.gov as of 2026-12-24.",
       "topics": [
         "online_safety"
       ],
@@ -1601,7 +1617,7 @@
         }
       ],
       "added": "2026-12-21",
-      "updated": "2026-12-23"
+      "updated": "2026-12-24"
     },
     {
       "id": "us-s3062-guard-act-2025",
@@ -2470,6 +2486,19 @@
   ],
   "news": [
     {
+      "id": "ftc-states-sue-roblox-coppa-2026-12-22",
+      "date": "2026-12-22",
+      "outlet": "Federal Trade Commission",
+      "headline": "FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children's Privacy",
+      "summary": "The FTC, Pennsylvania and Utah sued Roblox and its CEO in federal court in Utah, alleging the gaming platform violated the children's privacy law COPPA and misled parents about chat filtering and parental controls. The same day, the FTC warned four unnamed child-directed app and website operators about COPPA compliance.",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+      "jurisdiction": "US",
+      "topics": [
+        "online_safety",
+        "data_privacy"
+      ]
+    },
+    {
       "id": "k12dive-magicschool-security-incident-2026-12-22",
       "date": "2026-12-22",
       "outlet": "K-12 Dive",
@@ -2493,6 +2522,30 @@
       "topics": [
         "teacher_training",
         "chatbots"
+      ]
+    },
+    {
+      "id": "ny-averys-law-72-hour-warrants-2026-12-21",
+      "date": "2026-12-21",
+      "outlet": "FingerLakes1.com",
+      "headline": "New York gives large social media platforms 72 hours to comply with search warrants",
+      "summary": "Gov. Kathy Hochul signed A8022A/S8217B, sponsored by Sen. Michelle Hinchey and Assemblymember Phil Steck, requiring online platforms with at least one million monthly users to respond to search warrants within 72 hours. The Attorney General can seek penalties against platforms that miss the deadlines.",
+      "url": "https://www.fingerlakes1.com/2026/12/21/new-york-gives-large-social-media-platforms-72-hours-to-comply-with-search-warrants/",
+      "jurisdiction": "NY",
+      "topics": [
+        "online_safety"
+      ]
+    },
+    {
+      "id": "ny-deepfake-provenance-training-data-laws-2026-12-21",
+      "date": "2026-12-21",
+      "outlet": "FingerLakes1.com",
+      "headline": "Hochul signs New York laws to help identify deepfakes and disclose AI training data",
+      "summary": "Gov. Hochul signed the Digital Content Provenance Act (S6954B/A6540E), which requires AI providers to embed identifying metadata in AI-generated content, and a second law (A6578B/S6955A) requiring generative AI developers to post summaries of their training data. The Governor's office did not say when the requirements take effect.",
+      "url": "https://www.fingerlakes1.com/2026/12/21/hochul-signs-new-york-laws-to-help-identify-deepfakes-and-disclose-ai-training-data/",
+      "jurisdiction": "NY",
+      "topics": [
+        "deepfakes"
       ]
     },
     {
