@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "items": [
     {
       "id": "ny-phone-free-schools-law",
@@ -470,7 +470,7 @@
         },
         {
           "date": "2027-01-25",
-          "text": "Act takes effect, 180 days after publication"
+          "text": "Act is scheduled to take effect, 180 days after publication"
         }
       ],
       "sources": [
@@ -492,7 +492,7 @@
         }
       ],
       "added": "2026-12-17",
-      "updated": "2026-12-17"
+      "updated": "2026-12-25"
     },
     {
       "id": "ny-s7892-ai-literacy-curriculum",
@@ -1157,7 +1157,7 @@
       "title": "Proposal to rename federal AI grant priority to 'Super Intelligence'",
       "official_name": "Proposed Priorities and Definitions - Secretary's Supplemental Priorities and Definitions (Docket ED-2026-OS-3169)",
       "status": "proposed",
-      "status_note": "Published 2026-11-05; the comment period closed 2026-12-07 according to the Federal Register record, and no final notice has been found as of 2026-12-18.",
+      "status_note": "Published 2026-11-05; the comment period closed 2026-12-07 according to the Federal Register record, and no final notice had been found as of 2026-12-25.",
       "topics": [
         "ai_guidance",
         "funding"
@@ -1206,7 +1206,7 @@
         }
       ],
       "added": "2026-12-17",
-      "updated": "2026-12-17"
+      "updated": "2026-12-25"
     },
     {
       "id": "us-ed-edtech-screentime-dcl-2026",
@@ -1563,13 +1563,13 @@
       "bill_number": "S. 6019",
       "session": "2025-2026",
       "status": "passed_both",
-      "status_note": "Passed the Senate by unanimous consent and the House 423-0 on 2026-12-16, and was presented to the President on 2026-12-18; no signing had been recorded on Congress.gov as of 2026-12-24.",
+      "status_note": "Passed the Senate by unanimous consent and the House 423-0 on 2026-12-16, and was presented to the President on 2026-12-18; the GovInfo bill status record still listed presentment as the latest action as of 2026-12-25, with no signing recorded.",
       "topics": [
         "online_safety"
       ],
       "summary": "The bill combines three Senate Judiciary Committee bills led by Sens. Chuck Grassley and Dick Durbin: the SAFE Act, the ECCHO Act and the Stop Sextortion Act. It creates federal crimes for threatening to distribute child sexual abuse material to extort a minor (sextortion) and for coercing children to harm themselves or others online, and strengthens federal sentencing for child sexual abuse material offenses. It is named for an Ohio teenager who died by suicide in 2022 after being targeted by sextortion.",
       "why_it_matters": "Sextortion schemes often target middle and high school students; the bill gives federal prosecutors new charges to use against people who exploit minors online.",
-      "what_to_watch": "Whether the President signs the bill into law.",
+      "what_to_watch": "Whether the President signs the bill into law; the signing and public law number will appear in the official bill status record.",
       "how_to_engage": [
         "Follow S. 6019 on Congress.gov for the signing and public law number"
       ],
@@ -1610,14 +1610,13 @@
           "date": "2026-12-17"
         },
         {
-          "title": "James T. Woods Act headed to President Trump's desk to be signed",
-          "publisher": "Cleveland 19 News",
-          "url": "https://www.cleveland19.com/2026/12/17/james-t-woods-act-headed-president-trumps-desk-be-signed/",
-          "date": "2026-12-16"
+          "title": "Bill status: S. 6019, James T. Woods Act",
+          "publisher": "GovInfo (U.S. Government Publishing Office)",
+          "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6019.xml"
         }
       ],
       "added": "2026-12-21",
-      "updated": "2026-12-24"
+      "updated": "2026-12-25"
     },
     {
       "id": "us-s3062-guard-act-2025",
@@ -2342,11 +2341,11 @@
         },
         {
           "date": "2027-01-01",
-          "text": "Age-assurance provisions take effect."
+          "text": "Age-assurance provisions are scheduled to take effect."
         },
         {
           "date": "2027-07-01",
-          "text": "Main operator duties take effect."
+          "text": "Main operator duties are scheduled to take effect."
         }
       ],
       "sources": [
@@ -2368,7 +2367,7 @@
         }
       ],
       "added": "2026-12-17",
-      "updated": "2026-12-17"
+      "updated": "2026-12-25"
     },
     {
       "id": "us-120th-congress-convenes-2027",

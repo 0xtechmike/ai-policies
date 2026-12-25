@@ -5,20 +5,41 @@
 <link>https://aiedpolicies.netlify.app/</link>
 <description>New and updated entries on AI and screen-time policy for schools, New York and federal first, plus top AI in education news.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 24 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Updated: Final SAFE for Kids Act rules on addictive feeds, age checks and parental consent (New York, Final)</title>
+<link>https://aiedpolicies.netlify.app/#/i/ny-safe-for-kids-act-rules</link>
+<guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/ny-safe-for-kids-act-rules@2026-12-25</guid>
+<pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+<description>Rule. Final rules released July 28, 2026 and published in the State Register July 29, 2026; the Act takes effect January 25, 2027. The rules define which platforms with addictive feeds must comply, based on time spent in feeds and user-count thresholds, and set standards for determining users' age and obtaining parental consent. At least one age assurance method must work without a government-issued ID. Violations can carry penalties of up to $5,000 each.</description>
+</item>
+<item>
+<title>Updated: Proposal to rename federal AI grant priority to 'Super Intelligence' (Federal, Proposed)</title>
+<link>https://aiedpolicies.netlify.app/#/i/us-ed-si-priorities-proposed-2026</link>
+<guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/us-ed-si-priorities-proposed-2026@2026-12-25</guid>
+<pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+<description>Rule. Published 2026-11-05; the comment period closed 2026-12-07 according to the Federal Register record, and no final notice had been found as of 2026-12-25. The proposal would amend four existing supplemental grant priority notices, including the April 2026 AI-in-education priority, to replace 'Artificial Intelligence' and 'AI' with 'Super Intelligence' and 'SI', and rename it 'Advancing Super Intelligence in Education'. It follows Executive Order 14434 (2026-09-29), which directs agencies to use the new terms in non-statutory documents and defines them by reference to the existing federal statutory definition of artificial intelligence.</description>
+</item>
+<item>
+<title>Updated: James T. Woods Act: federal crimes for sextortion and online coercion of minors (Federal, Passed both chambers)</title>
+<link>https://aiedpolicies.netlify.app/#/i/us-s6019-james-t-woods-act-2026</link>
+<guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/us-s6019-james-t-woods-act-2026@2026-12-25</guid>
+<pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+<description>Bill. Passed the Senate by unanimous consent and the House 423-0 on 2026-12-16, and was presented to the President on 2026-12-18; the GovInfo bill status record still listed presentment as the latest action as of 2026-12-25, with no signing recorded. The bill combines three Senate Judiciary Committee bills led by Sens. Chuck Grassley and Dick Durbin: the SAFE Act, the ECCHO Act and the Stop Sextortion Act. It creates federal crimes for threatening to distribute child sexual abuse material to extort a minor (sextortion) and for coercing children to harm themselves or others online, and strengthens federal sentencing for child sexual abuse material offenses. It is named for an Ohio teenager who died by suicide in 2022 after being targeted by sextortion.</description>
+</item>
+<item>
+<title>Updated: California 'Adam's Law' on companion chatbots and children (CA, Signed into law)</title>
+<link>https://aiedpolicies.netlify.app/#/i/ca-sb1119-adams-law-2026</link>
+<guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/ca-sb1119-adams-law-2026@2026-12-25</guid>
+<pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+<description>Bill. Signed 2026-09-10; age-assurance provisions take effect 2027-01-01 and main operator duties 2027-07-01. The law builds on California's 2025 companion chatbot law (SB 243, in effect since 2026-01-01) by requiring operators either to determine users' ages or apply minor protections to all users. It requires risk assessments, crisis protocols and protective defaults for minors, with independent child-safety audits for larger operators starting 2029. It allows enforcement by the Attorney General, public prosecutors and private lawsuits.</description>
+</item>
 <item>
 <title>Updated: Updated children's online privacy (COPPA) rule now fully in force (Federal, In effect)</title>
 <link>https://aiedpolicies.netlify.app/#/i/us-ftc-coppa-rule-2025</link>
 <guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/us-ftc-coppa-rule-2025@2026-12-24</guid>
 <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
 <description>Rule. Effective 2025-06-23; the general compliance deadline of 2026-04-22 has passed. The FTC amended the COPPA Rule, which governs collection of personal information from children under 13 by websites and online services, including ed tech. The amendments include new requirements such as separate parental consent for disclosing children's data to third parties and a written information security program, with most provisions requiring compliance by 2026-04-22. In February 2026 the FTC issued a policy statement limiting enforcement when general-audience services collect data solely to verify a user's age, under conditions.</description>
-</item>
-<item>
-<title>Updated: James T. Woods Act: federal crimes for sextortion and online coercion of minors (Federal, Passed both chambers)</title>
-<link>https://aiedpolicies.netlify.app/#/i/us-s6019-james-t-woods-act-2026</link>
-<guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/us-s6019-james-t-woods-act-2026@2026-12-24</guid>
-<pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
-<description>Bill. Passed the Senate by unanimous consent and the House 423-0 on 2026-12-16, and was presented to the President on 2026-12-18; no signing had been recorded on Congress.gov as of 2026-12-24. The bill combines three Senate Judiciary Committee bills led by Sens. Chuck Grassley and Dick Durbin: the SAFE Act, the ECCHO Act and the Stop Sextortion Act. It creates federal crimes for threatening to distribute child sexual abuse material to extort a minor (sextortion) and for coercing children to harm themselves or others online, and strengthens federal sentencing for child sexual abuse material offenses. It is named for an Ohio teenager who died by suicide in 2022 after being targeted by sextortion.</description>
 </item>
 <item>
 <title>Updated: Let schools use Title IV-A funds for AI instruction (Federal, In committee)</title>
@@ -182,13 +203,6 @@
 <description>Bill. Introduced by the Senate Education Committee chair in late July 2026; no committee action reported, and the bill would need to be reintroduced in 2027. The bill would require every school district, charter school and BOCES to adopt a written policy prohibiting AI-enabled humanoid robots from instructional roles. Robots could still be used in robotics, engineering, computer science and AI courses, demonstrations, research and non-instructional tasks. A related Assembly proposal (A11662, at the request of Assemblymember Yudelka Tapia) would bar AI systems or humanoid robots from serving as a primary instructor and restrict collection of biometric and personally identifiable student data by AI systems.</description>
 </item>
 <item>
-<title>New: Final SAFE for Kids Act rules on addictive feeds, age checks and parental consent (New York, Final)</title>
-<link>https://aiedpolicies.netlify.app/#/i/ny-safe-for-kids-act-rules</link>
-<guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/ny-safe-for-kids-act-rules@2026-12-17</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<description>Rule. Final rules released July 28, 2026 and published in the State Register July 29, 2026; the Act takes effect January 25, 2027. The rules define which platforms with addictive feeds must comply, based on time spent in feeds and user-count thresholds, and set standards for determining users' age and obtaining parental consent. At least one age assurance method must work without a government-issued ID. Violations can carry penalties of up to $5,000 each.</description>
-</item>
-<item>
 <title>New: Commissioner recommendations on AI literacy in the K-12 curriculum (New York, In committee)</title>
 <link>https://aiedpolicies.netlify.app/#/i/ny-s7892-ai-literacy-curriculum</link>
 <guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/ny-s7892-ai-literacy-curriculum@2026-12-17</guid>
@@ -266,25 +280,11 @@
 <description>Rule. Final notice published 2026-04-13; a separate proposal published 2026-11-05 would rename it to refer to 'Super Intelligence'. The Education Department finalized a supplemental priority and definitions it can use in discretionary grant competitions to favor projects on AI literacy, AI in teaching and learning, and educator training on AI. The Secretary can use the whole priority or parts of it in any competition. In response to more than 300 public comments, the final version added language supporting universal design for learning.</description>
 </item>
 <item>
-<title>New: Proposal to rename federal AI grant priority to 'Super Intelligence' (Federal, Proposed)</title>
-<link>https://aiedpolicies.netlify.app/#/i/us-ed-si-priorities-proposed-2026</link>
-<guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/us-ed-si-priorities-proposed-2026@2026-12-17</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<description>Rule. Published 2026-11-05; the comment period closed 2026-12-07 according to the Federal Register record, and no final notice has been found as of 2026-12-18. The proposal would amend four existing supplemental grant priority notices, including the April 2026 AI-in-education priority, to replace 'Artificial Intelligence' and 'AI' with 'Super Intelligence' and 'SI', and rename it 'Advancing Super Intelligence in Education'. It follows Executive Order 14434 (2026-09-29), which directs agencies to use the new terms in non-statutory documents and defines them by reference to the existing federal statutory definition of artificial intelligence.</description>
-</item>
-<item>
 <title>New: Education Dept. guidance on ed tech and screen time in schools (Federal, In effect)</title>
 <link>https://aiedpolicies.netlify.app/#/i/us-ed-edtech-screentime-dcl-2026</link>
 <guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/us-ed-edtech-screentime-dcl-2026@2026-12-17</guid>
 <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
 <description>Guidance. Issued 2026-08-20 as non-binding guidance. The letter asks states and districts to judge education technology by evidence of learning outcomes and instructional value rather than by screen time alone, and to look for evidence of effectiveness when buying or renewing products. It asks vendors to publish independent evaluations of their products' impact where feasible. It extends the principles of the July 2025 AI letter to education technology generally and sets no screen-time limits.</description>
-</item>
-<item>
-<title>New: FTC study of AI companion chatbots and their effects on kids (Federal, In effect)</title>
-<link>https://aiedpolicies.netlify.app/#/i/us-ftc-6b-ai-companions-2025</link>
-<guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/us-ftc-6b-ai-companions-2025@2026-12-17</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<description>Executive action. Orders issued 2025-09-11; no FTC staff report had been published as of the latest sources found. The FTC voted 3-0 to order seven companies (Alphabet, Character Technologies, Instagram, Meta Platforms, OpenAI, Snap and xAI) to provide information on how their AI companion chatbots are tested, monitored and monetized. The study focuses on effects on children and teens, what companies do to limit harms, and COPPA compliance. A 6(b) study is a fact-finding inquiry, not an enforcement action.</description>
 </item>
 </channel>
 </rss>
