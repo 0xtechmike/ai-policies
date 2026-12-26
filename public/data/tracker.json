@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "items": [
     {
       "id": "ny-phone-free-schools-law",
@@ -1563,13 +1563,13 @@
       "bill_number": "S. 6019",
       "session": "2025-2026",
       "status": "passed_both",
-      "status_note": "Passed the Senate by unanimous consent and the House 423-0 on 2026-12-16, and was presented to the President on 2026-12-18; the GovInfo bill status record still listed presentment as the latest action as of 2026-12-25, with no signing recorded.",
+      "status_note": "Passed the Senate by unanimous consent and the House 423-0 on 2026-12-16, and was presented to the President on 2026-12-18; the official Congress.gov record gathered 2026-12-26 still lists presentment as the latest action, with no signing recorded.",
       "topics": [
         "online_safety"
       ],
       "summary": "The bill combines three Senate Judiciary Committee bills led by Sens. Chuck Grassley and Dick Durbin: the SAFE Act, the ECCHO Act and the Stop Sextortion Act. It creates federal crimes for threatening to distribute child sexual abuse material to extort a minor (sextortion) and for coercing children to harm themselves or others online, and strengthens federal sentencing for child sexual abuse material offenses. It is named for an Ohio teenager who died by suicide in 2022 after being targeted by sextortion.",
       "why_it_matters": "Sextortion schemes often target middle and high school students; the bill gives federal prosecutors new charges to use against people who exploit minors online.",
-      "what_to_watch": "Whether the President signs the bill into law; the signing and public law number will appear in the official bill status record.",
+      "what_to_watch": "Whether the President signs the bill; the signing and public law number will appear in the official bill status record.",
       "how_to_engage": [
         "Follow S. 6019 on Congress.gov for the signing and public law number"
       ],
@@ -1616,7 +1616,7 @@
         }
       ],
       "added": "2026-12-21",
-      "updated": "2026-12-25"
+      "updated": "2026-12-26"
     },
     {
       "id": "us-s3062-guard-act-2025",
@@ -1920,7 +1920,7 @@
       "bill_number": "H.R. 5584",
       "session": "2025-2026",
       "status": "passed_one_chamber",
-      "status_note": "Passed the House by voice vote on 2026-12-14 and referred to the Senate Commerce Committee on 2026-12-15; the 119th Congress ends 2027-01-03.",
+      "status_note": "Passed the House by voice vote on 2026-12-14 and referred to the Senate Commerce Committee on 2026-12-15; no further action is recorded, and the bill expires when the 119th Congress ends on 2027-01-03.",
       "topics": [
         "ai_literacy",
         "teacher_training",
@@ -1979,7 +1979,7 @@
         }
       ],
       "added": "2026-12-17",
-      "updated": "2026-12-17"
+      "updated": "2026-12-26"
     },
     {
       "id": "us-s5171-ai-toy-safety-act-2026",
@@ -1990,7 +1990,7 @@
       "bill_number": "S. 5171",
       "session": "2025-2026",
       "status": "passed_one_chamber",
-      "status_note": "Passed the Senate with an amendment by unanimous consent on 2026-12-10 and held at the desk in the House on 2026-12-11; the 119th Congress ends 2027-01-03.",
+      "status_note": "Passed the Senate with an amendment by unanimous consent on 2026-12-10 and held at the desk in the House on 2026-12-11; the House ended its 119th Congress work on 2026-12-21 without acting on it.",
       "topics": [
         "chatbots",
         "online_safety",
@@ -1998,7 +1998,7 @@
       ],
       "summary": "The bill would have the National Academies of Sciences, Engineering, and Medicine study the risks AI-enabled toys pose to children's physical, mental, emotional and social safety and well-being. It would also require the Federal Trade Commission and the Consumer Product Safety Commission to give Congress a coordinated action plan on AI-enabled toys. It does not itself ban or regulate the sale of such toys.",
       "why_it_matters": "It would produce the first federal research and plan on AI chatbot toys marketed to young children, an issue New York addressed in November 2026 with a five-year state moratorium.",
-      "what_to_watch": "Whether the House passes the bill before the 119th Congress ends on 2027-01-03; otherwise it expires and would need to be reintroduced.",
+      "what_to_watch": "The House finished its work for the 119th Congress on 2026-12-21 without taking up the bill, so it will expire on 2027-01-03; watch for reintroduction in the 120th Congress.",
       "how_to_engage": [
         "Contact your U.S. representative",
         "Read the bill text and status on GovInfo"
@@ -2057,10 +2057,16 @@
           "publisher": "Office of Sen. Tammy Duckworth",
           "url": "https://www.duckworth.senate.gov/news/press-releases/duckworth-murkowski-bipartisan-bill-to-protect-children-from-dangers-of-ai-toys-passes-committee",
           "date": "2026-08-05"
+        },
+        {
+          "title": "House members cast final votes of Trump's GOP majority",
+          "publisher": "Roll Call",
+          "url": "https://rollcall.com/2026/12/22/house-members-cast-final-votes-of-trumps-gop-majority",
+          "date": "2026-12-22"
         }
       ],
       "added": "2026-12-18",
-      "updated": "2026-12-18"
+      "updated": "2026-12-26"
     },
     {
       "id": "us-hr8747-k12-ai-literacy-readiness-2026",
@@ -2071,7 +2077,7 @@
       "bill_number": "H.R. 8747",
       "session": "2025-2026",
       "status": "in_committee",
-      "status_note": "Reported, as amended, by the House Education and Workforce Committee on 2026-12-21 (H. Rept. 119-944) and placed on the Union Calendar; no House floor vote is scheduled, and the 119th Congress ends 2027-01-03.",
+      "status_note": "Reported, as amended, by the House Education and Workforce Committee on 2026-12-21 (H. Rept. 119-944) and placed on the Union Calendar; the House ended its 119th Congress work on 2026-12-21 without a floor vote, so the bill expires on 2027-01-03.",
       "topics": [
         "ai_literacy",
         "funding",
@@ -2130,10 +2136,16 @@
           "publisher": "House Committee on Education and the Workforce",
           "url": "https://edworkforce.house.gov/calendar/eventsingle.aspx?EventID=413581",
           "date": "2026-07-21"
+        },
+        {
+          "title": "House members cast final votes of Trump's GOP majority",
+          "publisher": "Roll Call",
+          "url": "https://rollcall.com/2026/12/22/house-members-cast-final-votes-of-trumps-gop-majority",
+          "date": "2026-12-22"
         }
       ],
       "added": "2026-12-17",
-      "updated": "2026-12-22"
+      "updated": "2026-12-26"
     },
     {
       "id": "us-hr1275-focus-on-learning-act-2025",
@@ -2376,7 +2388,7 @@
       "title": "120th Congress begins; unfinished federal bills expire",
       "official_name": "Convening of the 120th Congress",
       "status": "scheduled",
-      "status_note": "The 120th Congress convenes at noon on January 3, 2027. Federal bills from the 119th Congress that have not become law expire and must be reintroduced.",
+      "status_note": "The 120th Congress convenes at noon on January 3, 2027. The House finished its work for the 119th Congress on December 21, 2026, so federal bills that have not passed both chambers will expire and must be reintroduced.",
       "topics": [
         "ai_guidance",
         "online_safety",
@@ -2398,6 +2410,10 @@
       },
       "timeline": [
         {
+          "date": "2026-12-21",
+          "text": "The House casts its final votes of the 119th Congress, and the Speaker declares the rest of the Congress a district work period."
+        },
+        {
           "date": "2027-01-03",
           "text": "The 120th Congress is scheduled to convene."
         }
@@ -2409,13 +2425,19 @@
           "url": "https://www.senate.gov/legislative/2027_schedule.htm"
         },
         {
+          "title": "House members cast final votes of Trump's GOP majority",
+          "publisher": "Roll Call",
+          "url": "https://rollcall.com/2026/12/22/house-members-cast-final-votes-of-trumps-gop-majority",
+          "date": "2026-12-22"
+        },
+        {
           "title": "The CLARITY Act's clock runs out Jan. 3: what to track next",
           "publisher": "Quorum",
           "url": "https://www.quorum.us/policy-pulse/the-clarity-acts-clock-runs-out-jan-3-what-to-track-next/"
         }
       ],
       "added": "2026-12-17",
-      "updated": "2026-12-17"
+      "updated": "2026-12-26"
     },
     {
       "id": "ma-s3315-student-learning-mental-health-2026",
@@ -2637,6 +2659,19 @@
         "chatbots",
         "data_privacy",
         "online_safety"
+      ]
+    },
+    {
+      "id": "tn-ai-advisory-council-2026-report-classroom-pilot",
+      "date": "2026-12-17",
+      "outlet": "Tennessee Department of Finance and Administration",
+      "headline": "Tennessee AI Advisory Council Releases 2026 Annual Report and Action Plan, \"Ideas into Action\"",
+      "summary": "Tennessee's AI Advisory Council released its 2026 report. It asks lawmakers to consider a voluntary pilot of AI-enabled personalized instruction in about 20 schools starting in 2027-28, with parental consent and independent evaluation. The recommendations are not mandates and would need legislative authorization and funding.",
+      "url": "https://www.tn.gov/finance/news/2026/12/17/tennessee-ai-advisory-council-releases-2026-annual-report-and-action-plan---ideas-into-action-.html",
+      "jurisdiction": "TN",
+      "topics": [
+        "ai_guidance",
+        "funding"
       ]
     },
     {
