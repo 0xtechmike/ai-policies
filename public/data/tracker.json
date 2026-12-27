@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "items": [
     {
       "id": "ny-phone-free-schools-law",
@@ -1563,7 +1563,7 @@
       "bill_number": "S. 6019",
       "session": "2025-2026",
       "status": "passed_both",
-      "status_note": "Passed the Senate by unanimous consent and the House 423-0 on 2026-12-16, and was presented to the President on 2026-12-18; the official Congress.gov record gathered 2026-12-26 still lists presentment as the latest action, with no signing recorded.",
+      "status_note": "Passed the Senate by unanimous consent and the House 423-0 on 2026-12-16, and was presented to the President on 2026-12-18; the official bill status record checked 2026-12-27 still lists presentment as the latest action, with no signing recorded.",
       "topics": [
         "online_safety"
       ],
@@ -1616,7 +1616,7 @@
         }
       ],
       "added": "2026-12-21",
-      "updated": "2026-12-26"
+      "updated": "2026-12-27"
     },
     {
       "id": "us-s3062-guard-act-2025",
@@ -2506,6 +2506,19 @@
     }
   ],
   "news": [
+    {
+      "id": "spokesman-wa-parent-sues-google-gemini-student-data-2026-12-24",
+      "date": "2026-12-24",
+      "outlet": "The Spokesman-Review",
+      "headline": "WA parent sues Google over Gemini AI chatbot collecting student data",
+      "summary": "A Washington parent filed a proposed class action in the U.S. District Court for the Western District of Washington on December 18, alleging Google collected students' personal data through Gemini and other school products without notifying parents or getting their consent. The suit seeks damages under state law, a parental-consent requirement and deletion of the data; Google did not comment.",
+      "url": "https://www.spokesman.com/stories/2026/dec/24/wa-parent-sues-google-over-gemini-ai-chatbot-colle/",
+      "jurisdiction": "WA",
+      "topics": [
+        "data_privacy",
+        "chatbots"
+      ]
+    },
     {
       "id": "ftc-states-sue-roblox-coppa-2026-12-22",
       "date": "2026-12-22",
