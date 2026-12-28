@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "items": [
     {
       "id": "ny-phone-free-schools-law",
@@ -634,6 +634,10 @@
         {
           "date": "2026-12-01",
           "text": "NYSED officials tell Assembly hearing guidance is still being developed and that local districts are best positioned to choose tools"
+        },
+        {
+          "date": "2026-12-11",
+          "text": "At a NYSUT educator roundtable in Plattsburgh, Regent Roger Catani says the Board of Regents expects to continue its AI discussions in January"
         }
       ],
       "sources": [
@@ -651,10 +655,16 @@
           "title": "NY doesn't have a statewide policy for AI in schools. Should it?",
           "publisher": "Times Union",
           "url": "https://www.timesunion.com/capitol/article/ny-lawmakers-weigh-statewide-ai-rules-new-york-22558577.php"
+        },
+        {
+          "title": "New York Educators Roundtable Raises Alarms About AI",
+          "publisher": "GovTech (from the Press-Republican)",
+          "url": "https://www.govtech.com/education/k-12/new-york-educators-roundtable-raises-alarms-about-ai",
+          "date": "2026-12-23"
         }
       ],
       "added": "2026-12-17",
-      "updated": "2026-12-17"
+      "updated": "2026-12-28"
     },
     {
       "id": "ny-assembly-hearing-ai-k12-2026-12-01",
@@ -827,7 +837,7 @@
       ],
       "summary": "The Board of Regents sets state education policy and would need to approve any statewide AI guidance for schools. Meetings are open to the public and webcast.",
       "why_it_matters": "Any NYSED AI guidance or related policy item would come before the Regents at a meeting like this one.",
-      "what_to_watch": "Whether the posted agenda includes an AI-related item.",
+      "what_to_watch": "Whether the posted agenda includes an AI-related item; a Regent said on December 11, 2026 that the Board expects to continue its AI discussions in January.",
       "how_to_engage": [
         "Check the agenda and webcast at regents.nysed.gov",
         "Contact your Regent before the meeting"
@@ -854,10 +864,16 @@
           "title": "Meetings",
           "publisher": "New York State Board of Regents",
           "url": "https://www.regents.nysed.gov/meetings"
+        },
+        {
+          "title": "New York Educators Roundtable Raises Alarms About AI",
+          "publisher": "GovTech (from the Press-Republican)",
+          "url": "https://www.govtech.com/education/k-12/new-york-educators-roundtable-raises-alarms-about-ai",
+          "date": "2026-12-23"
         }
       ],
       "added": "2026-12-17",
-      "updated": "2026-12-17"
+      "updated": "2026-12-28"
     },
     {
       "id": "ny-state-of-the-state-2027",
@@ -1562,16 +1578,17 @@
       "official_name": "S. 6019, James T. Woods Act",
       "bill_number": "S. 6019",
       "session": "2025-2026",
-      "status": "passed_both",
-      "status_note": "Passed the Senate by unanimous consent and the House 423-0 on 2026-12-16, and was presented to the President on 2026-12-18; the official bill status record checked 2026-12-27 still lists presentment as the latest action, with no signing recorded.",
+      "status": "signed",
+      "status_note": "A White House fact sheet dated 2026-12-28 says the President signed the James T. Woods Act in December 2026; the exact signing date and public law number were not yet in the official bill status record, whose latest recorded action is presentment to the President on 2026-12-18.",
       "topics": [
         "online_safety"
       ],
       "summary": "The bill combines three Senate Judiciary Committee bills led by Sens. Chuck Grassley and Dick Durbin: the SAFE Act, the ECCHO Act and the Stop Sextortion Act. It creates federal crimes for threatening to distribute child sexual abuse material to extort a minor (sextortion) and for coercing children to harm themselves or others online, and strengthens federal sentencing for child sexual abuse material offenses. It is named for an Ohio teenager who died by suicide in 2022 after being targeted by sextortion.",
       "why_it_matters": "Sextortion schemes often target middle and high school students; the bill gives federal prosecutors new charges to use against people who exploit minors online.",
-      "what_to_watch": "Whether the President signs the bill; the signing and public law number will appear in the official bill status record.",
+      "what_to_watch": "The official signing date and public law number in the bill status record, and the U.S. Sentencing Commission's required update to sentencing guidelines.",
       "how_to_engage": [
-        "Follow S. 6019 on Congress.gov for the signing and public law number"
+        "Follow S. 6019 on Congress.gov for the public law number and enacted text",
+        "Share federal sextortion reporting resources with families through school communications"
       ],
       "committee": "Senate Judiciary",
       "dates": {
@@ -1589,6 +1606,10 @@
         {
           "date": "2026-12-18",
           "text": "Bill presented to the President."
+        },
+        {
+          "date": "2026-12-28",
+          "text": "White House fact sheet states the President signed the James T. Woods Act in December 2026; the signing date is not given."
         }
       ],
       "sources": [
@@ -1604,10 +1625,10 @@
           "url": "https://www.judiciary.senate.gov/press/rep/releases/senate-judiciary-committee-advances-landmark-online-child-safety-package"
         },
         {
-          "title": "James T. Woods Act passes House with no opposing votes",
-          "publisher": "Legis1",
-          "url": "https://legis1.com/news/james-t-woods-act-house-passes-with-no-opposing",
-          "date": "2026-12-17"
+          "title": "Fact Sheet: President Donald J. Trump Signs Kayleigh's Law",
+          "publisher": "The White House",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-kayleighs-law/",
+          "date": "2026-12-28"
         },
         {
           "title": "Bill status: S. 6019, James T. Woods Act",
@@ -1616,7 +1637,7 @@
         }
       ],
       "added": "2026-12-21",
-      "updated": "2026-12-27"
+      "updated": "2026-12-28"
     },
     {
       "id": "us-s3062-guard-act-2025",
@@ -2517,6 +2538,20 @@
       "topics": [
         "data_privacy",
         "chatbots"
+      ]
+    },
+    {
+      "id": "govtech-ny-nysut-roundtable-ai-plattsburgh-2026-12-23",
+      "date": "2026-12-23",
+      "outlet": "GovTech (from the Press-Republican)",
+      "headline": "New York Educators Roundtable Raises Alarms About AI",
+      "summary": "About 30 North Country educators met with Assemblymember Michael Cashman and Regent Roger Catani at a NYSUT roundtable in Plattsburgh on December 11 to discuss AI, chatbots and screen time in schools. Catani said the Regents expect to continue AI discussions in January, and Sen. Dan Stec said the input will inform his Education Committee work in the 2027 session.",
+      "url": "https://www.govtech.com/education/k-12/new-york-educators-roundtable-raises-alarms-about-ai",
+      "jurisdiction": "NY",
+      "topics": [
+        "ai_guidance",
+        "chatbots",
+        "phones_screen_time"
       ]
     },
     {
