@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "items": [
     {
       "id": "ny-phone-free-schools-law",
@@ -2527,6 +2527,19 @@
     }
   ],
   "news": [
+    {
+      "id": "news-2026-12-28-phone-bans-cyberbullying-principals",
+      "date": "2026-12-28",
+      "outlet": "HealthDay (via U.S. News & World Report)",
+      "headline": "School Phone Bans Help Curb Cyberbullying And Boost Mental Health, Principals Say",
+      "summary": "A RAND study in JAMA Network Open surveyed 406 public middle and high school leaders; 64% at schools with phone restrictions reported less cyberbullying during school hours. Leaders at schools with all-day bans were more likely to report gains in engagement, mood and socializing.",
+      "url": "https://usnews.com/news/health-news/articles/2026-12-28/school-phone-bans-help-curb-cyberbullying-and-boost-mental-health-principals-say",
+      "jurisdiction": "US",
+      "topics": [
+        "phones_screen_time",
+        "online_safety"
+      ]
+    },
     {
       "id": "spokesman-wa-parent-sues-google-gemini-student-data-2026-12-24",
       "date": "2026-12-24",
