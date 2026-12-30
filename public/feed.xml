@@ -5,7 +5,35 @@
 <link>https://aiedpolicies.netlify.app/</link>
 <description>New and updated entries on AI and screen-time policy for schools, New York and federal first, plus top AI in education news.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 29 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>New: Florida statewide rules on AI instructional tools in K-12 schools (FL, Final)</title>
+<link>https://aiedpolicies.netlify.app/#/i/fl-sboe-k12-ai-rules-2026</link>
+<guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/fl-sboe-k12-ai-rules-2026@2026-12-30</guid>
+<pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
+<description>Rule. Approved unanimously by the State Board of Education on September 16, 2026; public and charter schools must adopt and implement policies by July 1, 2027. The rules require Florida public and charter schools to notify parents when an AI instructional tool is approved, let parents decide whether their child interacts directly with it, and offer a comparable non-AI alternative. Schools may not adopt AI tools designed to meet students' social or emotional needs or to simulate friendship or companionship, and tools may not sell, profile or commercially exploit student data to train commercial AI models. Schools must keep records of student interactions with AI tools for at least 30 days and publish a list of approved tools and their AI policies.</description>
+</item>
+<item>
+<title>New: California law defining public school staff as human beings, not AI (CA, Signed into law)</title>
+<link>https://aiedpolicies.netlify.app/#/i/ca-ab2148-human-school-staff-2026</link>
+<guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/ca-ab2148-human-school-staff-2026@2026-12-30</guid>
+<pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
+<description>Bill. LegiScan lists AB 2148 as Chapter 45 with a last action on June 30, 2026; EdSource reports it takes effect January 1, 2027. The law defines public school employees, and contractors performing services in public schools, as natural persons for purposes of the Education Code, covering roles such as teachers, principals, counselors, school nurses and school psychologists. A Senate analysis describes it as affirming that interactions between students and school personnel are carried out by human beings rather than AI systems. It does not ban classroom use of AI tools.</description>
+</item>
+<item>
+<title>News: New state laws establish guardrails on K-12 student AI and technology use (KPBS)</title>
+<link>https://www.kpbs.org/news/education/2026/12/29/new-state-laws-establish-guardrails-on-k-12-student-ai-and-technology-use</link>
+<guid isPermaLink="false">https://www.kpbs.org/news/education/2026/12/29/new-state-laws-establish-guardrails-on-k-12-student-ai-and-technology-use</guid>
+<pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+<description>KPBS reviewed three California laws signed in 2026: AB 2148, defining school staff as human rather than AI; SB 1128, which bars schools from requiring TK and kindergarten students to take school devices home starting in 2027-28; and SB 1119 (Adam's Law) on companion chatbot safety for children.</description>
+</item>
+<item>
+<title>News: Educational AI Apps Linked to Lower Teen Cognitive Scores (Mental Health Daily)</title>
+<link>https://mentalhealthdaily.com/2026/12/29/educational-ai-chatbot-apps-teen-cognition-abcd-study/</link>
+<guid isPermaLink="false">https://mentalhealthdaily.com/2026/12/29/educational-ai-chatbot-apps-teen-cognition-abcd-study/</guid>
+<pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+<description>A BMC Medicine study of 780 teens in the ABCD Study, using passive smartphone data, found that users of educational AI chatbot apps scored lower on cognitive tests, while general-purpose and companion chatbot users showed no significant difference. The authors' cross-sectional design cannot show whether the apps caused the gap.</description>
+</item>
 <item>
 <title>Updated: NYSED statewide AI guidance for schools (in development) (New York, Proposed)</title>
 <link>https://aiedpolicies.netlify.app/#/i/ny-nysed-ai-guidance-development</link>
@@ -257,34 +285,6 @@
 <guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/ny-s7892-ai-literacy-curriculum@2026-12-17</guid>
 <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
 <description>Bill. Last recorded action was a referral to the Senate Education Committee on January 7, 2026; the Assembly version is in the Assembly Education Committee. The bill would direct the Commissioner of Education to recommend to the Board of Regents whether to add AI literacy instruction at the elementary, junior high and senior high levels, within 180 days. The Regents would vote on the recommendation within 60 days and adopt guidelines if the curriculum is adopted.</description>
-</item>
-<item>
-<title>New: Add AI deepfakes of a person's likeness or voice to school cyberbullying law (New York, In committee)</title>
-<link>https://aiedpolicies.netlify.app/#/i/ny-s10049-dasa-ai-likeness</link>
-<guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/ny-s10049-dasa-ai-likeness@2026-12-17</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<description>Bill. Introduced April 24, 2026; LegiScan shows a last action on May 28, 2026 (referral to Education) and does not show enactment. The bill would add intentionally using AI to mimic or alter a person's likeness or voice without consent to the definition of cyberbullying under the Dignity for All Students Act (DASA).</description>
-</item>
-<item>
-<title>New: Assembly public hearing on Artificial Intelligence in K-12 Education (New York, Held)</title>
-<link>https://aiedpolicies.netlify.app/#/i/ny-assembly-hearing-ai-k12-2026-12-01</link>
-<guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/ny-assembly-hearing-ai-k12-2026-12-01@2026-12-17</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<description>Event. Held December 1, 2026 in Albany; a recording is listed in the Assembly hearing archive. Three Assembly committees chaired by Assemblymembers Michael Benedetto, Steven Otis and Robert Carroll took invited testimony on AI in K-12 classrooms. Witnesses included NYSED officials, the Attorney General's office and NYSUT, which presented its recommended grade-level limits on student-facing AI. NYSED officials said they did not believe the department has authority for broad technology restrictions and would defer to the Legislature.</description>
-</item>
-<item>
-<title>New: Governor's 2026 State of the State proposals on kids online safety and AI chatbots (New York, Final)</title>
-<link>https://aiedpolicies.netlify.app/#/i/ny-hochul-2026-kids-online-proposals</link>
-<guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/ny-hochul-2026-kids-online-proposals@2026-12-17</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<description>Executive action. Proposed January 5, 2026; parts were later enacted, including AI chatbot safeguards for minors signed October 28, 2026. The Governor proposed expanding platform age verification requirements, including for online gaming platforms, restricting integrated AI chatbot features on social media for children, and limiting direct messages to minors from non-connections. The adopted budget required AI chatbots to disclose they are not human.</description>
-</item>
-<item>
-<title>New: New York Legislature convenes the 2027 session (New York, Scheduled)</title>
-<link>https://aiedpolicies.netlify.app/#/i/ny-legislature-2027-session-convenes</link>
-<guid isPermaLink="false">https://aiedpolicies.netlify.app/#/i/ny-legislature-2027-session-convenes@2026-12-17</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<description>Event. The Assembly's 2027 session calendar lists January 6, 2027 as the opening day; the last scheduled session day is June 9, 2027. The 2027-2028 legislative session begins January 6, 2027. Bills from the 2025-2026 session that were not enacted, including several AI-in-schools bills, must be reintroduced with new numbers.</description>
 </item>
 </channel>
 </rss>
