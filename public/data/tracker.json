@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30",
+  "generated": "2027-01-01",
   "items": [
     {
       "id": "ny-phone-free-schools-law",
@@ -65,8 +65,9 @@
       "official_name": "S10685 / A11669, Fostering Optimal Classroom Use of Screens (FOCUS) Act",
       "bill_number": "S10685 / A11669",
       "session": "2025-2026",
-      "status": "in_committee",
-      "status_note": "S10685 was referred to Senate Rules on August 21, 2026, and the Assembly version A11669 was referred to the Assembly Education Committee on September 2, 2026; no further action, and both must be reintroduced in the 2027 session.",
+      "status": "died",
+      "last_stage": "in_committee",
+      "status_note": "Died in committee when the 2025-2026 session ended in December 2026; S10685 was last referred to Senate Rules on August 21, 2026, and A11669 to Assembly Education on September 2, 2026. It must be reintroduced in the 2027 session to move forward.",
       "topics": [
         "phones_screen_time",
         "ai_guidance",
@@ -142,7 +143,7 @@
         }
       ],
       "added": "2026-12-17",
-      "updated": "2026-12-17"
+      "updated": "2027-01-01"
     },
     {
       "id": "ny-a9190-s10133-ai-before-high-school",
@@ -152,8 +153,9 @@
       "official_name": "A9190 / S10133, prohibits the use of most artificial intelligence in classrooms prior to high school",
       "bill_number": "A9190 / S10133",
       "session": "2025-2026",
-      "status": "in_committee",
-      "status_note": "Both versions remain in their chambers' Education Committees as of December 2026; the Assembly sponsor has said he plans to reintroduce the bill in the 2027 session.",
+      "status": "died",
+      "last_stage": "in_committee",
+      "status_note": "Both versions died in their chambers' Education Committees when the 2025-2026 session ended in December 2026 (last action April 30, 2026); the Assembly sponsor has said he plans to reintroduce the bill in 2027.",
       "topics": [
         "ai_guidance",
         "ai_literacy"
@@ -213,7 +215,7 @@
         }
       ],
       "added": "2026-12-17",
-      "updated": "2026-12-17"
+      "updated": "2027-01-01"
     },
     {
       "id": "ny-s10671-humanoid-robots-schools",
@@ -223,8 +225,9 @@
       "official_name": "S10671, requires school policies prohibiting AI-enabled humanoid robots in an instructional capacity",
       "bill_number": "S10671",
       "session": "2025-2026",
-      "status": "introduced",
-      "status_note": "Introduced by the Senate Education Committee chair in late July 2026; no committee action reported, and the bill would need to be reintroduced in 2027.",
+      "status": "died",
+      "last_stage": "introduced",
+      "status_note": "Died when the 2025-2026 session ended in December 2026, with no committee action after its introduction in late July 2026; it would need to be reintroduced in 2027.",
       "topics": [
         "ai_guidance",
         "data_privacy"
@@ -279,7 +282,7 @@
         }
       ],
       "added": "2026-12-17",
-      "updated": "2026-12-17"
+      "updated": "2027-01-01"
     },
     {
       "id": "ny-s9051b-ai-companions-minors",
@@ -502,8 +505,9 @@
       "official_name": "S7892-A / A7029, directs the Commissioner of Education to make recommendations to the Board of Regents on AI system literacy instruction",
       "bill_number": "S7892A / A7029",
       "session": "2025-2026",
-      "status": "in_committee",
-      "status_note": "Last recorded action was a referral to the Senate Education Committee on January 7, 2026; the Assembly version is in the Assembly Education Committee.",
+      "status": "died",
+      "last_stage": "in_committee",
+      "status_note": "Died in committee when the 2025-2026 session ended in December 2026; the last recorded action was a referral to the Senate Education Committee on January 7, 2026.",
       "topics": [
         "ai_literacy"
       ],
@@ -552,7 +556,7 @@
         }
       ],
       "added": "2026-12-17",
-      "updated": "2026-12-17"
+      "updated": "2027-01-01"
     },
     {
       "id": "ny-s10049-dasa-ai-likeness",
@@ -562,8 +566,9 @@
       "official_name": "S10049, updates the definition of cyberbullying in the Dignity for All Students Act to include AI mimicry of a person's likeness or voice without consent",
       "bill_number": "S10049",
       "session": "2025-2026",
-      "status": "in_committee",
-      "status_note": "Introduced April 24, 2026; LegiScan shows a last action on May 28, 2026 (referral to Education) and does not show enactment.",
+      "status": "died",
+      "last_stage": "in_committee",
+      "status_note": "Died in committee when the 2025-2026 session ended in December 2026; the last action was a referral to Education on May 28, 2026.",
       "topics": [
         "deepfakes",
         "online_safety"
@@ -608,7 +613,7 @@
         }
       ],
       "added": "2026-12-17",
-      "updated": "2026-12-17"
+      "updated": "2027-01-01"
     },
     {
       "id": "ny-nysed-ai-guidance-development",
@@ -1579,20 +1584,20 @@
       "bill_number": "S. 6019",
       "session": "2025-2026",
       "status": "signed",
-      "status_note": "A White House fact sheet dated 2026-12-28 says the President signed the James T. Woods Act in December 2026; the exact signing date and public law number were not yet in the official bill status record, whose latest recorded action is presentment to the President on 2026-12-18.",
+      "status_note": "Congress.gov records the bill as signed by the President on 2026-12-30 (news reports dated December 28-29 described an earlier signing); a public law number had not yet been listed as of 2027-01-01.",
       "topics": [
         "online_safety"
       ],
       "summary": "The bill combines three Senate Judiciary Committee bills led by Sens. Chuck Grassley and Dick Durbin: the SAFE Act, the ECCHO Act and the Stop Sextortion Act. It creates federal crimes for threatening to distribute child sexual abuse material to extort a minor (sextortion) and for coercing children to harm themselves or others online, and strengthens federal sentencing for child sexual abuse material offenses. It is named for an Ohio teenager who died by suicide in 2022 after being targeted by sextortion.",
       "why_it_matters": "Sextortion schemes often target middle and high school students; the bill gives federal prosecutors new charges to use against people who exploit minors online.",
-      "what_to_watch": "The official signing date and public law number in the bill status record, and the U.S. Sentencing Commission's required update to sentencing guidelines.",
+      "what_to_watch": "The public law number in the bill status record, and the U.S. Sentencing Commission's required update to sentencing guidelines.",
       "how_to_engage": [
         "Follow S. 6019 on Congress.gov for the public law number and enacted text",
         "Share federal sextortion reporting resources with families through school communications"
       ],
       "committee": "Senate Judiciary",
       "dates": {
-        "last_action": "2026-12-18"
+        "last_action": "2026-12-30"
       },
       "timeline": [
         {
@@ -1610,6 +1615,10 @@
         {
           "date": "2026-12-28",
           "text": "White House fact sheet states the President signed the James T. Woods Act in December 2026; the signing date is not given."
+        },
+        {
+          "date": "2026-12-30",
+          "text": "Congress.gov bill status records the bill as signed by the President."
         }
       ],
       "sources": [
@@ -1637,7 +1646,7 @@
         }
       ],
       "added": "2026-12-21",
-      "updated": "2026-12-28"
+      "updated": "2027-01-01"
     },
     {
       "id": "us-s3062-guard-act-2025",
@@ -2659,6 +2668,32 @@
     }
   ],
   "news": [
+    {
+      "id": "opb-washington-chatbot-law-takes-effect-2027-01-01",
+      "date": "2027-01-01",
+      "outlet": "OPB",
+      "headline": "These new Washington laws take effect Jan. 1",
+      "summary": "Among the Washington laws taking effect January 1, 2027 is one requiring AI chatbot operators to disclose that bots are not human, with hourly reminders for known minors, limits on sexual content and manipulative engagement with minors, and published self-harm response protocols.",
+      "url": "https://www.opb.org/article/2027/01/01/new-washington-laws-take-effect-january-1-2027/",
+      "jurisdiction": "WA",
+      "topics": [
+        "chatbots",
+        "online_safety"
+      ]
+    },
+    {
+      "id": "wjac-pennsylvania-school-laws-2027-2026-12-31",
+      "date": "2026-12-31",
+      "outlet": "WJAC",
+      "headline": "New school laws roll out statewide in 2027, including deepfake reporting and cellphone ban",
+      "summary": "WJAC reports that new Pennsylvania school laws include a bell-to-bell cellphone ban beginning next school year and an expansion of mandated reporter duties to cover AI-created deepfake images starting January 20.",
+      "url": "https://wjactv.com/news/local/new-school-laws-roll-out-statewide-in-2027-including-deepfake-reporting-and-cellphone-ban",
+      "jurisdiction": "PA",
+      "topics": [
+        "phones_screen_time",
+        "deepfakes"
+      ]
+    },
     {
       "id": "kpbs-california-k12-ai-technology-laws-2026-12-29",
       "date": "2026-12-29",
